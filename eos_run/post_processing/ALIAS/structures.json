@@ -1,0 +1,285 @@
+{
+  "notes": "Reported structure descriptions grouped under a structure family.",
+  "structures": {
+    "perovskite (unspecified)": {
+      "aliases": [
+        "perovskite",
+        "perovskite (orthorhombic)",
+        "perovskite (bridgmanite)",
+        "perovskite (pv)",
+        "hydroxide perovskite, monoclinic P2_1 (Z = 2)",
+        "perovskite (Pv), low-spin B-site Fe3+",
+        "perovskite (cubic)",
+        "tetragonal perovskite (SiO6 octahedral rotation around tetragonal c-axis)",
+        "monoclinic double perovskite, space group P21/n (P12/n1)",
+        "perovskite (end-member, derived)",
+        "perovskite (bridgmanite end-member)"
+      ]
+    },
+    "orthorhombic perovskite (Pbnm/Pnma)": {
+      "aliases": [
+        "orthorhombic perovskite",
+        "orthorhombic, Pbnm",
+        "Pbnm perovskite",
+        "orthorhombic perovskite, space group Pbnm",
+        "orthorhombic perovskite (Pbnm)",
+        "orthorhombic, space group Pbnm",
+        "orthorhombic Pbnm perovskite",
+        "orthorhombic Pbnm",
+        "Pnma",
+        "Pnma (orthorhombic)",
+        "Pbnm perovskite, 2×2×1 supercell (Model 1)",
+        "Pbnm perovskite, 2×1×2 supercell (Model 2)",
+        "Pbnm perovskite, 1×2×2 supercell (Model 3)",
+        "orthorhombic, space group Pbnm, Z = 4",
+        "orthorhombic (Pbnm) perovskite",
+        "orthorhombic Pnma",
+        "orthorhombic Pbnm perovskite (Fe on 4c site, symmetry-averaged)",
+        "orthorhombic perovskite (GdFeO3-type)",
+        "GdFeO3-type perovskite, orthorhombic (space group Pbmn, no. 62)",
+        "high-temperature phase above ~600 K transition (Pbnm-derived, non-Pbnm)",
+        "Pbnm orthorhombic perovskite",
+        "orthorhombic, space group Pnma",
+        "distorted orthorhombic perovskite, space group Pnma",
+        "orthorhombic GdFeO3-type perovskite",
+        "orthorhombic, Pbnm; Fe2+ in high-spin state on A (Mg) site",
+        "distorted (GdFeO3-type) perovskite, space group Pnma"
+      ]
+    },
+    "cubic perovskite (Pm-3m)": {
+      "aliases": [
+        "cubic perovskite",
+        "cubic (Pm3m)",
+        "cubic Pm3m",
+        "cubic, space group Pm3m",
+        "Pm-3m (cubic)",
+        "cubic (Pm-3m)",
+        "cubic perovskite (Pm3m)",
+        "cubic, space group Pm-3m (S.G. 221)",
+        "cubic, space group Pm3̄m",
+        "cubic Pm-3m",
+        "cubic (space group Pm3m)",
+        "cubic perovskite, Pm-3m (Z=1)"
+      ]
+    },
+    "post-perovskite (CaIrO3-type, Cmcm)": {
+      "aliases": [
+        "post-perovskite",
+        "post-perovskite (CaIrO3-type)",
+        "CaIrO3-type (Cmcm)",
+        "CaIrO3-type",
+        "Cmcm (CaIrO3-type)",
+        "Cmcm post-perovskite",
+        "CaIrO3-type, orthorhombic, Cmcm",
+        "CaIrO3-type, Cmcm",
+        "CaIrO3-type (space group Cmcm)",
+        "orthorhombic, CaIrO3-type (space group Cmcm)",
+        "CaTi2O4-type (orthorhombic, space group Cmcm)",
+        "post-perovskite (Cmcm-type)",
+        "orthorhombic, Cmcm (space group 63, Z = 4); structure model for MgSiO3 post-perovskite",
+        "orthorhombic Cmcm",
+        "post-perovskite, Cmcm (No. 63)"
+      ]
+    },
+    "B1 rocksalt (Fm-3m)": {
+      "aliases": [
+        "B1 (NaCl-type)",
+        "B1 (rock salt)",
+        "cubic (B1)",
+        "rocksalt (B1)",
+        "cubic B1",
+        "B1 (rocksalt)",
+        "cubic NaCl (B1)",
+        "B1 (cubic)",
+        "Fm3m (cubic, rock salt)",
+        "NaCl-type (B1)",
+        "B1 (halite)",
+        "cubic rock salt",
+        "B1 (rock salt), cubic",
+        "B1 (rock-salt), paramagnetic, high-spin",
+        "B1 (rock-salt), paramagnetic, low-spin",
+        "rocksalt",
+        "B1 (NaCl structure)",
+        "B1-type (fcc) cubic",
+        "cubic NaCl-type",
+        "cubic (rocksalt)",
+        "B1 (NaCl-type) cubic",
+        "B1 (NaCl-type), high-spin Fe2+",
+        "rock salt (B1)",
+        "B1 (rock salt), cubic Fm3m",
+        "cubic (rock salt)",
+        "rhombohedral (distorted-B1)",
+        "NaCl (B1) structure, space group Fm3m",
+        "oxide (rock salt)",
+        "rock salt",
+        "face-centered cubic (B1)",
+        "B1 (cubic, Fm-3m)",
+        "B1 (rock salt), implied",
+        "NaCl (B1) structure",
+        "cubic B1 (Fm-3m)",
+        "rocksalt (periclase)",
+        "B1 (rock-salt)",
+        "cubic (rocksalt), high-spin state",
+        "cubic (rocksalt), low-spin state",
+        "close-packed (rock-salt) MgO",
+        "B1 (NaCl-type), Fm-3m",
+        "B1",
+        "cubic (space group Fm-3m)",
+        "rocksalt (Mg,Fe)O",
+        "cubic rock-salt (fcc-based, B1)",
+        "rocksalt (magnesiowustite)",
+        "rock salt (not stated)",
+        "cubic rock salt, space group Fm-3m",
+        "B1 (rock salt, face-centered-cubic)",
+        "B1 (NaCl-type, Fm-3m, Z=4)",
+        "B1-cubic",
+        "rhombohedrally distorted B1 (rB1), antiferromagnetic",
+        "rocksalt (ferrous iron on octahedral site)",
+        "B1 (rock-salt), cubic",
+        "B1 (rock-salt), cubic, paramagnetic high-spin",
+        "B1 (rock-salt), cubic, paramagnetic low-spin",
+        "B1 (NaCl-type), type-II AFM, assumed cubic",
+        "B1 (NaCl-type), type-II AFM"
+      ]
+    },
+    "B2 CsCl-type": {
+      "aliases": [
+        "B2 (CsCl structure)",
+        "B2 (CsCl-type, Pm-3m, Z=1)"
+      ]
+    },
+    "rutile-type (stishovite)": {
+      "aliases": [
+        "rutile-type",
+        "rutile-type (tetragonal)",
+        "rutile-type (P42/mnm)",
+        "stishovite",
+        "stishovite (rutile-type)",
+        "tetragonal rutile structure",
+        "rutile-type (tetragonal), axial compression of a-axis (a^3)",
+        "rutile-type, tetragonal P42/mnm",
+        "rutile-type (tetragonal), axial compression of c-axis (c^3)",
+        "tetragonal P4₂/mnm (rutile-type)",
+        "stishovite, P4/mnm (Z=2)",
+        "stishovite (rutile-type SiO2)"
+      ]
+    },
+    "CaCl2-type SiO2": {
+      "aliases": [
+        "CaCl2-type",
+        "CaCl2-type (orthorhombic)",
+        "orthorhombic Pnnm (CaCl2-type)"
+      ]
+    },
+    "alpha-PbO2-type (seifertite)": {
+      "aliases": [
+        "α-PbO2-type",
+        "alpha-PbO2-type"
+      ]
+    },
+    "ilmenite (akimotoite)": {
+      "aliases": [
+        "ilmenite or corundum ('ilmenite-like')",
+        "ilmenite",
+        "trigonal (R-3c) ilmenite",
+        "ilmenite (hexagonal)",
+        "trigonal (R-3c) ilmenite, hexagonal cell",
+        "ilmenite/corundum-like ('ilmenite-like')"
+      ]
+    },
+    "corundum": {
+      "aliases": [
+        "corundum (space group R-3c)"
+      ]
+    },
+    "hollandite / hollandite-II": {
+      "aliases": [
+        "I4/m",
+        "I2/m",
+        "tetragonal, I4/mcm",
+        "I4/mcm (tetragonal)",
+        "I4/mmm (tetragonal)",
+        "perovskite (cubic Pm-3m / tetragonal I4/mcm)",
+        "cubic (space group Pm-3m); tetragonal (I4/mcm) at low T / high P"
+      ]
+    },
+    "other / unspecified": {
+      "aliases": [
+        "orthorhombic",
+        "trigonal (P31m)",
+        "rhombohedral, R-3c",
+        "cubic",
+        "P21nm (orthorhombic)",
+        "Rh2O3(II)-type (space group Pbcn)",
+        "hexagonal, space group P6322 (proposed)",
+        "orthorhombic, space group Pmmn",
+        "tetragonal",
+        "orthorhombic (Pnn2)",
+        "garnet (majorite)",
+        "monoclinic, P21/n",
+        "hexagonal",
+        "hexagonal, space group P63/m",
+        "rhombohedral carbonate (calcite-type)",
+        "periclase",
+        "orthorhombic, space group Pmmn (Z = 2)",
+        "hexagonal (P-3m, Z = 1)",
+        "orthorhombic, space group P2_1nm",
+        "cubic (analyzed based on a cubic unit cell)",
+        "Imma (orthorhombic)",
+        "R-3c (rhombohedral)",
+        "P4/mbm (tetragonal)",
+        "Im-3 (cubic supercell)",
+        "P42/nmc (tetragonal)",
+        "monoclinic (β = 108.3°)",
+        "tetragonal, space group P4_2/mnm",
+        "CaFe2O4-type (orthorhombic)",
+        "magnesiowüstite (mw)",
+        "rhombohedral carbonate (30 atom cell)",
+        "tetragonal (reported by Li et al.)",
+        "hexagonal/trigonal phase D",
+        "hydrogen off-centered (HOC), orthorhombic P21nm, low-spin ferromagnetic",
+        "hydrogen-centered (HC), hydrogen-bond symmetrized, orthorhombic Pnnm, low-spin ferromagnetic",
+        "hydrogen off-centered (HOC), low-spin ferromagnetic",
+        "hydrogen-centered (HC), hydrogen-bond symmetrized, low-spin ferromagnetic",
+        "tetragonal (P4/mmm assignment; refined values insensitive to space group)",
+        "liquid (high-pressure-phase melt, six-fold coordinated Si inferred)",
+        "cubic at high P-T (tetragonal P4/mmm upon quench)",
+        "trigonal",
+        "high-spin (HS) state",
+        "low-spin (LS) state",
+        "liquid (silicate melt)",
+        "modified-fluorite, space group Pa3",
+        "monoclinic, space group P21/b",
+        "model-1, ordered Mg/Si, monoclinic P2/m",
+        "liquid",
+        "melt",
+        "Cmmm C-centered orthorhombic (pseudohexagonal primitive cell)",
+        "tetragonal, space group P4mbm",
+        "orthorhombic-derived, space group Pm",
+        "tetragonal-derived, space group Pmmm",
+        "cubic-derived, space group P4mmm",
+        "hexagonal (distorted, high-pressure)",
+        "monoclinic, P21/c (P21/n alternate setting), low-pressure structure with asymmetric O(4)-H...O(3) hydrogen bond",
+        "monoclinic, P21/c, high-pressure structure with proton transferred to O(3) forming O(4)...H-O(3) configuration",
+        "monoclinic, P2_1/c (alternate setting P2_1/n)",
+        "monoclinic, P2_1/c (alternate setting P2_1/n); proton transferred to O(3)",
+        "monoclinic, P2_1/n",
+        "R3c",
+        "hexagonal 6H-type (P63/mmc, Z = 6)",
+        "LiNbO3-type, space group R3c",
+        "rhombohedral",
+        "amorphous (glass)",
+        "calcite-type, R-3c",
+        "hexagonal, space group P6322",
+        "P2/m",
+        "orthorhombic, Cmmm (C-centered, pseudohexagonal primitive cell)",
+        "orthorhombic, space group Pnma (brownmillerite-type)",
+        "orthorhombic brownmillerite-type, space group Pnma",
+        "spinel-type",
+        "Pnnm-related, asymmetric (ordered) hydrogen bonds, high-spin Fe3+",
+        "Pnnm, symmetric (disordered) hydrogen bonds, high-spin Fe3+",
+        "Pnnm, symmetric (disordered) hydrogen bonds, low-spin Fe3+"
+      ]
+    }
+  }
+}

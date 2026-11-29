@@ -1,0 +1,109 @@
+{
+  "notes": "Reported unit strings grouped under the symbol used in the table. Strings under not_mapped are left blank.",
+  "units": {
+    "Å^3": {
+      "dimension": "volume",
+      "aliases": [
+        "Å3",
+        "Å³",
+        "A^3",
+        "Å3/cell",
+        "Å^3/3 O atoms",
+        "Å3/MgSiO3",
+        "Å",
+        "Å³/atom",
+        "Å^3/FeSiO3",
+        "A³",
+        "Å3/unit cell",
+        "Å3 (unit not explicitly restated; zero-pressure volume)",
+        "Å³/unit cell",
+        "Å3/f.u.",
+        "Å3/primitive cell"
+      ]
+    },
+    "nm^3": {
+      "dimension": "volume",
+      "aliases": [
+        "nm3"
+      ]
+    },
+    "cm^3/mol": {
+      "dimension": "volume",
+      "aliases": [
+        "cm3/mol",
+        "cm3 mol-1",
+        "kJ kbar-1",
+        "cm-3 mol-1",
+        "cm^3",
+        "cc/mol",
+        "g·cm-3",
+        "cm^3 mol^-1",
+        "m3 mol-1",
+        "cm3/g",
+        "cm3"
+      ]
+    },
+    "a.u.^3": {
+      "dimension": "volume",
+      "aliases": [
+        "a.u.^3/f.u.",
+        "Bohr^3/SiO2"
+      ]
+    },
+    "GPa": {
+      "dimension": "pressure",
+      "aliases": []
+    },
+    "kbar": {
+      "dimension": "pressure",
+      "aliases": []
+    },
+    "Mbar": {
+      "dimension": "pressure",
+      "aliases": []
+    },
+    "TPa": {
+      "dimension": "pressure",
+      "aliases": []
+    },
+    "MPa": {
+      "dimension": "pressure",
+      "aliases": []
+    },
+    "bar": {
+      "dimension": "pressure",
+      "aliases": []
+    },
+    "Pa": {
+      "dimension": "pressure",
+      "aliases": []
+    },
+    "atm": {
+      "dimension": "pressure",
+      "aliases": []
+    },
+    "K": {
+      "dimension": "temperature",
+      "aliases": []
+    },
+    "°C": {
+      "dimension": "temperature",
+      "aliases": [
+        "degC"
+      ]
+    },
+    "1": {
+      "dimension": "dimensionless",
+      "aliases": [
+        "dimensionless"
+      ]
+    }
+  },
+  "not_mapped": [
+    "conditions",
+    "Jbar-1",
+    "a_B^3",
+    "temperature",
+    "au"
+  ]
+}

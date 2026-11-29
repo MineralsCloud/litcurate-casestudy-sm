@@ -1,0 +1,391 @@
+{
+  "notes": "Different spellings of the same composition, grouped under one standard form",
+  "formulas": {
+    "(Mg0.06Fe0.11Al0.08Cr0.04Ca0.43Na0.06K0.20)(Si1.0Al0.00)O3": [
+      "(Ca0.43(1)K0.20(1)Na0.06Fe0.11(1)Al0.08Mg0.06Cr0.04(2))(Si1.0(2)Al0.00(1))O3"
+    ],
+    "(Mg0.92Fe0.08)SiO3": [
+      "(Fe0.08Mg0.92)SiO3",
+      "(Mg0.92, Fe0.08)SiO3"
+    ],
+    "(Mg0.875Fe0.125)O": [
+      "(Fe0.125,Mg0.875)O (Mg x = 0.875)"
+    ],
+    "(Mg0.88Fe0.12)SiO3": [
+      "(Fe0.12Mg0.88)SiO3 (x = 0.12)"
+    ],
+    "(Mg0.9Fe0.1)SiO3": [
+      "(Fe0.1Mg0.9)SiO3 (x = 0.1)",
+      "(Mg0.9, Fe0.1)SiO3",
+      "(Mg0.9,Fe0.1)SiO3",
+      "(Mg0.9Fe0.1)SiO3 (Mao et al. sample at elevated T; K0/K' determination reported over 0-28 GPa)",
+      "(Mg0.90Fe0.10)SiO3",
+      "(Mg0.90,Fe0.10)SiO3 (enstatite mole fraction 0.90)"
+    ],
+    "(Mg0.75Fe0.25)O": [
+      "(Fe0.25,Mg0.75)O (Mg x = 0.75)",
+      "(Mg0.75,Fe0.25)O",
+      "(Mg0.75Fe0.25)O, x = 0.25"
+    ],
+    "(Mg0.8Fe0.2)SiO3": [
+      "(Fe0.2Mg0.8)SiO3 (x = 0.2)",
+      "(Mg0.80Fe0.20)SiO3"
+    ],
+    "(Mg0.625Fe0.375)O": [
+      "(Fe0.375,Mg0.625)O (Mg x = 0.625)"
+    ],
+    "(Mg0.5Fe0.5)O": [
+      "(Fe0.5,Mg0.5)O (Mg x = 0.5)"
+    ],
+    "(Mg0.375Fe0.625)O": [
+      "(Fe0.625,Mg0.375)O (Mg x = 0.375)"
+    ],
+    "(Mg0.25Fe0.75)O": [
+      "(Fe0.75,Mg0.25)O (Mg x = 0.25)",
+      "(Mg0.25Fe0.75)O, x = 0.75"
+    ],
+    "(Mg0.125Fe0.875)O": [
+      "(Fe0.875,Mg0.125)O (Mg x = 0.125)"
+    ],
+    "(Mg,Fe)O": [
+      "(Mg,Fe)O with 27 mol% FeO",
+      "(Mg,Fe)O with 48 mol% FeO",
+      "(Mg,Fe)O with 56 mol% FeO",
+      "(Mg,Fe)O with 78 mol% FeO",
+      "(MgFe)O"
+    ],
+    "(Mg,Fe)SiO3": [
+      "(Mg,Fe)SiO3 (Fe-bearing pv per text context)",
+      "(Mg,Fe)SiO3 (spanning MgSiO3 to (Mg0.8Fe0.2)SiO3)",
+      "(Mg,Fe)SiO3 perovskite (Katsura et al. sample)",
+      "(Mg,Fe)SiO3 silicate perovskite",
+      "(Mg,Fe)SiO3 with 9 mol.% FeSiO3",
+      "(Mg,Fe)SiO3, compositional dependence on X_Fe",
+      "(MgFe)SiO3",
+      "Fe-bearing MgSiO3"
+    ],
+    "(Mg0.058Fe0.942)O": [
+      "(Mg0.058(1)Fe0.942(1))O"
+    ],
+    "(Mg0.06Fe0.94)O": [
+      "(Mg0.06Fe0.94)O (Mw94)",
+      "(Mg0.06Fe0.94)O, x = 0.94",
+      "Mw94, (Mg0.06Fe0.94)O"
+    ],
+    "(Mg0.15Fe0.85)SiO3": [
+      "(Mg0.15,Fe0.85)SiO3 (enstatite mole fraction 0.15)"
+    ],
+    "(Mg0.22Fe0.78)O": [
+      "(Mg0.22Fe0.78)O, x = 0.78",
+      "Mw78, (Mg0.22Fe0.78)O (nominal)"
+    ],
+    "(Mg0.240Fe0.717□0.043)O": [
+      "(Mg0.240Fe0.717□0.043)O (Fe75)"
+    ],
+    "(Mg0.2Fe0.8)O": [
+      "(Mg0.2Fe0.8)O, x = 0.8"
+    ],
+    "(Mg0.32Fe0.68)SiO3": [
+      "(Mg0.32,Fe0.68)SiO3 (enstatite mole fraction 0.32)"
+    ],
+    "(Mg0.423Fe0.541□0.036)O": [
+      "(Mg0.423Fe0.541□0.036)O (Fe56)"
+    ],
+    "(Mg0.42Fe0.58)O": [
+      "(Mg0.42Fe0.58)O, x = 0.58"
+    ],
+    "(Mg0.44Fe0.56)SiO3": [
+      "(Mg0.44,Fe0.56)SiO3 (enstatite mole fraction 0.44)"
+    ],
+    "(Mg0.44Fe0.56)O": [
+      "(Mg0.44Fe0.56)O, x = 0.56"
+    ],
+    "(Mg0.490Fe0.483Ti0.027)O": [
+      "(Mg0.490(3)Fe0.483(2)Ti0.027(5))O (Fp48, 48 mol% FeO)"
+    ],
+    "(Mg0.4Fe0.6)O": [
+      "(Mg0.4Fe0.6)O, x = 0.6"
+    ],
+    "(Mg0.52Fe0.48)O": [
+      "(Mg0.52Fe0.48)O, x = 0.48"
+    ],
+    "(Mg0.5Fe0.5)(Al0.5Si0.5)O3": [
+      "(Mg0.5Fe0.5)(Al0.5Si0.5)O3 (FA50), Fe3+ at A site, high-spin"
+    ],
+    "(Mg0.5Fe3+0.5)(Al0.5Si0.5)O3": [
+      "(Mg0.5Fe3+0.5)(Al0.5Si0.5)O3 (FA50)"
+    ],
+    "(Mg0.6Fe0.4)O": [
+      "(Mg0.6,Fe0.4)O; parameters given as function of X_Fe",
+      "(Mg0.6Fe0.4)O, x = 0.4"
+    ],
+    "(Mg0.61Fe0.39)O": [
+      "(Mg0.61Fe0.39)O, x = 0.39"
+    ],
+    "(Mg0.64Fe0.36)O": [
+      "(Mg0.64,Fe0.36)O"
+    ],
+    "(Mg0.65Fe0.35)O": [
+      "(Mg0.65Fe0.35)O, x = 0.35"
+    ],
+    "(Mg0.72Fe0.28)SiO3": [
+      "(Mg0.72,Fe0.28)SiO3 (enstatite mole fraction 0.72)"
+    ],
+    "(Mg0.725Fe0.268)O(Mg0.423Fe0.541)O(Mg0.211Fe0.762)O": [
+      "(Mg0.725Fe0.268[]0.007)O, (Mg0.423Fe0.541[]0.036)O, and (Mg0.211Fe0.762[]0.027)O"
+    ],
+    "(Mg0.725Fe0.268□0.007)O": [
+      "(Mg0.725Fe0.268□0.007)O (Fe27)"
+    ],
+    "(Mg0.73Fe0.27)O": [
+      "(Mg0.73Fe0.27)O, x = 0.27"
+    ],
+    "(Mg0.75Fe0.25)SiO3": [
+      "(Mg0.75, Fe0.25) SiO3",
+      "(Mg0.75, Fe0.25)SiO3",
+      "(Mg0.75,Fe0.25)SiO3 (x = 0.25)"
+    ],
+    "(Mg0.75Al0.25)(Al0.25Si0.75)O3": [
+      "(Mg0.75,Al0.25)(Al0.25,Si0.75)O3 (x=0.25, pyrope composition)"
+    ],
+    "(Mg0.83Fe0.17)O": [
+      "(Mg0.83,Fe0.17)O",
+      "(Mg0.83Fe0.17)O, x = 0.17"
+    ],
+    "(Mg0.85Fe0.15)O": [
+      "(Mg0.85Fe0.15)O, x = 0.15"
+    ],
+    "(Mg0.875Fe0.125)(Si0.875Fe0.125)O3": [
+      "(Mg0.875Fe0.125)(Si0.875Fe0.125)O3 (12.5% Fe2O3-bearing)"
+    ],
+    "(Mg0.87Fe0.13)SiO3": [
+      "(Mg0.87Fe0.13)SiO3 (13% Fe)"
+    ],
+    "(Mg0.8Fe0.2)O": [
+      "(Mg0.8Fe0.2)O, x = 0.2"
+    ],
+    "(Mg0.92Fe0.08)O": [
+      "(Mg0.92,Fe0.08)O",
+      "(Mg0.92Fe0.08)O, x = 0.08"
+    ],
+    "(Mg0.9375Fe0.0625)SiO3": [
+      "(Mg0.9375Fe0.0625)SiO3, HS Fe",
+      "(Mg0.9375Fe0.0625)SiO3, LS Fe"
+    ],
+    "(Mg0.94Fe0.06)O": [
+      "(Mg0.94Fe0.06)O (chemical formula (Mg0.941Fe0.058[]0.001)O)",
+      "(Mg0.94Fe0.06)O, x = 0.06"
+    ],
+    "(Mg0.97Fe0.03)O": [
+      "(Mg0.97Fe0.03)O, x = 0.03"
+    ],
+    "(Mg0.987Fe0.013)O": [
+      "(Mg0.987,Fe0.013)O"
+    ],
+    "(Mg0.9Fe0.1)O": [
+      "(Mg0.9Fe0.1)O, x = 0.1"
+    ],
+    "(Mg1-xFex)SiO3": [
+      "(Mg1-x,Fex)SiO3",
+      "(Mg1-x,Fex)SiO3 (fit performed on pure MgSiO3 P-V-T data)",
+      "(Mg1-x,Fex)SiO3 enstatite in perovskite structure",
+      "(Mg1-x,Fex)SiO3, x = 0, 0.1 and 0.2",
+      "(Mg1-xFex)SiO3 (properties of MgSiO3 used as approximation; XMg = 94 in Mg-Pv)"
+    ],
+    "(Mg1-xAlx)(Si1-xAlx)O3": [
+      "(Mg1-xAlx)(Si1-xAlx)O3, x = 0.125 (Al-bdg)"
+    ],
+    "(Mg1-xFe2+x)SiO3": [
+      "(Mg1-xFe2+x)SiO3, x = 0.125"
+    ],
+    "(Mg1-xFe3+x)(Si1-xAlx)O3": [
+      "(Mg1-xFe3+x)(Si1-xAlx)O3, x = 0.125 (Fe3+-Al-bdg)"
+    ],
+    "(Mg1-xFe3+x)(Si1-xFe3+x)O3": [
+      "(Mg1-xFe3+x)(Si1-xFe3+x)O3, x = 0.125 (Fe3+-bdg)"
+    ],
+    "(Mg1-xFex)O": [
+      "(Mg1-xFex)O, x = 0.17-0.2"
+    ],
+    "(Mg1-yFey)O": [
+      "(Mg1-y,Fey)O"
+    ],
+    "(Mg0.9Fe0.1)SiO4Mg(OH)2": [
+      "2(Mg0.9,Fe0.1)SiO4·Mg(OH)2"
+    ],
+    "(O2H2F2)": [
+      "2Mg2SiO4·Mg(OH,F)2 (microprobe: Mg3.86Fe0.14(SiO4)·Mg0.00Ti0.05F1.38(OH)0.52O0.1, H assumed from stoichiometry)"
+    ],
+    "Al1.53Fe0.22Si0.86O6H3.33": [
+      "Al1.53(2)Fe0.22(1)Si0.86(1)O6H3.33(9)"
+    ],
+    "AlAlO3": [
+      "AlAlO3 (Al2O3 perovskite)"
+    ],
+    "AlOOH": [
+      "AlOOH (Al end-member)"
+    ],
+    "AlSiO3OH": [
+      "AlSiO3OH (measured: Al0.98(1)Si0.92(1)O3OH1.39(5))"
+    ],
+    "Ca0.988Mg0.918Fe0.078Mn0.016(C2O6)": [
+      "Ca0.988Mg0.918Fe0.078Mn0.016(CO3)2"
+    ],
+    "CaSiO3": [
+      "CaSiO3 (Ca-Pv)",
+      "CaSiO3 perovskite in natural KLB-1 peridotite"
+    ],
+    "Fe1-xO": [
+      "Fe1-xO (x = 0.067 inferred; Liu and Liu 1987)"
+    ],
+    "FeO": [
+      "FeO (Fe1-xO wüstite; this study's sample Fe0.94O)",
+      "FeO (Mg x = 0)",
+      "FeO (sample confirmed as Fe0.92O)",
+      "FeO (stoichiometric, corrected for non-stoichiometry)",
+      "FeO (x = 1)",
+      "FeO (stoichiometric)",
+      "FeO (non-stoichiometric; a0 extrapolated to stoichiometric FeO)"
+    ],
+    "FeOOH": [
+      "FeOOH (Fe end-member)"
+    ],
+    "FeSiO3": [
+      "FeSiO3 (ferrosilite end member)"
+    ],
+    "Mg0.31Fe1.4Ca0.82K0.06Al0.67Si3.9O12": [
+      "Mg0.31Fe1.4Ca0.82K0.06Al0.67Si3.9O12 (synthesized from natural tholeiitic basalt)"
+    ],
+    "Mg0.75Al0.5Si0.75O3": [
+      "Mg0.75Al0.5Si0.75O3 (estimated composition)",
+      "Mg0.75Al0.5Si0.75O3 (Yusa et al.; composition not chemically analyzed)"
+    ],
+    "Mg0.93Fe3+0.048Fe2+0.032Al0.10Si0.90O3": [
+      "Mg0.93Fe3+0.048Fe2+0.032Al0.10Si0.90O3 (this study, XRD block of Table 3)"
+    ],
+    "Mg0.95Fe2+0.04Fe3+0.01SiO3": [
+      "Mg0.95Fe(2+)0.04Fe(3+)0.01SiO3",
+      "Mg0.95Fe(2+)0.04Fe(3+)0.01SiO3 (3.5 wt% FeO)"
+    ],
+    "Mg0.96Fe2+0.036Fe3+0.014Si0.99O3": [
+      "Mg0.96(1)Fe2+0.036(5)Fe3+0.014(5)Si0.99(1)O3 (<40 GPa)",
+      "Mg0.96(1)Fe2+0.036(5)Fe3+0.014(5)Si0.99(1)O3 (>58 GPa)",
+      "Mg0.96(1)Fe2+0.036(5)Fe3+0.014(5)Si0.99(1)O3 (>60 GPa)",
+      "Mg0.96(1)Fe2+0.036(5)Fe3+0.014(5)Si0.99(1)O3 (low-pressure branch; composition column blank in first Fu et al. 2018 BLS row)"
+    ],
+    "Mg0.9Al0.9Si0.9O3": [
+      "Mg0.9Al0.9Si0.9O3 (as printed in Table II; text gives Mg0.9Al0.2Si0.9O3)"
+    ],
+    "Mg1-xFexO": [
+      "Mg1-xFexO (x = 0.17-0.20)"
+    ],
+    "MgCO3": [
+      "MgCO3 (natural, <0.5 mol.% Mn+Fe total)"
+    ],
+    "MgO": [
+      "MgO (pure, X_Fe = 0)",
+      "MgO (x = 0)"
+    ],
+    "MgSi2H2O6": [
+      "MgSi2H2O6 (Mg-endmember)"
+    ],
+    "MgSiO3": [
+      "MgSiO3 (0 mol% Al2O3, no substitution)",
+      "MgSiO3 (0% Fe)",
+      "MgSiO3 (Chantel et al., 2012)",
+      "MgSiO3 (Fe-free)",
+      "MgSiO3 (Fe-free, single crystal)",
+      "MgSiO3 (Mg endmember)",
+      "MgSiO3 (end-member)",
+      "MgSiO3 (enstatite end member)",
+      "MgSiO3 (pure)",
+      "MgSiO3 (silicate perovskite)",
+      "MgSiO3 (x = 0)",
+      "MgSiO3 (x = 0.0)",
+      "MgSiO3 (x=0.00, aluminum-free end member)",
+      "MgSiO3 + CaSiO3 (main constituents of the lower mantle)",
+      "MgSiO3 perovskite containing 5.1% wt Al2O3",
+      "MgSiO3 with 3.125 mol% Al2O3 via AlHM (Si -> AlH)",
+      "MgSiO3 with 5 mol% Al2O3",
+      "MgSiO3 with 6.25 mol% Al2O3 via CCM (MgSi -> AlAl)",
+      "MgSiO3 with 6.25 mol% Al2O3 via OVM (SiSiO -> AlAl□)",
+      "MgSiO3 (x=0.00)",
+      "MgSiO3 (perovskite, Jackson 1998 dataset)"
+    ],
+    "MgSiO3Al.05": [
+      "MgSiO3 + 5 mol% Al2O3 (Al.05-pv)"
+    ],
+    "Na0.71Mg2.05Al4.62Si1.16Fe2+0.09Fe3+0.17O12": [
+      "Na0.71Mg2.05Al4.62Si1.16Fe2+0.09Fe3+0.17O12 (Fe-bearing)"
+    ],
+    "Na0.88Al0.99Fe0.13Si0.94O4": [
+      "Na0.88Al0.99Fe0.13Si0.94O4 (90% of Fe is Fe3+)"
+    ],
+    "Na0.93Al1.02Si1.00O4": [
+      "Na0.93Al1.02Si1.00O4 (Fe-free)"
+    ],
+    "Na1.14Mg1.83Al4.74Si1.23O12": [
+      "Na1.14Mg1.83Al4.74Si1.23O12 (Fe-free)"
+    ],
+    "SiO2": [
+      "SiO2 with 4.36(12) wt% Al2O3 and 0.29(3) wt% H2O",
+      "SiO2 with 6.07(5) wt% Al2O3 and 0.24(2) wt% H2O"
+    ],
+    "Fe0.92O": [
+      "FeO (sample Fe0.92O; EOS parameters for B1-FeO)"
+    ],
+    "(Mg0.875Fe0.125)CO3": [
+      "(Mg0.875Fe0.125)CO3 (x = 0.125)"
+    ],
+    "(Mg0.5Fe0.5)CO3": [
+      "(Mg0.5Fe0.5)CO3 (x = 0.5)"
+    ],
+    "FeCO3": [
+      "FeCO3 (x = 1.0)"
+    ],
+    "δ-(Al0.877Fe0.123)OOH": [
+      "δ-(Al0.877 57Fe0.123)OOH (δ-Fe12)"
+    ],
+    "MgSiO4H2": [
+      "MgSiO4H2 (pure-Mg)",
+      "MgSiO4H2 (Pure-Mg, 0 at% Fe)"
+    ],
+    "Mg0.83Fe0.17O": [
+      "Mg0.83Fe0.17O (x = 0.17)"
+    ],
+    "(Mg0.16Fe0.84)O": [
+      "Mw84, (Mg0.16Fe0.84)O (nominal)"
+    ],
+    "Mg0.875Fe0.125SiO4H2": [
+      "Mg0.875Fe0.125SiO4H2 (Low-Fe, 12.5 at% Fe)"
+    ],
+    "Mg0.75Fe0.25SiO4H2": [
+      "Mg0.75Fe0.25SiO4H2 (High-Fe, 25 at% Fe)"
+    ],
+    "FeSiO4H2": [
+      "FeSiO4H2 (Pure-Fe, 100 at% Fe)"
+    ],
+    "Al2O4H2": [
+      "Al2O4H2 (Pure-Al)",
+      "Al2O4H2 (pure-Al)"
+    ]
+  },
+  "not_a_formula": [
+    "(Fe, Al)-bearing phase D",
+    "(Fe, Al)-bearing phase D (powder mixture starting composition)",
+    "(Mg,Fe)O; atomic ratio Fe/(Fe+Mg) = 2f",
+    "(Mg,Fe)SiO3 with small Al2O3 admixture; atomic ratio Fe/(Fe+Mg) = f",
+    "Al- and Fe-bearing Mg-perovskite in natural KLB-1 peridotite",
+    "Al-Bgm (5.1 wt% Al2O3)",
+    "Al-free and Al-bearing SuB, literature values",
+    "Al-free and Al-bearing SuB, theoretical predictions",
+    "CF (exp)",
+    "CF phase (Dubrovinsky et al. 2002)",
+    "CF phase (Guignot and Andrault 2004)",
+    "CF phase (Imada et al. 2012)",
+    "FA10 (Fe,Al-bearing MgSiO3 bridgmanite)",
+    "Fe_xO, x = 0.90 to 0.95",
+    "NAL (exp)",
+    "high-spin (Fe, Al)-bearing phase D"
+  ]
+}
