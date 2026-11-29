@@ -1,0 +1,1 @@
+# litcurate-casestudy-sm
