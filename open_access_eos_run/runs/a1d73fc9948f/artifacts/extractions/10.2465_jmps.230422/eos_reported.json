@@ -1,0 +1,68 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.2465_jmps.230422",
+  "extracted_at": "2026-11-15T06:26:35.301193Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "srebrodolskite (oxygen-defective perovskite, brownmillerite-type)",
+        "composition": "Ca2Fe2O5",
+        "structure": "orthorhombic, space group Pnma (brownmillerite-type)",
+        "sample": "synthetic srebrodolskite powder (ground single crystals), this study",
+        "eos_model": "third-order Birch-Murnaghan",
+        "method": "high-pressure synchrotron powder X-ray diffraction (DAC, BL18C Photon Factory), EosFit7-GUI fit to P-V data between 1.0 and 8.0 GPa",
+        "K0": "127.8 (9.7)",
+        "K0_unit": "GPa",
+        "K0_name": "K0 (bulk modulus)",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": "5.2 (2.3)",
+        "Kp_name": "K'0 (pressure derivative of bulk modulus)",
+        "Kp_determination": "fitted",
+        "T_ref": 25,
+        "T_ref_unit": "°C",
+        "origin": "this_study",
+        "evidence": "A third-order Birch-Murnaghan equation of state fitted to the P-V data between 1.0 GPa and 8.0 GPa led to bulk modulus K0 = 127.8 (9.7) GPa and its pressure derivative K'0 = 5.2 (2.3).",
+        "confidence": 0.9,
+        "extra_info": {
+          "lower_mantle_framing": "Srebrodolskite is discussed as a perovskite-related structure with ordered oxygen vacancies relevant to CaSiO3 perovskite (davemaoite) and MgSiO3 bridgmanite in the lower mantle; 'The results provide clues for understanding the physical properties of the chemically heterogeneous Earth's mantle.'",
+          "V0_note": "Ambient zero-pressure unit-cell volume not reported in main text; lattice parameters under pressure are given in supplementary Table S2 (not provided).",
+          "fit_pressure_range": "1.0-8.0 GPa",
+          "phase_transition": "Deviation from EOS above 9.1 GPa interpreted as onset of transition to high-pressure phase (Pn2_1a)",
+          "pressure_medium": "16:3:1 methanol:ethanol:water",
+          "pressure_calibration": "ruby R1 fluorescence (Mao et al., 1986)"
+        }
+      },
+      {
+        "phase": "srebrodolskite / brownmillerite (oxygen-defective perovskite)",
+        "composition": "Ca2Fe2O5",
+        "structure": "orthorhombic brownmillerite-type, space group Pnma",
+        "sample": "single crystal (Ross et al., 2002)",
+        "eos_model": "not stated (P-V fit; compared with third-order Birch-Murnaghan in this study)",
+        "method": "high-pressure single-crystal X-ray diffraction",
+        "K0": "127.0 (5)",
+        "K0_unit": "GPa",
+        "K0_name": "K0 (bulk modulus)",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": "5.99 (13)",
+        "Kp_name": "K'0 (pressure derivative of bulk modulus)",
+        "Kp_determination": "fitted",
+        "origin": "cited",
+        "evidence": "From high-pressure single-crystal XRD measurements of srebrodolskite, the fit of the P-V data yielded bulk modulus K0 = 127.0 (5) GPa and its pressure derivative K'0 = 5.99 (13) (Ross et al., 2002).",
+        "confidence": 0.85,
+        "extra_info": {
+          "reference": "Ross, N.L., Angel, R.J., and Seifert, F. (2002) Compressibility of brownmillerite (Ca2Fe2O5): effect of vacancies on the elastic properties of perovskites. Physics of the Earth and Planetary Interiors, 129, 145-151.",
+          "comparison_note": "Below 8.0 GPa, the bulk modulus and pressure derivative from this study were exactly consistent with Ross et al. (2002), but P-V data deviated from their EOS above 9.1 GPa."
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

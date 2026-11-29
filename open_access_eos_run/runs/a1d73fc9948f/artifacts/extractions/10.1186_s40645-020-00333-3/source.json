@@ -1,0 +1,32 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1186_s40645-020-00333-3",
+  "extracted_at": "2026-11-15T06:26:01.174691Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1186/s40645-020-00333-3",
+    "title": "The sound velocity of wüstite at high pressures: implications for low-velocity anomalies at the base of the lower mantle",
+    "year": 2020,
+    "source_type": "journal",
+    "authors": [
+      "Ryosuke Tanaka",
+      "Tatsuya Sakamaki",
+      "Eiji Ohtani",
+      "Hiroshi Fukui",
+      "Seiji Kamada",
+      "AKIO S. SUZUKI",
+      "Satoshi Tsutsui",
+      "Hiroshi Uchiyama",
+      "Alfred Q. R. Baron"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Progress in Earth and Planetary Science"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

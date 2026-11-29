@@ -1,0 +1,190 @@
+run:
+  name: lower_mantle_static_eos_v2
+  user_goal: 'Build a database of STATIC equation-of-state parameters for LOWER-MANTLE
+    minerals.
+
+    Target phases: bridgmanite (Mg,Fe)SiO3 perovskite, ferropericlase / periclase
+
+    (Mg,Fe)O, post-perovskite, CaSiO3 perovskite (CaPv), and closely related deep-mantle
+
+    phases (e.g. stishovite when discussed in LM context).
+
+
+    Primary target parameters: reference / zero-pressure volume (V0 / Vo), zero-pressure
+
+    bulk modulus (K0 / Ko / B0), and its pressure derivative (K0'' / K'' / Ko'').
+
+    Include both newly fitted values AND values reported from other studies when the
+
+    paper lists numeric V0, K0, and/or K0'' in text or tables (with provenance when
+    given).
+
+    '
+llm:
+  provider: anthropic
+  base_url: null
+  api_key_env: null
+  timeout_seconds: 600.0
+search:
+  num_queries: 20
+  model: claude-sonnet-4-6
+  provider: anthropic
+  base_url: null
+  api_key_env: null
+  timeout_seconds: null
+  full_papers_only: true
+  retrieval_objective: "Retrieve papers likely to report NUMERIC static EOS parameters\
+    \ V0, K0, and/or K0'\n(aliases: Vo, Ko, B0, K', K'0, etc.) for lower-mantle phases:\
+    \ bridgmanite /\nMgSiO3 or (Mg,Fe)SiO3 perovskite, ferropericlase / magnesiow\xFC\
+    stite / periclase /\n(Mg,Fe)O / MgO, post-perovskite (PPv), and CaSiO3 perovskite.\n\
+    \nPrioritize Birch-Murnaghan, Vinet, or Murnaghan (and equivalent) static / isothermal\n\
+    EOS fits and tables of EOS parameters. INCLUDE:\n- primary experimental or theoretical\
+    \ fits from this study\n- compilations, reviews, and modeling papers that TABULATE\
+    \ or quote V0, K0, K0'\n  values for LM minerals (even if taken from earlier literature)\n\
+    - papers with P-V or P-V-T data reduced to static EOS parameters\n\nDeprioritize\
+    \ (but do not exclusively optimize against) purely seismic inversions,\ngeodynamic\
+    \ applications with no parameter tables, and pressure-scale-only uses of EOS.\n"
+  merge:
+    strategy: union_dedupe_rank
+    min_query_hits: 1
+    top_k: 2000
+    frequency_weight: 1.0
+    relevance_weight: 1.0
+    citation_weight: 0.1
+    extra_exclude_journal_substrings: []
+  openalex:
+    max_results_per_query: 50
+    per_page: 50
+    year_min: null
+    year_max: null
+    year_slices:
+    - year_min: 1990
+      year_max: 1992
+    - year_min: 1993
+      year_max: 1995
+    - year_min: 1996
+      year_max: 1998
+    - year_min: 1999
+      year_max: 2001
+    - year_min: 2002
+      year_max: 2004
+    - year_min: 2005
+      year_max: 2007
+    - year_min: 2008
+      year_max: 2010
+    - year_min: 2011
+      year_max: 2013
+    - year_min: 2014
+      year_max: 2016
+    - year_min: 2017
+      year_max: 2019
+    - year_min: 2020
+      year_max: 2022
+    - year_min: 2023
+      year_max: 2025
+    extra_filter: null
+    is_oa: true
+    request_delay_seconds: 1.0
+abstract_filter:
+  criteria: "Goal: maximize recall of papers that may contain NUMERIC static EOS parameters\n\
+    V0, K0, and/or K0' (aliases Vo, Ko, B0, K', K'0, \u2026) for LOWER-MANTLE minerals\n\
+    (bridgmanite / Mg-silicate perovskite, ferropericlase/periclase/(Mg,Fe)O, \npost-perovskite,\
+    \ CaSiO3 perovskite, related deep-mantle phases).\n\nKEEP if the abstract suggests\
+    \ any of:\n- EOS, Birch-Murnaghan, Vinet, Murnaghan, compression, P-V or P-V-T\
+    \ fitting\n- bulk modulus, K0, K', V0, zero-pressure volume for these phases\n\
+    - high-pressure experiments or DFT/ab initio on these LM phases with elastic/EOS\
+    \ focus\n- reviews or compilations that may tabulate EOS parameters for mantle\
+    \ minerals\n\nNumeric values need NOT appear in the abstract.\n\nALSO KEEP papers\
+    \ that use or cite previously published EOS parameters if they may\nstill list\
+    \ those parameters numerically in tables or text (compilations, comparisons,\n\
+    thermoelastic models). Do NOT drop solely because parameters may come from earlier\
+    \ work.\n\nEXCLUDE only when clearly irrelevant:\n- no connection to mineral EOS\
+    \ / elasticity / compression of LM or high-P mantle phases\n- pure geochemistry/petrology\
+    \ with no elastic/EOS content\n- pure seismology/geodynamics with no mineral parameter\
+    \ tables likely\n\nFavor recall over precision.\n"
+  model: qwen3:14b
+  provider: openai_compatible
+  base_url: http://localhost:11434/v1
+  api_key_env: null
+  timeout_seconds: null
+  batch_size: 5
+  max_tokens: 8192
+download:
+  unpaywalled_only: true
+  request_delay_seconds: 1.0
+conversion:
+  engine: marker
+  device: cuda:0
+markdown_clean:
+  strip_references: true
+  strip_acknowledgments: true
+  strip_supplementary: false
+  strip_funding: true
+  min_body_lines_before_strip: 40
+  heavy_strip_fraction: 0.5
+pre_extract:
+  enabled: true
+  regex_signals:
+  - (?i)Birch[- ]?Murnaghan|BM2|BM3|Vinet|Murnaghan|equation of state|\bEOS\b
+  - (?i)\bV\s*0\b|\bV_0\b|\bVo\b|zero[- ]pressure volume|reference volume|unit[- ]cell
+    volume
+  - (?i)\bK\s*0\b|\bK_0\b|\bKo\b|\bB\s*0\b|bulk modulus|isothermal bulk modulus
+  - "(?i)K['\u2032]?\\s*0|K_0['\u2032]?|\\bK['\u2032]\\b|\\bKo['\u2032]?\\b|pressure\
+    \ derivative|bulk modulus derivative"
+  min_signal_hits: 1
+  case_insensitive: true
+fulltext_filter:
+  enabled: true
+  criteria: "KEEP if the excerpt contains (or strongly indicates) NUMERIC static EOS\
+    \ parameters\nuseful for a lower-mantle database, especially V0 (Vo), K0 (Ko/B0),\
+    \ and/or K0' (K'/Ko'),\nfor bridgmanite / (Mg,Fe)SiO3 perovskite, ferropericlase\
+    \ / (Mg,Fe)O / MgO / periclase,\npost-perovskite, CaSiO3 perovskite, or closely\
+    \ related deep-mantle phases.\n\nKEEP all of the following when numeric parameters\
+    \ appear or are clearly tabulated:\n- New fits from THIS study (Birch-Murnaghan,\
+    \ Vinet, Murnaghan, etc.)\n- Parameters taken FROM OTHER STUDIES if the paper\
+    \ lists numeric V0, K0, and/or K0'\n  in text or tables (compilations, comparisons,\
+    \ reviews with parameter tables,\n  models that reprint literature EOS constants)\n\
+    - Cases where K0' is fixed/assumed (e.g. K'=4) while V0 and/or K0 are reported\n\
+    \nEXCLUDE only if there is no plausible extractable static EOS parameter content,\
+    \ e.g.:\n- EOS mentioned only as a pressure scale / calibrant with no LM mineral\
+    \ V0/K0/K' values\n- Ambient moduli only, with no high-P EOS parameters\n- Phase\
+    \ diagram / seismology / geodynamics with no mineral EOS numbers\n\nWhen unsure\
+    \ but V0/K0/K'-like numbers for LM phases might exist, KEEP (favor recall).\n"
+  model: qwen3:14b
+  provider: openai_compatible
+  base_url: http://localhost:11434/v1
+  api_key_env: null
+  timeout_seconds: null
+  batch_size: 3
+  max_tokens: 8192
+  input_max_chars: 20000
+extraction:
+  schemas:
+  - name: eos_reported
+    path: /home/dummy-user/pipelineMinerals/reproduce/litcurate/schemas/minerals/eos_reported.yaml
+    prompt: /home/dummy-user/pipelineMinerals/reproduce/litcurate/prompts/minerals/eos_reported_static_lm.md
+    format: declarative_yaml
+    version: '2.1'
+    model: null
+    markdown_max_chars: null
+    empty_list_field: eos_entries
+    skip_when_prior_empty: null
+    fill_from: null
+  - name: source
+    path: /home/dummy-user/pipelineMinerals/reproduce/litcurate/schemas/minerals/source.json
+    prompt: null
+    format: json_schema
+    version: null
+    model: null
+    markdown_max_chars: null
+    empty_list_field: null
+    skip_when_prior_empty: eos_reported
+    fill_from: papers_meta
+  model: claude-fable-5
+  provider: anthropic
+  base_url: null
+  api_key_env: null
+  timeout_seconds: null
+  markdown_max_chars: 80000
+  section_mode: cleaned_markdown
+dry_run: false

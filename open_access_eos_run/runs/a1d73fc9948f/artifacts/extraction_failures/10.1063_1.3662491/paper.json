@@ -1,0 +1,9 @@
+{
+  "paper_id": "10.1063_1.3662491",
+  "schema": "paper",
+  "error": "Extraction for eos_reported failed validation: 'eos_entries' is a required property; Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)",
+  "validation_errors": [],
+  "payload": null,
+  "raw_response_preview": "",
+  "raw_response_chars": 0
+}

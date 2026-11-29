@@ -1,0 +1,3104 @@
+{
+  "downloads": [
+    {
+      "paper_id": "10.2138_am-1997-5-623",
+      "doi": "10.2138/am-1997-5-623",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_0256-307x_23_8_101",
+      "doi": "10.1088/0256-307x/23/8/101",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1088_0256-307x_23_8_101.pdf"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.113",
+      "doi": "10.4131/jshpreview.7.113",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.7.113.pdf"
+    },
+    {
+      "paper_id": "10.1029_1999gl008397",
+      "doi": "10.1029/1999gl008397",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2011jb008988",
+      "doi": "10.1029/2011jb008988",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2001gl013011",
+      "doi": "10.1029/2001gl013011",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2003gl019132",
+      "doi": "10.1029/2003gl019132",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2000jb900457",
+      "doi": "10.1029/2000jb900457",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1029_2000jb900457.pdf"
+    },
+    {
+      "paper_id": "10.4294_jpe1952.38.19",
+      "doi": "10.4294/jpe1952.38.19",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4294_jpe1952.38.19.pdf"
+    },
+    {
+      "paper_id": "10.1073_pnas.0506811103",
+      "doi": "10.1073/pnas.0506811103",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2012gl053075",
+      "doi": "10.1029/2012gl053075",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2183_pjab.76.103",
+      "doi": "10.2183/pjab.76.103",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2183_pjab.76.103.pdf"
+    },
+    {
+      "paper_id": "10.1029_2004gl019559",
+      "doi": "10.1029/2004gl019559",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1155_2013_502702",
+      "doi": "10.1155/2013/502702",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2004gl020213",
+      "doi": "10.1029/2004gl020213",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1063_1.2822458",
+      "doi": "10.1063/1.2822458",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-1999-0308",
+      "doi": "10.2138/am-1999-0308",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_98gl51952",
+      "doi": "10.1029/98gl51952",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2005jb004251",
+      "doi": "10.1029/2005jb004251",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1107_s0909049505022326",
+      "doi": "10.1107/s0909049505022326",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2001gl013523",
+      "doi": "10.1029/2001gl013523",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2001gl012910",
+      "doi": "10.1029/2001gl012910",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.90.184103",
+      "doi": "10.1103/physrevb.90.184103",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2003gl018762",
+      "doi": "10.1029/2003gl018762",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_1999jb900069",
+      "doi": "10.1029/1999jb900069",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.5940_jcrsj.35.190",
+      "doi": "10.5940/jcrsj.35.190",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.5940_jcrsj.35.190.pdf"
+    },
+    {
+      "paper_id": "10.1029_1999jb900364",
+      "doi": "10.1029/1999jb900364",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2004gl020237",
+      "doi": "10.1029/2004gl020237",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-1999-0303",
+      "doi": "10.2138/am-1999-0303",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1007_s00339-013-7577-7",
+      "doi": "10.1007/s00339-013-7577-7",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1007_s00339-013-7577-7.pdf"
+    },
+    {
+      "paper_id": "10.1029_2007jb005275",
+      "doi": "10.1029/2007jb005275",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_95gl01086",
+      "doi": "10.1029/95gl01086",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1029_95gl01086.pdf"
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.02.004",
+      "doi": "10.1016/j.pepi.2018.02.004",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1016_j.pepi.2018.02.004.pdf"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_17_11_006",
+      "doi": "10.1088/0953-8984/17/11/006",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1088_0953-8984_17_11_006.pdf"
+    },
+    {
+      "paper_id": "10.3390_e15104300",
+      "doi": "10.3390/e15104300",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3390_e15104300.pdf"
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.2001.00437.x",
+      "doi": "10.1046/j.1365-246x.2001.00437.x",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1046_j.1365-246x.2001.00437.x.pdf"
+    },
+    {
+      "paper_id": "10.1073_pnas.240466697",
+      "doi": "10.1073/pnas.240466697",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_91jb02650",
+      "doi": "10.1029/91jb02650",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2005jb004052",
+      "doi": "10.1029/2005jb004052",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_1999gl008446",
+      "doi": "10.1029/1999gl008446",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2004gl019918",
+      "doi": "10.1029/2004gl019918",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2006gl025770",
+      "doi": "10.1029/2006gl025770",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2016gl067970",
+      "doi": "10.1002/2016gl067970",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2465_minerj.17.290",
+      "doi": "10.2465/minerj.17.290",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_minerj.17.290.pdf"
+    },
+    {
+      "paper_id": "10.32908_hthp.v53.1783",
+      "doi": "10.32908/hthp.v53.1783",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_15_10_313",
+      "doi": "10.1088/0953-8984/15/10/313",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1088_0953-8984_15_10_313.pdf"
+    },
+    {
+      "paper_id": "10.2138_am-1997-1-207",
+      "doi": "10.2138/am-1997-1-207",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.15407_mfint.47.06.0601",
+      "doi": "10.15407/mfint.47.06.0601",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.15407_mfint.47.06.0601.pdf"
+    },
+    {
+      "paper_id": "10.32908_hthp.v53.1503",
+      "doi": "10.32908/hthp.v53.1503",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2465_gkk1952.21.69",
+      "doi": "10.2465/gkk1952.21.69",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_gkk1952.21.69.pdf"
+    },
+    {
+      "paper_id": "10.2465_jmps.99.72",
+      "doi": "10.2465/jmps.99.72",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_jmps.99.72.pdf"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.12.120",
+      "doi": "10.4131/jshpreview.12.120",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.12.120.pdf"
+    },
+    {
+      "paper_id": "10.1029_2004gl019639",
+      "doi": "10.1029/2004gl019639",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1107_s0108767305096984",
+      "doi": "10.1107/s0108767305096984",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2020jb020967",
+      "doi": "10.1029/2020jb020967",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_jb095ib05p06943",
+      "doi": "10.1029/jb095ib05p06943",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.90.140102",
+      "doi": "10.1103/physrevb.90.140102",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.90.140102.pdf"
+    },
+    {
+      "paper_id": "10.1093_gji_ggv223",
+      "doi": "10.1093/gji/ggv223",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1093_gji_ggv223.pdf"
+    },
+    {
+      "paper_id": "10.2465_gkk1952.22.195",
+      "doi": "10.2465/gkk1952.22.195",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_gkk1952.22.195.pdf"
+    },
+    {
+      "paper_id": "10.1029_97gl53196",
+      "doi": "10.1029/97gl53196",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1029_97gl53196.pdf"
+    },
+    {
+      "paper_id": "10.7498_aps.62.049101",
+      "doi": "10.7498/aps.62.049101",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.20.262",
+      "doi": "10.4131/jshpreview.20.262",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.20.262.pdf"
+    },
+    {
+      "paper_id": "10.2465_jmps.97.13",
+      "doi": "10.2465/jmps.97.13",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_jmps.97.13.pdf"
+    },
+    {
+      "paper_id": "10.1002_2015gl064400",
+      "doi": "10.1002/2015gl064400",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1002_2015gl064400.pdf"
+    },
+    {
+      "paper_id": "10.1029_2012jb009162",
+      "doi": "10.1029/2012jb009162",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-1999-0309",
+      "doi": "10.2138/am-1999-0309",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.1975.tb06463.x",
+      "doi": "10.1111/j.1365-246x.1975.tb06463.x",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1111_j.1365-246x.1975.tb06463.x.pdf"
+    },
+    {
+      "paper_id": "10.1029_2023jb026879",
+      "doi": "10.1029/2023jb026879",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.3389_fchem.2023.1258389",
+      "doi": "10.3389/fchem.2023.1258389",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3389_fchem.2023.1258389.pdf"
+    },
+    {
+      "paper_id": "10.1063_1.3662491",
+      "doi": "10.1063/1.3662491",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1063_1.3662491.pdf"
+    },
+    {
+      "paper_id": "10.32908_hthp.v53.1807",
+      "doi": "10.32908/hthp.v53.1807",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2010gl044404",
+      "doi": "10.1029/2010gl044404",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1073_pnas.0812150106",
+      "doi": "10.1073/pnas.0812150106",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_0256-307x_23_11_045",
+      "doi": "10.1088/0256-307x/23/11/045",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2015jb012108",
+      "doi": "10.1002/2015jb012108",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1515_zna-2008-1-209",
+      "doi": "10.1515/zna-2008-1-209",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2465_gkk.180109",
+      "doi": "10.2465/gkk.180109",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_gkk.180109.pdf"
+    },
+    {
+      "paper_id": "10.1038_srep22652",
+      "doi": "10.1038/srep22652",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_srep22652.pdf"
+    },
+    {
+      "paper_id": "10.3390_min7100183",
+      "doi": "10.3390/min7100183",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3390_min7100183.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevb.109.094101",
+      "doi": "10.1103/physrevb.109.094101",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.109.094101.pdf"
+    },
+    {
+      "paper_id": "10.1029_2004gl021661",
+      "doi": "10.1029/2004gl021661",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1107_s2053273314099628",
+      "doi": "10.1107/s2053273314099628",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1016_j.epsl.2015.02.023",
+      "doi": "10.1016/j.epsl.2015.02.023",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2004gl019704",
+      "doi": "10.1029/2004gl019704",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1107_s0021889808025417",
+      "doi": "10.1107/s0021889808025417",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1155_2014_289353",
+      "doi": "10.1155/2014/289353",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.12693_aphyspola.140.131",
+      "doi": "10.12693/aphyspola.140.131",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.12693_aphyspola.140.131.pdf"
+    },
+    {
+      "paper_id": "10.1063_1.4967779",
+      "doi": "10.1063/1.4967779",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_3vgz-fnth",
+      "doi": "10.1103/3vgz-fnth",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_3vgz-fnth.pdf"
+    },
+    {
+      "paper_id": "10.1093_gji_ggaf082",
+      "doi": "10.1093/gji/ggaf082",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-1999-0302",
+      "doi": "10.2138/am-1999-0302",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.3390_cryst14100837",
+      "doi": "10.3390/cryst14100837",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3390_cryst14100837.pdf"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_14_44_397",
+      "doi": "10.1088/0953-8984/14/44/397",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.21.272",
+      "doi": "10.4131/jshpreview.21.272",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.21.272.pdf"
+    },
+    {
+      "paper_id": "10.1143_jjap.35.3688",
+      "doi": "10.1143/jjap.35.3688",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2002gl016148",
+      "doi": "10.1029/2002gl016148",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_93gl00479",
+      "doi": "10.1029/93gl00479",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.72",
+      "doi": "10.4131/jshpreview.7.72",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.7.72.pdf"
+    },
+    {
+      "paper_id": "10.1029_2018jb015835",
+      "doi": "10.1029/2018jb015835",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2018gl077764",
+      "doi": "10.1029/2018gl077764",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1029_2018gl077764.pdf"
+    },
+    {
+      "paper_id": "10.1073_pnas.0711174105",
+      "doi": "10.1073/pnas.0711174105",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2016jb013062",
+      "doi": "10.1002/2016jb013062",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2010jb008087",
+      "doi": "10.1029/2010jb008087",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-2017-5966",
+      "doi": "10.2138/am-2017-5966",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1007_s00269-022-01217-2",
+      "doi": "10.1007/s00269-022-01217-2",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1007_s00269-022-01217-2.pdf"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_12_39_306",
+      "doi": "10.1088/0953-8984/12/39/306",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_96gl03951",
+      "doi": "10.1029/96gl03951",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1068_htrt199",
+      "doi": "10.1068/htrt199",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2009.04142.x",
+      "doi": "10.1111/j.1365-246x.2009.04142.x",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1111_j.1365-246x.2009.04142.x.pdf"
+    },
+    {
+      "paper_id": "10.1029_2011gl049915",
+      "doi": "10.1029/2011gl049915",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2006jb004730",
+      "doi": "10.1029/2006jb004730",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2005gl023192",
+      "doi": "10.1029/2005gl023192",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1073_pnas.0805660105",
+      "doi": "10.1073/pnas.0805660105",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.2000.00253.x",
+      "doi": "10.1046/j.1365-246x.2000.00253.x",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1046_j.1365-246x.2000.00253.x.pdf"
+    },
+    {
+      "paper_id": "10.1107_s010876731209530x",
+      "doi": "10.1107/s010876731209530x",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.107.224109",
+      "doi": "10.1103/physrevb.107.224109",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.107.224109.pdf"
+    },
+    {
+      "paper_id": "10.1029_2001gl013549",
+      "doi": "10.1029/2001gl013549",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_24_11_115402",
+      "doi": "10.1088/0953-8984/24/11/115402",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.74.014104",
+      "doi": "10.1103/physrevb.74.014104",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2006jb004546",
+      "doi": "10.1029/2006jb004546",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2013jb010060",
+      "doi": "10.1002/2013jb010060",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2021jb023832",
+      "doi": "10.1029/2021jb023832",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2022jb026311",
+      "doi": "10.1029/2022jb026311",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.32908_hthp.v53.1617",
+      "doi": "10.32908/hthp.v53.1617",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.31857_s0044457x22601407",
+      "doi": "10.31857/s0044457x22601407",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1107_s090904959900028x",
+      "doi": "10.1107/s090904959900028x",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1515_zna-2009-5-615",
+      "doi": "10.1515/zna-2009-5-615",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2020.106491",
+      "doi": "10.1016/j.pepi.2020.106491",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2465_minerj.16.399",
+      "doi": "10.2465/minerj.16.399",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.5194_ejm-37-773-2025",
+      "doi": "10.5194/ejm-37-773-2025",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.5194_ejm-37-773-2025.pdf"
+    },
+    {
+      "paper_id": "10.1029_2001jb000920",
+      "doi": "10.1029/2001jb000920",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2025jb031289",
+      "doi": "10.1029/2025jb031289",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2018gl077982",
+      "doi": "10.1029/2018gl077982",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2016gl069332",
+      "doi": "10.1002/2016gl069332",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1002_2016gl069332.pdf"
+    },
+    {
+      "paper_id": "10.1029_2003jb002860",
+      "doi": "10.1029/2003jb002860",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2018gl081805",
+      "doi": "10.1029/2018gl081805",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2004jb003196",
+      "doi": "10.1029/2004jb003196",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevlett.110.135504",
+      "doi": "10.1103/physrevlett.110.135504",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-2018-6087",
+      "doi": "10.2138/am-2018-6087",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1038_s41598-017-05523-6",
+      "doi": "10.1038/s41598-017-05523-6",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_s41598-017-05523-6.pdf"
+    },
+    {
+      "paper_id": "10.1073_pnas.0401564101",
+      "doi": "10.1073/pnas.0401564101",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.3390_min11030322",
+      "doi": "10.3390/min11030322",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3390_min11030322.pdf"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_24_43_435403",
+      "doi": "10.1088/0953-8984/24/43/435403",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-2015-5312",
+      "doi": "10.2138/am-2015-5312",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1007_s00269-022-01189-3",
+      "doi": "10.1007/s00269-022-01189-3",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1007_s00269-022-01189-3.pdf"
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2005.02642.x",
+      "doi": "10.1111/j.1365-246x.2005.02642.x",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1111_j.1365-246x.2005.02642.x.pdf"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_9_41_005",
+      "doi": "10.1088/0953-8984/9/41/005",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2000rg000088",
+      "doi": "10.1029/2000rg000088",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.1998.00560.x",
+      "doi": "10.1046/j.1365-246x.1998.00560.x",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1046_j.1365-246x.1998.00560.x.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevlett.106.118501",
+      "doi": "10.1103/physrevlett.106.118501",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevlett.106.118501.pdf"
+    },
+    {
+      "paper_id": "10.1103_physreve.103.013203",
+      "doi": "10.1103/physreve.103.013203",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physreve.103.013203.pdf"
+    },
+    {
+      "paper_id": "10.1073_pnas.1013594108",
+      "doi": "10.1073/pnas.1013594108",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1093_gji_ggab394",
+      "doi": "10.1093/gji/ggab394",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1093_gji_ggab394.pdf"
+    },
+    {
+      "paper_id": "10.17485_ijst_v16i12.2507",
+      "doi": "10.17485/ijst/v16i12.2507",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.17485_ijst_v16i12.2507.pdf"
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2004.02549.x",
+      "doi": "10.1111/j.1365-246x.2004.02549.x",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1111_j.1365-246x.2004.02549.x.pdf"
+    },
+    {
+      "paper_id": "10.1002_grl.50875",
+      "doi": "10.1002/grl.50875",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2014gl062888",
+      "doi": "10.1002/2014gl062888",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1002_2014gl062888.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevb.101.024107",
+      "doi": "10.1103/physrevb.101.024107",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.101.024107.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevb.63.224115",
+      "doi": "10.1103/physrevb.63.224115",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.63.224115.pdf"
+    },
+    {
+      "paper_id": "10.1142_s2811086223500073",
+      "doi": "10.1142/s2811086223500073",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.33899_rjs.2020.164475",
+      "doi": "10.33899/rjs.2020.164475",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevlett.108.065701",
+      "doi": "10.1103/physrevlett.108.065701",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2010jb007912",
+      "doi": "10.1029/2010jb007912",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2007.03454.x",
+      "doi": "10.1111/j.1365-246x.2007.03454.x",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1111_j.1365-246x.2007.03454.x.pdf"
+    },
+    {
+      "paper_id": "10.1107_s0108767312095293",
+      "doi": "10.1107/s0108767312095293",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.103.104108",
+      "doi": "10.1103/physrevb.103.104108",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.103.104108.pdf"
+    },
+    {
+      "paper_id": "10.1002_pssb.201046465",
+      "doi": "10.1002/pssb.201046465",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1107_s0108767306094773",
+      "doi": "10.1107/s0108767306094773",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1073_pnas.2410910122",
+      "doi": "10.1073/pnas.2410910122",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1063_1.5126624",
+      "doi": "10.1063/1.5126624",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1063_1.5126624.pdf"
+    },
+    {
+      "paper_id": "10.2138_am-1999-11-1217",
+      "doi": "10.2138/am-1999-11-1217",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2016jb013352",
+      "doi": "10.1002/2016jb013352",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2020jb019964",
+      "doi": "10.1029/2020jb019964",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2010gl045860",
+      "doi": "10.1029/2010gl045860",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2011gl046882",
+      "doi": "10.1029/2011gl046882",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2465_jmps.101.95",
+      "doi": "10.2465/jmps.101.95",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_jmps.101.95.pdf"
+    },
+    {
+      "paper_id": "10.1088_0256-307x_27_9_096201",
+      "doi": "10.1088/0256-307x/27/9/096201",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1098_rsta.2022.0331",
+      "doi": "10.1098/rsta.2022.0331",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1098_rsta.2022.0331.pdf"
+    },
+    {
+      "paper_id": "10.2465_jmps.060316",
+      "doi": "10.2465/jmps.060316",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_jmps.060316.pdf"
+    },
+    {
+      "paper_id": "10.1029_2025gl115280",
+      "doi": "10.1029/2025gl115280",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2011gl046949",
+      "doi": "10.1029/2011gl046949",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.064101",
+      "doi": "10.1103/physrevb.99.064101",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.99.064101.pdf"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.3.264",
+      "doi": "10.4131/jshpreview.3.264",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.3.264.pdf"
+    },
+    {
+      "paper_id": "10.23977_jmpd.2021.050116",
+      "doi": "10.23977/jmpd.2021.050116",
+      "status": "failed",
+      "error": "no OA PDF URL found"
+    },
+    {
+      "paper_id": "10.7498_aps.53.1967",
+      "doi": "10.7498/aps.53.1967",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.7498_aps.68.20190204",
+      "doi": "10.7498/aps.68.20190204",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1073_pnas.1512386112",
+      "doi": "10.1073/pnas.1512386112",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.21883_tp.2022.12.55193.77-22",
+      "doi": "10.21883/tp.2022.12.55193.77-22",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2002gl016722",
+      "doi": "10.1029/2002gl016722",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_98jb00077",
+      "doi": "10.1029/98jb00077",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.21.221",
+      "doi": "10.4131/jshpreview.21.221",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.21.221.pdf"
+    },
+    {
+      "paper_id": "10.1295_koron.52.97",
+      "doi": "10.1295/koron.52.97",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1295_koron.52.97.pdf"
+    },
+    {
+      "paper_id": "10.1029_2008jb006262",
+      "doi": "10.1029/2008jb006262",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.14.173",
+      "doi": "10.4131/jshpreview.14.173",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.14.173.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevlett.101.185502",
+      "doi": "10.1103/physrevlett.101.185502",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevlett.101.185502.pdf"
+    },
+    {
+      "paper_id": "10.12693_aphyspola.115.709",
+      "doi": "10.12693/aphyspola.115.709",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.12693_aphyspola.115.709.pdf"
+    },
+    {
+      "paper_id": "10.1038_srep17188",
+      "doi": "10.1038/srep17188",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_srep17188.pdf"
+    },
+    {
+      "paper_id": "10.1088_0256-307x_25_1_089",
+      "doi": "10.1088/0256-307x/25/1/089",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2006jb004505",
+      "doi": "10.1029/2006jb004505",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2019gl085476",
+      "doi": "10.1029/2019gl085476",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1029_2019gl085476.pdf"
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2009.04338.x",
+      "doi": "10.1111/j.1365-246x.2009.04338.x",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1111_j.1365-246x.2009.04338.x.pdf"
+    },
+    {
+      "paper_id": "10.1107_s010876739607804x",
+      "doi": "10.1107/s010876739607804x",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.7498_aps.49.2443",
+      "doi": "10.7498/aps.49.2443",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1126_sciadv.1600427",
+      "doi": "10.1126/sciadv.1600427",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1038_s41598-020-66340-y",
+      "doi": "10.1038/s41598-020-66340-y",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2019jb018447",
+      "doi": "10.1029/2019jb018447",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2019gl085889",
+      "doi": "10.1029/2019gl085889",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1029_2019gl085889.pdf"
+    },
+    {
+      "paper_id": "10.3390_min9110684",
+      "doi": "10.3390/min9110684",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.5940_jcrsj.43.84",
+      "doi": "10.5940/jcrsj.43.84",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.5940_jcrsj.43.84.pdf"
+    },
+    {
+      "paper_id": "10.1029_2007gc001697",
+      "doi": "10.1029/2007gc001697",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am.2008.2710",
+      "doi": "10.2138/am.2008.2710",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2022jb025475",
+      "doi": "10.1029/2022jb025475",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_8_46_005",
+      "doi": "10.1088/0953-8984/8/46/005",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-1999-1013",
+      "doi": "10.2138/am-1999-1013",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1063_5.0226765",
+      "doi": "10.1063/5.0226765",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_pssb.202400156",
+      "doi": "10.1002/pssb.202400156",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2024gl111276",
+      "doi": "10.1029/2024gl111276",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.4294_jpe1952.43.457",
+      "doi": "10.4294/jpe1952.43.457",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4294_jpe1952.43.457.pdf"
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2021.106784",
+      "doi": "10.1016/j.pepi.2021.106784",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_1999jb900374",
+      "doi": "10.1029/1999jb900374",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1093_gji_ggac180",
+      "doi": "10.1093/gji/ggac180",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1093_gji_ggac180.pdf"
+    },
+    {
+      "paper_id": "10.2138_am-2023-8969",
+      "doi": "10.2138/am-2023-8969",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2465_jmps.97.144",
+      "doi": "10.2465/jmps.97.144",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_jmps.97.144.pdf"
+    },
+    {
+      "paper_id": "10.1088_0256-307x_28_7_076101",
+      "doi": "10.1088/0256-307x/28/7/076101",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1021_acs.inorgchem.7b00774",
+      "doi": "10.1021/acs.inorgchem.7b00774",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.4236_jmp.2012.312238",
+      "doi": "10.4236/jmp.2012.312238",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4236_jmp.2012.312238.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevmaterials.5.113602",
+      "doi": "10.1103/physrevmaterials.5.113602",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevmaterials.5.113602.pdf"
+    },
+    {
+      "paper_id": "10.1093_gji_ggad295",
+      "doi": "10.1093/gji/ggad295",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1093_gji_ggad295.pdf"
+    },
+    {
+      "paper_id": "10.1073_pnas.0405804101",
+      "doi": "10.1073/pnas.0405804101",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_1674-1056_18_11_064",
+      "doi": "10.1088/1674-1056/18/11/064",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1107_s2052520621012713",
+      "doi": "10.1107/s2052520621012713",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.119",
+      "doi": "10.4131/jshpreview.7.119",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.7.119.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevb.97.064106",
+      "doi": "10.1103/physrevb.97.064106",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1038_s41467-021-21170-y",
+      "doi": "10.1038/s41467-021-21170-y",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_s41467-021-21170-y.pdf"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.1.177",
+      "doi": "10.4131/jshpreview.1.177",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.1.177.pdf"
+    },
+    {
+      "paper_id": "10.2465_jmps.061103",
+      "doi": "10.2465/jmps.061103",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_jmps.061103.pdf"
+    },
+    {
+      "paper_id": "10.1029_2008gl036759",
+      "doi": "10.1029/2008gl036759",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1073_pnas.0501800102",
+      "doi": "10.1073/pnas.0501800102",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2014jb011397",
+      "doi": "10.1002/2014jb011397",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1002_2014jb011397.pdf"
+    },
+    {
+      "paper_id": "10.1029_2019jb017868",
+      "doi": "10.1029/2019jb017868",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_14_15_312",
+      "doi": "10.1088/0953-8984/14/15/312",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1073_pnas.2220178120",
+      "doi": "10.1073/pnas.2220178120",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_0256-307x_39_11_116301",
+      "doi": "10.1088/0256-307x/39/11/116301",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.23.103",
+      "doi": "10.4131/jshpreview.23.103",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.23.103.pdf"
+    },
+    {
+      "paper_id": "10.1360_csb1999-44-15-1662",
+      "doi": "10.1360/csb1999-44-15-1662",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1360_csb1999-44-15-1662.pdf"
+    },
+    {
+      "paper_id": "10.48175_ijarsct-7118",
+      "doi": "10.48175/ijarsct-7118",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.48175_ijarsct-7118.pdf"
+    },
+    {
+      "paper_id": "10.1029_2021jb021936",
+      "doi": "10.1029/2021jb021936",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1038_srep34771",
+      "doi": "10.1038/srep34771",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_srep34771.pdf"
+    },
+    {
+      "paper_id": "10.1016_j.fmre.2021.12.013",
+      "doi": "10.1016/j.fmre.2021.12.013",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2015jb012321",
+      "doi": "10.1002/2015jb012321",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.21883_pss.2023.06.56119.38",
+      "doi": "10.21883/pss.2023.06.56119.38",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1186_s40645-025-00695-6",
+      "doi": "10.1186/s40645-025-00695-6",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.102.184309",
+      "doi": "10.1103/physrevb.102.184309",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.102.184309.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevb.65.184104",
+      "doi": "10.1103/physrevb.65.184104",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.93.014103",
+      "doi": "10.1103/physrevb.93.014103",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.3389_feart.2022.849777",
+      "doi": "10.3389/feart.2022.849777",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.96.075136",
+      "doi": "10.1103/physrevb.96.075136",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1038_srep37896",
+      "doi": "10.1038/srep37896",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_srep37896.pdf"
+    },
+    {
+      "paper_id": "10.1093_nsr_nwaa270",
+      "doi": "10.1093/nsr/nwaa270",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1093_nsr_nwaa270.pdf"
+    },
+    {
+      "paper_id": "10.1029_2023gl103614",
+      "doi": "10.1029/2023gl103614",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1073_pnas.1118076108",
+      "doi": "10.1073/pnas.1118076108",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2016gl069963",
+      "doi": "10.1002/2016gl069963",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1063_1.5037668",
+      "doi": "10.1063/1.5037668",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-2020-7279",
+      "doi": "10.2138/am-2020-7279",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2005eo010001",
+      "doi": "10.1029/2005eo010001",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2021jb022568",
+      "doi": "10.1029/2021jb022568",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-2021-7685ccby",
+      "doi": "10.2138/am-2021-7685ccby",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2138_am-2021-7685ccby.pdf"
+    },
+    {
+      "paper_id": "10.1029_2022gl098279",
+      "doi": "10.1029/2022gl098279",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_16_14_005",
+      "doi": "10.1088/0953-8984/16/14/005",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1186_s40645-016-0089-2",
+      "doi": "10.1186/s40645-016-0089-2",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1186_s40645-016-0089-2.pdf"
+    },
+    {
+      "paper_id": "10.3390_min12080922",
+      "doi": "10.3390/min12080922",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3390_min12080922.pdf"
+    },
+    {
+      "paper_id": "10.1007_s00269-016-0869-7",
+      "doi": "10.1007/s00269-016-0869-7",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1007_s00269-016-0869-7.pdf"
+    },
+    {
+      "paper_id": "10.1029_2009jb006709",
+      "doi": "10.1029/2009jb006709",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2023jb028455",
+      "doi": "10.1029/2023jb028455",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_0256-307x_25_5_064",
+      "doi": "10.1088/0256-307x/25/5/064",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevlett.104.208501",
+      "doi": "10.1103/physrevlett.104.208501",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevlett.104.208501.pdf"
+    },
+    {
+      "paper_id": "10.1016_j.rinp.2020.103337",
+      "doi": "10.1016/j.rinp.2020.103337",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2004gl021956",
+      "doi": "10.1029/2004gl021956",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1073_pnas.0506879103",
+      "doi": "10.1073/pnas.0506879103",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-2023-9208",
+      "doi": "10.2138/am-2023-9208",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2138_am-2023-9208.pdf"
+    },
+    {
+      "paper_id": "10.1029_2025gc012502",
+      "doi": "10.1029/2025gc012502",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.7498_aps.73.20240477",
+      "doi": "10.7498/aps.73.20240477",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.7498_aps.73.20240477.pdf"
+    },
+    {
+      "paper_id": "10.1029_2006gl026621",
+      "doi": "10.1029/2006gl026621",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.82.134101",
+      "doi": "10.1103/physrevb.82.134101",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.82.134101.pdf"
+    },
+    {
+      "paper_id": "10.12693_aphyspola.144.99",
+      "doi": "10.12693/aphyspola.144.99",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.5185_amlett.2013.fdm.02",
+      "doi": "10.5185/amlett.2013.fdm.02",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.5185_amlett.2013.fdm.02.pdf"
+    },
+    {
+      "paper_id": "10.1107_s0108767304099027",
+      "doi": "10.1107/s0108767304099027",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1080_08957959.2010.534092",
+      "doi": "10.1080/08957959.2010.534092",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2005gl022802",
+      "doi": "10.1029/2005gl022802",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1029_2005gl022802.pdf"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.12.112",
+      "doi": "10.4131/jshpreview.12.112",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.12.112.pdf"
+    },
+    {
+      "paper_id": "10.1016_j.phpro.2010.01.203",
+      "doi": "10.1016/j.phpro.2010.01.203",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.166",
+      "doi": "10.4131/jshpreview.7.166",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.7.166.pdf"
+    },
+    {
+      "paper_id": "10.2963_jjtp.5.269",
+      "doi": "10.2963/jjtp.5.269",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2963_jjtp.5.269.pdf"
+    },
+    {
+      "paper_id": "10.1103_physreve.92.023103",
+      "doi": "10.1103/physreve.92.023103",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.14.265",
+      "doi": "10.4131/jshpreview.14.265",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.14.265.pdf"
+    },
+    {
+      "paper_id": "10.1002_2016gl068239",
+      "doi": "10.1002/2016gl068239",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2005gl024190",
+      "doi": "10.1029/2005gl024190",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.72.014114",
+      "doi": "10.1103/physrevb.72.014114",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.72.014114.pdf"
+    },
+    {
+      "paper_id": "10.1029_2010jb008179",
+      "doi": "10.1029/2010jb008179",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2016jb013811",
+      "doi": "10.1002/2016jb013811",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1073_pnas.0905920106",
+      "doi": "10.1073/pnas.0905920106",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.064110",
+      "doi": "10.1103/physrevb.99.064110",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2001gl013937",
+      "doi": "10.1029/2001gl013937",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2005gl023045",
+      "doi": "10.1029/2005gl023045",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_96jb03188",
+      "doi": "10.1029/96jb03188",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_18_10_014",
+      "doi": "10.1088/0953-8984/18/10/014",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1073_pnas.252782399",
+      "doi": "10.1073/pnas.252782399",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.95.214412",
+      "doi": "10.1103/physrevb.95.214412",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2002jb001970",
+      "doi": "10.1029/2002jb001970",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_93gl03262",
+      "doi": "10.1029/93gl03262",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.30.140",
+      "doi": "10.4131/jshpreview.30.140",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.30.140.pdf"
+    },
+    {
+      "paper_id": "10.1029_2007jb005239",
+      "doi": "10.1029/2007jb005239",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1080_08957959.2013.833613",
+      "doi": "10.1080/08957959.2013.833613",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2022jb025117",
+      "doi": "10.1029/2022jb025117",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2465_gkk.150104",
+      "doi": "10.2465/gkk.150104",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_gkk.150104.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevb.84.024109",
+      "doi": "10.1103/physrevb.84.024109",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1016_j.epsl.2024.118724",
+      "doi": "10.1016/j.epsl.2024.118724",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1360_n072015-00363",
+      "doi": "10.1360/n072015-00363",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1360_n072015-00363.pdf"
+    },
+    {
+      "paper_id": "10.1038_srep15534",
+      "doi": "10.1038/srep15534",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_srep15534.pdf"
+    },
+    {
+      "paper_id": "10.1029_2012jb009591",
+      "doi": "10.1029/2012jb009591",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_14_44_480",
+      "doi": "10.1088/0953-8984/14/44/480",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1073_pnas.1304827110",
+      "doi": "10.1073/pnas.1304827110",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2016gl069836",
+      "doi": "10.1002/2016gl069836",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevresearch.4.023078",
+      "doi": "10.1103/physrevresearch.4.023078",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1515_zna-2015-0487",
+      "doi": "10.1515/zna-2015-0487",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1038_s41598-021-91180-9",
+      "doi": "10.1038/s41598-021-91180-9",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_s41598-021-91180-9.pdf"
+    },
+    {
+      "paper_id": "10.1111_j.1525-1314.2011.00941.x",
+      "doi": "10.1111/j.1525-1314.2011.00941.x",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2006gl025736",
+      "doi": "10.1029/2006gl025736",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1029_2006gl025736.pdf"
+    },
+    {
+      "paper_id": "10.1143_jjap.38.1454",
+      "doi": "10.1143/jjap.38.1454",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1063_5.0017555",
+      "doi": "10.1063/5.0017555",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1063_5.0017555.pdf"
+    },
+    {
+      "paper_id": "10.3390_ceramics7030078",
+      "doi": "10.3390/ceramics7030078",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3390_ceramics7030078.pdf"
+    },
+    {
+      "paper_id": "10.3390_ma14051258",
+      "doi": "10.3390/ma14051258",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3390_ma14051258.pdf"
+    },
+    {
+      "paper_id": "10.1107_s1600576721009092",
+      "doi": "10.1107/s1600576721009092",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.91.020101",
+      "doi": "10.1103/physrevb.91.020101",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.91.020101.pdf"
+    },
+    {
+      "paper_id": "10.1088_1361-648x_acce16",
+      "doi": "10.1088/1361-648x/acce16",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.3390_min9090562",
+      "doi": "10.3390/min9090562",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3390_min9090562.pdf"
+    },
+    {
+      "paper_id": "10.1016_j.epsl.2021.116973",
+      "doi": "10.1016/j.epsl.2021.116973",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1016_j.epsl.2021.116973.pdf"
+    },
+    {
+      "paper_id": "10.1002_2015jb012667",
+      "doi": "10.1002/2015jb012667",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1186_s40645-020-00333-3",
+      "doi": "10.1186/s40645-020-00333-3",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1186_s40645-020-00333-3.pdf"
+    },
+    {
+      "paper_id": "10.1038_srep33337",
+      "doi": "10.1038/srep33337",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_srep33337.pdf"
+    },
+    {
+      "paper_id": "10.1007_s00269-015-0762-9",
+      "doi": "10.1007/s00269-015-0762-9",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1007_s00269-015-0762-9.pdf"
+    },
+    {
+      "paper_id": "10.1029_2023jb028375",
+      "doi": "10.1029/2023jb028375",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2021gl097262",
+      "doi": "10.1029/2021gl097262",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_2516-1075_ac522b",
+      "doi": "10.1088/2516-1075/ac522b",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1088_2516-1075_ac522b.pdf"
+    },
+    {
+      "paper_id": "10.1029_2024je008678",
+      "doi": "10.1029/2024je008678",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_10_1_025",
+      "doi": "10.1088/0953-8984/10/1/025",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1038_s41598-020-63202-5",
+      "doi": "10.1038/s41598-020-63202-5",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_s41598-020-63202-5.pdf"
+    },
+    {
+      "paper_id": "10.1029_2024gl112270",
+      "doi": "10.1029/2024gl112270",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2023jb028026",
+      "doi": "10.1029/2023jb028026",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2025.107331",
+      "doi": "10.1016/j.pepi.2025.107331",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.26565_2312-4334-2023-2-23",
+      "doi": "10.26565/2312-4334-2023-2-23",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.26565_2312-4334-2023-2-23.pdf"
+    },
+    {
+      "paper_id": "10.1088_1009-1963_16_2_035",
+      "doi": "10.1088/1009-1963/16/2/035",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2465_jmps.230422",
+      "doi": "10.2465/jmps.230422",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_jmps.230422.pdf"
+    },
+    {
+      "paper_id": "10.61326_actanatsci.v5i1.1",
+      "doi": "10.61326/actanatsci.v5i1.1",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.61326_actanatsci.v5i1.1.pdf"
+    },
+    {
+      "paper_id": "10.1016_j.gsf.2024.101915",
+      "doi": "10.1016/j.gsf.2024.101915",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1016_j.crte.2018.06.012",
+      "doi": "10.1016/j.crte.2018.06.012",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1016_j.crte.2018.06.012.pdf"
+    },
+    {
+      "paper_id": "10.1016_j.epsl.2025.119416",
+      "doi": "10.1016/j.epsl.2025.119416",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1051_0004-6361_201935814",
+      "doi": "10.1051/0004-6361/201935814",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevlett.129.025701",
+      "doi": "10.1103/physrevlett.129.025701",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevlett.129.025701.pdf"
+    },
+    {
+      "paper_id": "10.1016_j.physb.2025.417784",
+      "doi": "10.1016/j.physb.2025.417784",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1209_0295-5075_83_39001",
+      "doi": "10.1209/0295-5075/83/39001",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2022gl099116",
+      "doi": "10.1029/2022gl099116",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2465_jmps.150417",
+      "doi": "10.2465/jmps.150417",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_jmps.150417.pdf"
+    },
+    {
+      "paper_id": "10.3390_min9100614",
+      "doi": "10.3390/min9100614",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3390_min9100614.pdf"
+    },
+    {
+      "paper_id": "10.1088_2053-1591_aa8b89",
+      "doi": "10.1088/2053-1591/aa8b89",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.7498_aps.42.1134-2",
+      "doi": "10.7498/aps.42.1134-2",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2025jb031366",
+      "doi": "10.1029/2025jb031366",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_1674-1056_26_11_116202",
+      "doi": "10.1088/1674-1056/26/11/116202",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1016_j.pnsc.2009.09.002",
+      "doi": "10.1016/j.pnsc.2009.09.002",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_1674-1056_21_1_016201",
+      "doi": "10.1088/1674-1056/21/1/016201",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_96jb03270",
+      "doi": "10.1029/96jb03270",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2465_gkk1952.23.105",
+      "doi": "10.2465/gkk1952.23.105",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_gkk1952.23.105.pdf"
+    },
+    {
+      "paper_id": "10.12693_aphyspola.91.659",
+      "doi": "10.12693/aphyspola.91.659",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.12693_aphyspola.91.659.pdf"
+    },
+    {
+      "paper_id": "10.1073_pnas.0508919102",
+      "doi": "10.1073/pnas.0508919102",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-2019-6658",
+      "doi": "10.2138/am-2019-6658",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2024jb030484",
+      "doi": "10.1029/2024jb030484",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-2015-4744",
+      "doi": "10.2138/am-2015-4744",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.5026_jgeography.109.6_859",
+      "doi": "10.5026/jgeography.109.6_859",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.5026_jgeography.109.6_859.pdf"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_14_44_327",
+      "doi": "10.1088/0953-8984/14/44/327",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1063_1.3380848",
+      "doi": "10.1063/1.3380848",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1063_1.3380848.pdf"
+    },
+    {
+      "paper_id": "10.1029_2005rg000186",
+      "doi": "10.1029/2005rg000186",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1016_j.chemgeo.2015.05.001",
+      "doi": "10.1016/j.chemgeo.2015.05.001",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1126_science.1198429",
+      "doi": "10.1126/science.1198429",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1126_science.1198429.pdf"
+    },
+    {
+      "paper_id": "10.1088_0034-4885_68_2_r03",
+      "doi": "10.1088/0034-4885/68/2/r03",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2011gl047160",
+      "doi": "10.1029/2011gl047160",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2011gl050229",
+      "doi": "10.1029/2011gl050229",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2021jb023170",
+      "doi": "10.1029/2021jb023170",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2138_am-2025-9927",
+      "doi": "10.2138/am-2025-9927",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.7498_aps.49.2472",
+      "doi": "10.7498/aps.49.2472",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1039_d3ma00537b",
+      "doi": "10.1039/d3ma00537b",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1016_j.epsl.2023.118516",
+      "doi": "10.1016/j.epsl.2023.118516",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2017.01.003",
+      "doi": "10.1016/j.pepi.2017.01.003",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1038_s41467-018-07265-z",
+      "doi": "10.1038/s41467-018-07265-z",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_s41467-018-07265-z.pdf"
+    },
+    {
+      "paper_id": "10.1107_s0108767310098946",
+      "doi": "10.1107/s0108767310098946",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2465_gkk.190107",
+      "doi": "10.2465/gkk.190107",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_gkk.190107.pdf"
+    },
+    {
+      "paper_id": "10.1016_j.chphi.2024.100574",
+      "doi": "10.1016/j.chphi.2024.100574",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2008gc002280",
+      "doi": "10.1029/2008gc002280",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1088_0253-6102_66_5_571",
+      "doi": "10.1088/0253-6102/66/5/571",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1007_s00269-019-01024-2",
+      "doi": "10.1007/s00269-019-01024-2",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1007_s00269-019-01024-2.pdf"
+    },
+    {
+      "paper_id": "10.1038_srep18347",
+      "doi": "10.1038/srep18347",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_srep18347.pdf"
+    },
+    {
+      "paper_id": "10.1038_ncomms15735",
+      "doi": "10.1038/ncomms15735",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_ncomms15735.pdf"
+    },
+    {
+      "paper_id": "10.1107_s205327331409603x",
+      "doi": "10.1107/s205327331409603x",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2002gl016394",
+      "doi": "10.1029/2002gl016394",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevmaterials.2.083608",
+      "doi": "10.1103/physrevmaterials.2.083608",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.98.054102",
+      "doi": "10.1103/physrevb.98.054102",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.98.054102.pdf"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.3.19",
+      "doi": "10.4131/jshpreview.3.19",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.3.19.pdf"
+    },
+    {
+      "paper_id": "10.3390_cryst13081258",
+      "doi": "10.3390/cryst13081258",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3390_cryst13081258.pdf"
+    },
+    {
+      "paper_id": "10.2465_gkk1952.26.15",
+      "doi": "10.2465/gkk1952.26.15",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_gkk1952.26.15.pdf"
+    },
+    {
+      "paper_id": "10.1073_pnas.1917096117",
+      "doi": "10.1073/pnas.1917096117",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1063_1.4926887",
+      "doi": "10.1063/1.4926887",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1063_1.4926887.pdf"
+    },
+    {
+      "paper_id": "10.21883_ftt.2022.11.53326.386",
+      "doi": "10.21883/ftt.2022.11.53326.386",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.3724_j.issn.1007-2802.20240130",
+      "doi": "10.3724/j.issn.1007-2802.20240130",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3724_j.issn.1007-2802.20240130.pdf"
+    },
+    {
+      "paper_id": "10.1016_j.epsl.2023.118296",
+      "doi": "10.1016/j.epsl.2023.118296",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2465_gkk1952.27.11",
+      "doi": "10.2465/gkk1952.27.11",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2465_gkk1952.27.11.pdf"
+    },
+    {
+      "paper_id": "10.1002_2016gl068377",
+      "doi": "10.1002/2016gl068377",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2023gl102740",
+      "doi": "10.1029/2023gl102740",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1295_koron.59.101",
+      "doi": "10.1295/koron.59.101",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1295_koron.59.101.pdf"
+    },
+    {
+      "paper_id": "10.4294_zisin1948.44.supplement_183",
+      "doi": "10.4294/zisin1948.44.supplement_183",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4294_zisin1948.44.supplement_183.pdf"
+    },
+    {
+      "paper_id": "10.1029_2019gl086296",
+      "doi": "10.1029/2019gl086296",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_jgrb.50360",
+      "doi": "10.1002/jgrb.50360",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.5194_nhess-12-1841-2012",
+      "doi": "10.5194/nhess-12-1841-2012",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.5194_nhess-12-1841-2012.pdf"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.18.351",
+      "doi": "10.4131/jshpreview.18.351",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.18.351.pdf"
+    },
+    {
+      "paper_id": "10.1063_1.2976128",
+      "doi": "10.1063/1.2976128",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.92.085142",
+      "doi": "10.1103/physrevb.92.085142",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.92.085142.pdf"
+    },
+    {
+      "paper_id": "10.3390_min9120762",
+      "doi": "10.3390/min9120762",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3390_min9120762.pdf"
+    },
+    {
+      "paper_id": "10.2138_am-2022-8546",
+      "doi": "10.2138/am-2022-8546",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2138_am-2022-8546.pdf"
+    },
+    {
+      "paper_id": "10.2138_am-2022-8559",
+      "doi": "10.2138/am-2022-8559",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2138_am-2022-8559.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevb.76.064123",
+      "doi": "10.1103/physrevb.76.064123",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2004gl022204",
+      "doi": "10.1029/2004gl022204",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.094113",
+      "doi": "10.1103/physrevb.99.094113",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.99.094113.pdf"
+    },
+    {
+      "paper_id": "10.1029_2006gl026150",
+      "doi": "10.1029/2006gl026150",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1016_j.chphi.2023.100342",
+      "doi": "10.1016/j.chphi.2023.100342",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1038_s43246-025-00792-5",
+      "doi": "10.1038/s43246-025-00792-5",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_s43246-025-00792-5.pdf"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.30.102",
+      "doi": "10.4131/jshpreview.30.102",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4131_jshpreview.30.102.pdf"
+    },
+    {
+      "paper_id": "10.1038_s41467-021-22185-1",
+      "doi": "10.1038/s41467-021-22185-1",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_s41467-021-22185-1.pdf"
+    },
+    {
+      "paper_id": "10.1073_pnas.0808549106",
+      "doi": "10.1073/pnas.0808549106",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1063_5.0007557",
+      "doi": "10.1063/5.0007557",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1063_5.0009821",
+      "doi": "10.1063/5.0009821",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2014gl060473",
+      "doi": "10.1002/2014gl060473",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1016_j.hybadv.2024.100211",
+      "doi": "10.1016/j.hybadv.2024.100211",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1295_koron.58.56",
+      "doi": "10.1295/koron.58.56",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1295_koron.58.56.pdf"
+    },
+    {
+      "paper_id": "10.1029_2017jb015349",
+      "doi": "10.1029/2017jb015349",
+      "status": "success",
+      "source": "direct_http:openalex",
+      "path": "artifacts/pdfs/10.1029_2017jb015349.pdf"
+    },
+    {
+      "paper_id": "10.1029_2021gl096219",
+      "doi": "10.1029/2021gl096219",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2312_gfz.syserde.02.02.8",
+      "doi": "10.2312/gfz.syserde.02.02.8",
+      "status": "failed",
+      "error": "no OA PDF URL found"
+    },
+    {
+      "paper_id": "10.1002_2017gl076536",
+      "doi": "10.1002/2017gl076536",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1002_2017gl076536.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevb.102.104112",
+      "doi": "10.1103/physrevb.102.104112",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.102.104112.pdf"
+    },
+    {
+      "paper_id": "10.1029_2020jb020337",
+      "doi": "10.1029/2020jb020337",
+      "status": "success",
+      "source": "direct_http:openalex",
+      "path": "artifacts/pdfs/10.1029_2020jb020337.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevb.107.184112",
+      "doi": "10.1103/physrevb.107.184112",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.107.184112.pdf"
+    },
+    {
+      "paper_id": "10.2138_am-2019-6913",
+      "doi": "10.2138/am-2019-6913",
+      "status": "success",
+      "source": "direct_http:openalex",
+      "path": "artifacts/pdfs/10.2138_am-2019-6913.pdf"
+    },
+    {
+      "paper_id": "10.1038_s41467-021-26115-z",
+      "doi": "10.1038/s41467-021-26115-z",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_s41467-021-26115-z.pdf"
+    },
+    {
+      "paper_id": "10.1107_s0108767312098972",
+      "doi": "10.1107/s0108767312098972",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.184103",
+      "doi": "10.1103/physrevb.99.184103",
+      "status": "success",
+      "source": "direct_http:openalex",
+      "path": "artifacts/pdfs/10.1103_physrevb.99.184103.pdf"
+    },
+    {
+      "paper_id": "10.1029_2010gl044310",
+      "doi": "10.1029/2010gl044310",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2013.06.009",
+      "doi": "10.1016/j.pepi.2013.06.009",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.84.134417",
+      "doi": "10.1103/physrevb.84.134417",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.84.134417.pdf"
+    },
+    {
+      "paper_id": "10.2138_am-2020-7309",
+      "doi": "10.2138/am-2020-7309",
+      "status": "success",
+      "source": "direct_http:openalex",
+      "path": "artifacts/pdfs/10.2138_am-2020-7309.pdf"
+    },
+    {
+      "paper_id": "10.4401_ag-8397",
+      "doi": "10.4401/ag-8397",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4401_ag-8397.pdf"
+    },
+    {
+      "paper_id": "10.1029_2009gl041583",
+      "doi": "10.1029/2009gl041583",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1140_epjp_s13360-022-03211-7",
+      "doi": "10.1140/epjp/s13360-022-03211-7",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1140_epjp_s13360-022-03211-7.pdf"
+    },
+    {
+      "paper_id": "10.1088_0022-3727_40_17_047",
+      "doi": "10.1088/0022-3727/40/17/047",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.106.054103",
+      "doi": "10.1103/physrevb.106.054103",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.106.054103.pdf"
+    },
+    {
+      "paper_id": "10.1038_s41467-024-48665-8",
+      "doi": "10.1038/s41467-024-48665-8",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1360_n072017-00111",
+      "doi": "10.1360/n072017-00111",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1360_n072017-00111.pdf"
+    },
+    {
+      "paper_id": "10.1038_s41467-022-30100-5",
+      "doi": "10.1038/s41467-022-30100-5",
+      "status": "success",
+      "source": "direct_http:openalex",
+      "path": "artifacts/pdfs/10.1038_s41467-022-30100-5.pdf"
+    },
+    {
+      "paper_id": "10.1029_2000gl012105",
+      "doi": "10.1029/2000gl012105",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.2183_pjab.68.161",
+      "doi": "10.2183/pjab.68.161",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.2183_pjab.68.161.pdf"
+    },
+    {
+      "paper_id": "10.4401_ag-5107",
+      "doi": "10.4401/ag-5107",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.4401_ag-5107.pdf"
+    },
+    {
+      "paper_id": "10.32523_2616-6836-2020-131-2-35-41",
+      "doi": "10.32523/2616-6836-2020-131-2-35-41",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.93.155165",
+      "doi": "10.1103/physrevb.93.155165",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2017gl073294",
+      "doi": "10.1002/2017gl073294",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1002_2017gl073294.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevb.90.195205",
+      "doi": "10.1103/physrevb.90.195205",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.90.195205.pdf"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_26_50_505402",
+      "doi": "10.1088/0953-8984/26/50/505402",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1093_gji_ggu045",
+      "doi": "10.1093/gji/ggu045",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1093_gji_ggu045.pdf"
+    },
+    {
+      "paper_id": "10.1088_0965-0393_22_2_025020",
+      "doi": "10.1088/0965-0393/22/2/025020",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1029_2004jb003272",
+      "doi": "10.1029/2004jb003272",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.3390_min9110650",
+      "doi": "10.3390/min9110650",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.3390_min9110650.pdf"
+    },
+    {
+      "paper_id": "10.1073_pnas.1909446116",
+      "doi": "10.1073/pnas.1909446116",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1103_physrevb.103.054401",
+      "doi": "10.1103/physrevb.103.054401",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.103.054401.pdf"
+    },
+    {
+      "paper_id": "10.1103_physrevb.84.245129",
+      "doi": "10.1103/physrevb.84.245129",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1103_physrevb.84.245129.pdf"
+    },
+    {
+      "paper_id": "10.1029_2020jb020783",
+      "doi": "10.1029/2020jb020783",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1029_2020jb020783.pdf"
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.12.005",
+      "doi": "10.1016/j.pepi.2018.12.005",
+      "status": "success",
+      "source": "http:openalex",
+      "path": "artifacts/pdfs/10.1016_j.pepi.2018.12.005.pdf"
+    },
+    {
+      "paper_id": "10.2138_am-2015-5311",
+      "doi": "10.2138/am-2015-5311",
+      "status": "failed",
+      "error": "no OA PDF available via HTTP"
+    },
+    {
+      "paper_id": "10.1002_2015jb012123",
+      "doi": "10.1002/2015jb012123",
+      "status": "success",
+      "source": "direct_http:unpaywall",
+      "path": "artifacts/pdfs/10.1002_2015jb012123.pdf"
+    },
+    {
+      "paper_id": "10.1038_s41561-025-01725-0",
+      "doi": "10.1038/s41561-025-01725-0",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_s41561-025-01725-0.pdf"
+    },
+    {
+      "paper_id": "10.1038_s41598-021-00403-6",
+      "doi": "10.1038/s41598-021-00403-6",
+      "status": "success",
+      "source": "http:unpaywall",
+      "path": "artifacts/pdfs/10.1038_s41598-021-00403-6.pdf"
+    }
+  ]
+}

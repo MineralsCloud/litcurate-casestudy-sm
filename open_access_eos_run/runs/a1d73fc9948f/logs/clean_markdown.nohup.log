@@ -1,0 +1,282 @@
+INFO litcurate.pipeline: Running stage: clean_markdown
+INFO litcurate.pipeline: Completed stage clean_markdown — Cleaned markdown for 190 papers
+Stage completed: clean_markdown
+Run ID: a1d73fc9948f
+╭───────────────────────────╮
+│ clean_markdown            │
+│ Cleaned markdown manifest │
+╰───────────────────────────╯
+Path: 
+/home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifact
+s/clean_manifest.json
+
+{
+  "cleaned": [
+    {
+      "paper_id": "10.1088_0256-307x_23_8_101",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1088_0256-307x_23_8_101.md",
+      "source_chars": 20613,
+      "cleaned_chars": 18494,
+      "strip_fraction": 0.1028,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.113",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.7.113.md",
+      "source_chars": 9686,
+      "cleaned_chars": 8682,
+      "strip_fraction": 0.1037,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_2000jb900457",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_2000jb900457.md",
+      "source_chars": 55982,
+      "cleaned_chars": 40609,
+      "strip_fraction": 0.2746,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4294_jpe1952.38.19",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4294_jpe1952.38.19.md",
+      "source_chars": 102242,
+      "cleaned_chars": 87750,
+      "strip_fraction": 0.1417,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2183_pjab.76.103",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2183_pjab.76.103.md",
+      "source_chars": 23300,
+      "cleaned_chars": 20547,
+      "strip_fraction": 0.1182,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.5940_jcrsj.35.190",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.5940_jcrsj.35.190.md",
+      "source_chars": 16458,
+      "cleaned_chars": 16458,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1007_s00339-013-7577-7",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1007_s00339-013-7577-7.md",
+      "source_chars": 33676,
+      "cleaned_chars": 33676,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_95gl01086",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_95gl01086.md",
+      "source_chars": 17024,
+      "cleaned_chars": 14038,
+      "strip_fraction": 0.1754,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.02.004",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1016_j.pepi.2018.02.004.md",
+      "source_chars": 103181,
+      "cleaned_chars": 80332,
+      "strip_fraction": 0.2214,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1088_0953-8984_17_11_006",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1088_0953-8984_17_11_006.md",
+      "source_chars": 14829,
+      "cleaned_chars": 13326,
+      "strip_fraction": 0.1014,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3390_e15104300",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3390_e15104300.md",
+      "source_chars": 25435,
+      "cleaned_chars": 20942,
+      "strip_fraction": 0.1766,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.2001.00437.x",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1046_j.1365-246x.2001.00437.x.md",
+      "source_chars": 69793,
+      "cleaned_chars": 62086,
+      "strip_fraction": 0.1104,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_minerj.17.290",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_minerj.17.290.md",
+      "source_chars": 43491,
+      "cleaned_chars": 39852,
+      "strip_fraction": 0.0837,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1088_0953-8984_15_10_313",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1088_0953-8984_15_10_313.md",
+      "source_chars": 238849,
+      "cleaned_chars": 233481,
+      "strip_fraction": 0.0225,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.15407_mfint.47.06.0601",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.15407_mfint.47.06.0601.md",
+      "source_chars": 37571,
+      "cleaned_chars": 33125,
+      "strip_fraction": 0.1183,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_gkk1952.21.69",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_gkk1952.21.69.md",
+      "source_chars": 24592,
+      "cleaned_chars": 24592,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_jmps.99.72",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_jmps.99.72.md",
+      "source_chars": 21191,
+      "cleaned_chars": 16442,
+      "strip_fraction": 0.2241,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.12.120",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.12.120.md",
+      "source_chars": 14740,
+      "cleaned_chars": 14740,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.90.140102",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.90.140102.md",
+      "source_chars": 18205,
+      "cleaned_chars": 18205,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1093_gji_ggv223",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1093_gji_ggv223.md",
+      "source_chars": 54632,
+      "cleaned_chars": 43467,
+      "strip_fraction": 0.2044,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_gkk1952.22.195",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_gkk1952.22.195.md",
+      "source_chars": 9872,
+      "cleaned_chars": 9872,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_97gl53196",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_97gl53196.md",
+      "source_chars": 22352,
+      "cleaned_chars": 18827,
+      "strip_fraction": 0.1577,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.20.262",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.20.262.md",
+      "source_chars": 14476,
+      "cleaned_chars": 14476,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_jmps.97.13",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_jmps.97.13.md",
+      "source_chars": 27128,
+      "cleaned_chars": 20762,
+      "strip_fraction": 0.2347,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1002_2015gl064400",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1002_2015gl064400.md",
+      "source_chars": 41704,
+      "cleaned_chars": 39710,
+      "strip_fraction": 0.0478,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.1975.tb06463.x",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1111_j.1365-246x.1975.tb06463.x.md",
+      "source_chars": 52641,
+      "cleaned_chars": 47147,
+      "strip_fraction": 0.1044,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3389_fchem.2023.1258389",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3389_fchem.2023.1258389.md",
+      "source_chars": 43272,
+      "cleaned_chars": 30058,
+      "strip_fraction": 0.3054,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1063_1.3662491",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1063_1.3662491.md",
+      "source_chars": 28003,
+      "cleaned_chars": 23473,
+      "strip_fraction": 0.1618,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_gkk.180109",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_gkk.180109.md",
+      "source_chars": 20603,
+      "cleaned_chars": 20603,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_srep22652",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_srep22652.md",
+      "source_
+
+... truncated

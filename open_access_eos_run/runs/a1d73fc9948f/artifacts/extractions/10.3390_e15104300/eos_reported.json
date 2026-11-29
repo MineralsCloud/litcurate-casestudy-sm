@@ -1,0 +1,53 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.3390_e15104300",
+  "extracted_at": "2026-11-15T05:57:55.896822Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "CaSiO3 perovskite (CaPv)",
+        "composition": "CaSiO3",
+        "structure": "cubic perovskite",
+        "sample": "Table 1, thermoelastic parameters of cubic CaSiO3 perovskite",
+        "eos_model": "third-order Birch-Murnaghan",
+        "method": "fit of experimental volume-pressure data (Shim et al. [20]); used to correct AIMD pressures in this study",
+        "V0": 45.58,
+        "V0_unit": "Å3",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "fitted",
+        "K0": 236,
+        "K0_unit": "GPa",
+        "K0_name": "K_T0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 3.9,
+        "Kp_name": "K'_T0",
+        "Kp_determination": "fitted",
+        "T_ref": 300,
+        "T_ref_unit": "K",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "cited",
+        "evidence": "A fit of the volume-pressure data yielded volume and bulk modulus values of V0 = 45.58 Å3, KT0 = 236 GPa and K'T0 = 3.9 [20] for a third-order Birch-Murnaghan EOS [21]. Table 1: V0 (Å3) 45.58 a; KT0 (GPa) 236 a; K'T0 3.9 a. a The parameters are from Shim et al. [20]. Key: KT0, isothermal bulk modulus at 0 GPa and 300 K; K'T0, first pressure derivation of the bulk modulus; V0, volume at 0 GPa and 300 K.",
+        "confidence": 0.97,
+        "extra_info": {
+          "thermal_pressure_parameters_this_study": {
+            "alpha_KT(V0,T)": "0.0083(3) GPa/K",
+            "(dKT/dT)_V": "-0.0031(31) GPa/K",
+            "note": "Least squares fit of high-temperature AIMD data from this study, used in thermal pressure EOS Pth"
+          },
+          "static_parameters_source": "Shim et al. [20], experimental study",
+          "this_study_method": "ab initio molecular dynamics (AIMD, VASP, PAW, GGA-PBE, 135-atom supercell, NVT) up to 175 GPa and 4000 K"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

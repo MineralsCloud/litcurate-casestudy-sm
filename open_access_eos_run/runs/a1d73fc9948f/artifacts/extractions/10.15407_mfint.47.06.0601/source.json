@@ -1,0 +1,22 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.15407_mfint.47.06.0601",
+  "extracted_at": "2026-11-15T06:00:37.658441Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.15407/mfint.47.06.0601",
+    "title": "Exploring the High-Pressure Equation of State in Earth’s Mantle with a Focus on the MgSiO3−MgO System",
+    "year": 2025,
+    "source_type": "journal",
+    "authors": [],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "METALLOFIZIKA I NOVEISHIE TEKHNOLOGII"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

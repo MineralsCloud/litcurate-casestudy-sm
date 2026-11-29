@@ -1,0 +1,24 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.12693_aphyspola.115.709",
+  "extracted_at": "2026-11-15T06:21:33.662542Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.12693/aphyspola.115.709",
+    "title": "Pressure Dependence of Interatomic Separation and Thermal Expansivity for Alkali Halides and Periclase (MgO)",
+    "year": 2009,
+    "source_type": "journal",
+    "authors": [
+      "Quan Liu"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Acta Physica Polonica A"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.2183_pjab.76.103",
+  "extracted_at": "2026-11-15T05:56:12.789293Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.2183/pjab.76.103",
+    "title": "Compressibility of Mg0.9Al0.2Si0.9O3 perovskite",
+    "year": 2000,
+    "source_type": "journal",
+    "authors": [
+      "Atsushi Kubo",
+      "Takehiko Yagi",
+      "Shigeaki Ono",
+      "Masaki Akaogi"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Proceedings of the Japan Academy Series B"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

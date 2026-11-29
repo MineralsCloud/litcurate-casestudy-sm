@@ -1,0 +1,24 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.2465_gkk1952.27.11",
+  "extracted_at": "2026-11-15T06:26:59.372329Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.2465/gkk1952.27.11",
+    "title": "Minerals and Rocks in the Earth's Lower Mantle.",
+    "year": 1998,
+    "source_type": "journal",
+    "authors": [
+      "Nobumasa Funamori"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Journal of the Mineralogical Society of Japan"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

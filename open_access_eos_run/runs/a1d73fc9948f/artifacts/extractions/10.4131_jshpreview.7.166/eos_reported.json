@@ -1,0 +1,89 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.4131_jshpreview.7.166",
+  "extracted_at": "2026-11-15T06:25:04.180487Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "wüstite (FeO), AF rhombohedrally distorted B1 (rB1)",
+        "composition": "FeO (stoichiometric)",
+        "structure": "rhombohedrally distorted B1 (rB1), antiferromagnetic",
+        "sample": "first-principles GGA calculation (this study)",
+        "eos_model": "Murnaghan",
+        "method": "first-principles plane-wave pseudopotential calculation (GGA), static, zero temperature; least-squares fit to Murnaghan's equation of state",
+        "K0": 180,
+        "K0_unit": "GPa",
+        "K0_name": "B0",
+        "K0_type": "unknown",
+        "K0_determination": "fitted",
+        "Kp": 3.55,
+        "Kp_name": "B'",
+        "Kp_determination": "fitted",
+        "T_ref": 0,
+        "T_ref_unit": "K",
+        "P_ref": "zero pressure",
+        "origin": "this_study",
+        "evidence": "Table 1. Equation of state parameters and magnetic moments of MnO and FeO at zero pressure... FeO GGA: Bo (Gpa) 180, B' 3.55, a0 (Å) 4.28, Moment 3.43. 'The least-squares-fitted curves to Murnaghan's equation of state are shown.' 'all of our calculations are for stoichiometry materials at zero temperature.'",
+        "confidence": 0.9,
+        "extra_info": {
+          "a0_lattice_parameter": "4.28 Å",
+          "magnetic_moment": "3.43 μB",
+          "note": "No V0 reported; only cubic lattice parameter a0 given"
+        }
+      },
+      {
+        "phase": "wüstite (FeO), AF rB1 (experimental)",
+        "composition": "FeO",
+        "structure": "rhombohedrally distorted B1 (rB1), antiferromagnetic",
+        "sample": "experimental literature value (McCammon et al., Phys.Chem.Miner., 10, 106 (1984))",
+        "eos_model": "unspecified",
+        "method": "experiment (literature value tabulated for comparison)",
+        "K0": 142,
+        "K0_unit": "Gpa",
+        "K0_name": "B0",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "P_ref": "zero pressure",
+        "origin": "cited",
+        "evidence": "Table 1: FeO Exp. Bo (Gpa) 142^e; a0 (Å) 4.334^e. Footnote e: C.A.McCammon et al., Phys.Chem.Miner., 10, 106(1984).",
+        "confidence": 0.85,
+        "extra_info": {
+          "a0_lattice_parameter": "4.334 Å",
+          "reference": "McCammon et al. (1984)",
+          "note": "No K' reported for this source; no V0, only lattice parameter a0"
+        }
+      },
+      {
+        "phase": "wüstite (FeO), AF rB1 (experimental)",
+        "composition": "FeO",
+        "structure": "rhombohedrally distorted B1 (rB1), antiferromagnetic",
+        "sample": "experimental literature value (Jackson et al., J.Geophys.Res., 95, 21671 (1990))",
+        "eos_model": "unspecified",
+        "method": "experiment (literature value tabulated for comparison)",
+        "K0": 180,
+        "K0_unit": "Gpa",
+        "K0_name": "B0",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "Kp": 4.9,
+        "Kp_name": "B'",
+        "Kp_determination": "unknown",
+        "P_ref": "zero pressure",
+        "origin": "cited",
+        "evidence": "Table 1: FeO Exp. Bo (Gpa) 180^f; B' 4.9^f. Footnote f: I.Jackson et al., J.Geophys.Res., 95, 21671(1990).",
+        "confidence": 0.85,
+        "extra_info": {
+          "reference": "Jackson et al. (1990)",
+          "note": "No V0 or a0 attributed to this source"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

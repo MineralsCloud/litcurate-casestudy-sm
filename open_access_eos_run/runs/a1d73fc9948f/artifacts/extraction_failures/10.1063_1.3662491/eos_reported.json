@@ -1,0 +1,41 @@
+{
+  "paper_id": "10.1063_1.3662491",
+  "schema": "eos_reported",
+  "error": "Extraction for eos_reported failed validation: 'eos_entries' is a required property; Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)",
+  "validation_errors": [
+    "'eos_entries' is a required property",
+    "Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)"
+  ],
+  "payload": {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "structure": "cubic (rock salt)",
+    "sample": "nanocrystalline MgO, 20 nm crystallite size, run #1, no pressure medium (non-hydrostatic), max P 46 GPa",
+    "eos_model": "third order Birch-Murnaghan",
+    "method": "high-pressure synchrotron x-ray diffraction in diamond-anvil cell",
+    "V0": 74.9,
+    "V0_unit": "Å^3",
+    "V0_name": "V0",
+    "V0_basis": "unit_cell",
+    "V0_determination": "measured",
+    "K0": "185.8 (±0.4)",
+    "K0_unit": "GPa",
+    "K0_name": "K_T0",
+    "K0_type": "isothermal",
+    "K0_determination": "fitted",
+    "Kp": 4.0,
+    "Kp_name": "(∂K_T/∂P)_T0",
+    "Kp_determination": "fixed",
+    "P_ref": 0,
+    "P_ref_unit": "GPa",
+    "origin": "this_study",
+    "evidence": "Table I: This study (run #1), 20 nm, no medium, 46 GPa, K_T0 = 185.8 (±0.4) GPa; text: 'the zero pressure bulk modulus increases by about 27% from 145.8 GPa under hydrostatic conditions ... to 185.8 GPa under non-hydrostatic conditions' with '(∂K_T/∂P)_T0 = 4'. 'V0 was always constrained to 74.9 Å^3 in the least-square fitting.'",
+    "confidence": 0.95,
+    "extra_info": {
+      "stress_condition": "non-hydrostatic",
+      "note": "ambient unit cell volume measured outside DAC: 74.90 (±0.03) Å^3; in DAC before compression: 74.91 (±0.04) Å^3"
+    }
+  },
+  "raw_response_preview": "```json\n{\n  \"eos_entries\": [\n    {\n      \"phase\": \"periclase (MgO)\",\n      \"composition\": \"MgO\",\n      \"structure\": \"cubic (rock salt)\",\n      \"sample\": \"nanocrystalline MgO, 20 nm crystallite size, run #1, no pressure medium (non-hydrostatic), max P 46 GPa\",\n      \"eos_model\": \"third order Birch-Murnaghan\",\n      \"method\": \"high-pressure synchrotron x-ray diffraction in diamond-anvil cell\",\n      \"V0\": 74.9,\n      \"V0_unit\": \"Å^3\",\n      \"V0_name\": \"V0\",\n      \"V0_basis\": \"unit_cell\",\n      \"V0_determination\": \"measured\",\n      \"K0\": \"185.8 (±0.4)\",\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"K_T0\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": 4.0,\n      \"Kp_name\": \"(∂K_T/∂P)_T0\",\n      \"Kp_determination\": \"fixed\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"this_study\",\n      \"evidence\": \"Table I: This study (run #1), 20 nm, no medium, 46 GPa, K_T0 = 185.8 (±0.4) GPa; text: 'the zero pressure bulk modulus increases by about 27% from 145.8 GPa under hydrostatic conditions ... to 185.8 GPa under non-hydrostatic conditions' with '(∂K_T/∂P)_T0 = 4'. 'V0 was always constrained to 74.9 Å^3 in the least-square fitting.'\",\n      \"confidence\": 0.95,\n      \"extra_info\": {\n        \"stress_condition\": \"non-hydrostatic\",\n        \"note\": \"ambient unit cell volume measured outside DAC: 74.90 (±0.03) Å^3; in DAC before compression: 74.91 (±0.04) Å^3\"\n      }\n    },\n    {\n      \"phase\": \"periclase (MgO)\",\n      \"composition\": \"MgO\",\n      \"structure\": \"cubic (rock salt)\",\n      \"sample\": \"nanocrystalline MgO, 20 nm crystallite size, run #1, no pressure medium (non-hydrostatic), max P 46 GPa; K' free fit\",\n      \"eos_model\": \"third order Birch-Murnaghan\",\n      \"method\": \"high-pressure synchrotron x-ray diffraction in diamond-anvil cell\",\n      \"V0\": 74.9,\n      \"V0_unit\": \"Å^3\",\n      \"V0_name\": \"V0\",\n      \"V0_basis\": \"unit_cell\",\n      \"V0_determination\": \"measured\",\n      \"K0\": \"183.9 (±1.2)\",\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"K_T0\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"fitted\",\n      \"Kp_name\": \"(∂K_T/∂P)_T0\",\n      \"Kp_determination\": \"fitted\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"this_study\",\n      \"evidence\": \"Table I: This study (run #1), 20 nm, no medium, 46 GPa, K_T0 = 183.9 (±1.2) GPa (fit with unconstrained (∂K_T/∂P)_T0). 'V0 was always constrained to 74.9 Å^3 in the least-square fitting.'\",\n      \"confidence\": 0.75,\n      \"extra_info\": {\n        \"stress_condition\": \"non-hydrostatic\",\n        \"note\": \"fitted (∂K_T/∂P)_T0 value not legible in provided table\"\n      }\n    },\n    {\n      \"phase\": \"periclase (MgO)\",\n      \"composition\": \"MgO\",\n      \"structure\": \"cubic (rock salt)\",\n      \"sample\": \"nanocrystalline MgO, 20 nm crystallite size, run #1, no pressure medium (non-hydrostatic); fit with K_T0 fixed to 152.2 GPa\",\n      \"eos_model\": \"third order Birch-Murnaghan\",\n      \"method\": \"high-pressure synchrotron x-ray diffraction in diamond-anvil cell\",\n      \"V0\": 74.9,\n      \"V0_unit\": \"Å^3\",\n      \"V0_name\": \"V0\",\n      \"V0_basis\": \"unit_cell\",\n      \"V0_determination\": \"measured\",\n      \"K0\": \"152.2 (fixed)\",\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"K_T0\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"assumed\",\n      \"Kp_name\": \"(∂K_T/∂P)_T0\",\n      \"Kp_determination\": \"fitted\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"this_study\",\n      \"evidence\": \"Table I: This study (run #1), 20 nm, no medium, 46 GPa, K_T0 = 152.2 (fixed) GPa with (∂K_T/∂P)_T0 fitted. 'V0 was always constrained to 74.9 Å^3 in the least-square fitting.'\",\n      \"confidence\": 0.6,\n      \"extra_info\": {\n        \"stress_condition\": \"non-hydrostatic\",\n        \"note\": \"fitted (∂K_T/∂P)_T0 value not legible in provided table\"\n      }\n    },\n    {\n      \"phase\": \"periclase (MgO)\",\n      \"composition\": \"MgO\",\n      \"structure\": \"cubic (rock salt)\",\n      \"sample\": \"nanocrystalline MgO, 20 nm crystallite size, run #2, argon medium, ",
+  "raw_response_chars": 22424
+}

@@ -1,0 +1,58 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.3390_min11030322",
+  "extracted_at": "2026-11-15T06:14:29.159691Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "CaSiO3 perovskite (Ca-Pv)",
+        "composition": "CaSiO3",
+        "structure": "cubic (space group Pm-3m); tetragonal (I4/mcm) at low T / high P",
+        "sample": "Table 1, Ca-Pv column (EOS constructed from literature P-V-T and sound velocity data)",
+        "eos_model": "Kunc equation (k = 5; Helmholtz free energy thermodynamic model)",
+        "method": "simultaneous optimization of P-V-T X-ray diffraction measurements [60,61,63] and sound velocity/density measurements up to 23 GPa and 1700 K [64]",
+        "V0": 27.403,
+        "V0_unit": "cm3 mol-1",
+        "V0_name": "V0",
+        "V0_basis": "molar",
+        "V0_determination": "assumed",
+        "K0": 239,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 4.13,
+        "Kp_name": "K'",
+        "Kp_determination": "fitted",
+        "T_ref": 298.15,
+        "T_ref_unit": "K",
+        "P_ref": "1 bar = 10-4 GPa",
+        "P_ref_unit": "bar",
+        "origin": "this_study",
+        "evidence": "Table 1. Parameters of equations of state of Ca-silicates at ambient conditions: Ca-Pv CaSiO3: V0, cm3 mol-1 = 27.403; K0, GPa = 239; K' = 4.13; k = 5. Text: 'K0 is the isothermal bulk modulus under ambient conditions (P0 = 1 bar = 10-4 GPa, T0 = 298.15 K), K' = ∂K0/∂P0'. 'all parameters (K0, K', Θ0i, γ0, γ∞ and β) for proposed equation of state were calculated by authors... The proposed equation of state of CaSiO3-perovskite is constructed on the modern P-V-T measurement from [60,61,63] and simultaneous sound velocities and density measurements at pressures up to 23 GPa and temperatures up to 1700 K from [64].' 'Equations (1)–(15) contain a group of fixed parameters (V0, k, mi) and a group of fitting parameters (K0, K', Θ0i, γ0, γ∞, β, a0, m) derived by least squares method.'",
+        "confidence": 0.95,
+        "extra_info": {
+          "U0_kJ_per_mol": -1567.4,
+          "k_Kunc_parameter": 5,
+          "Theta01_K": 935,
+          "Theta02_K": 388,
+          "m1": 7.5,
+          "m2": 7.5,
+          "gamma0": 1.913,
+          "gamma_inf": 0,
+          "beta": 0.486,
+          "V0_note": "V0 belongs to the fixed-parameter group of the thermodynamic model; no explicit source is given for the Ca-Pv V0, though Table 3 compiles direct experimental molar-volume measurements of CaSiO3-perovskite",
+          "pressure_scales": "pressures in [63] recalculated with Pt EOS [65]; [60] with Pt scale [66]; [64] with NaCl EOS [67]",
+          "relevance": "CaSiO3-perovskite is considered one of the main Ca-bearing phases of the Earth's lower mantle; density and Ks compared with PREM"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

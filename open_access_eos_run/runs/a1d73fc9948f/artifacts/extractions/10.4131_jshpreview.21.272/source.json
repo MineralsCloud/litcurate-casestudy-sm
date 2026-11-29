@@ -1,0 +1,24 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.4131_jshpreview.21.272",
+  "extracted_at": "2026-11-15T06:11:29.719684Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.4131/jshpreview.21.272",
+    "title": "High Pressure Generation in a Kawai-Type Apparatus Equipped with Sintered Diamond Anvils",
+    "year": 2011,
+    "source_type": "journal",
+    "authors": [
+      "Daisuke Yamazaki"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "The Review of High Pressure Science and Technology"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

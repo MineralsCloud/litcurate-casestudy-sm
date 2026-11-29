@@ -1,0 +1,1144 @@
+{
+  "conversions": [
+    {
+      "paper_id": "10.1088_0256-307x_23_8_101",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1088_0256-307x_23_8_101.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.113",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.7.113.md"
+    },
+    {
+      "paper_id": "10.1029_2000jb900457",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1029_2000jb900457.md"
+    },
+    {
+      "paper_id": "10.4294_jpe1952.38.19",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4294_jpe1952.38.19.md"
+    },
+    {
+      "paper_id": "10.2183_pjab.76.103",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2183_pjab.76.103.md"
+    },
+    {
+      "paper_id": "10.5940_jcrsj.35.190",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.5940_jcrsj.35.190.md"
+    },
+    {
+      "paper_id": "10.1007_s00339-013-7577-7",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1007_s00339-013-7577-7.md"
+    },
+    {
+      "paper_id": "10.1029_95gl01086",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1029_95gl01086.md"
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.02.004",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1016_j.pepi.2018.02.004.md"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_17_11_006",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1088_0953-8984_17_11_006.md"
+    },
+    {
+      "paper_id": "10.3390_e15104300",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3390_e15104300.md"
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.2001.00437.x",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1046_j.1365-246x.2001.00437.x.md"
+    },
+    {
+      "paper_id": "10.2465_minerj.17.290",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_minerj.17.290.md"
+    },
+    {
+      "paper_id": "10.1088_0953-8984_15_10_313",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1088_0953-8984_15_10_313.md"
+    },
+    {
+      "paper_id": "10.15407_mfint.47.06.0601",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.15407_mfint.47.06.0601.md"
+    },
+    {
+      "paper_id": "10.2465_gkk1952.21.69",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_gkk1952.21.69.md"
+    },
+    {
+      "paper_id": "10.2465_jmps.99.72",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_jmps.99.72.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.12.120",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.12.120.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.90.140102",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.90.140102.md"
+    },
+    {
+      "paper_id": "10.1093_gji_ggv223",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1093_gji_ggv223.md"
+    },
+    {
+      "paper_id": "10.2465_gkk1952.22.195",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_gkk1952.22.195.md"
+    },
+    {
+      "paper_id": "10.1029_97gl53196",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1029_97gl53196.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.20.262",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.20.262.md"
+    },
+    {
+      "paper_id": "10.2465_jmps.97.13",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_jmps.97.13.md"
+    },
+    {
+      "paper_id": "10.1002_2015gl064400",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1002_2015gl064400.md"
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.1975.tb06463.x",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1111_j.1365-246x.1975.tb06463.x.md"
+    },
+    {
+      "paper_id": "10.3389_fchem.2023.1258389",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3389_fchem.2023.1258389.md"
+    },
+    {
+      "paper_id": "10.1063_1.3662491",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1063_1.3662491.md"
+    },
+    {
+      "paper_id": "10.2465_gkk.180109",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_gkk.180109.md"
+    },
+    {
+      "paper_id": "10.1038_srep22652",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_srep22652.md"
+    },
+    {
+      "paper_id": "10.3390_min7100183",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3390_min7100183.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.109.094101",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.109.094101.md"
+    },
+    {
+      "paper_id": "10.12693_aphyspola.140.131",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.12693_aphyspola.140.131.md"
+    },
+    {
+      "paper_id": "10.1103_3vgz-fnth",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_3vgz-fnth.md"
+    },
+    {
+      "paper_id": "10.3390_cryst14100837",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3390_cryst14100837.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.21.272",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.21.272.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.72",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.7.72.md"
+    },
+    {
+      "paper_id": "10.1029_2018gl077764",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1029_2018gl077764.md"
+    },
+    {
+      "paper_id": "10.1007_s00269-022-01217-2",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1007_s00269-022-01217-2.md"
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2009.04142.x",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1111_j.1365-246x.2009.04142.x.md"
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.2000.00253.x",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1046_j.1365-246x.2000.00253.x.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.107.224109",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.107.224109.md"
+    },
+    {
+      "paper_id": "10.5194_ejm-37-773-2025",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.5194_ejm-37-773-2025.md"
+    },
+    {
+      "paper_id": "10.1002_2016gl069332",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1002_2016gl069332.md"
+    },
+    {
+      "paper_id": "10.1038_s41598-017-05523-6",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_s41598-017-05523-6.md"
+    },
+    {
+      "paper_id": "10.3390_min11030322",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3390_min11030322.md"
+    },
+    {
+      "paper_id": "10.1007_s00269-022-01189-3",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1007_s00269-022-01189-3.md"
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2005.02642.x",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1111_j.1365-246x.2005.02642.x.md"
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.1998.00560.x",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1046_j.1365-246x.1998.00560.x.md"
+    },
+    {
+      "paper_id": "10.1103_physrevlett.106.118501",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevlett.106.118501.md"
+    },
+    {
+      "paper_id": "10.1103_physreve.103.013203",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physreve.103.013203.md"
+    },
+    {
+      "paper_id": "10.1093_gji_ggab394",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1093_gji_ggab394.md"
+    },
+    {
+      "paper_id": "10.17485_ijst_v16i12.2507",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.17485_ijst_v16i12.2507.md"
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2004.02549.x",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1111_j.1365-246x.2004.02549.x.md"
+    },
+    {
+      "paper_id": "10.1002_2014gl062888",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1002_2014gl062888.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.101.024107",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.101.024107.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.63.224115",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.63.224115.md"
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2007.03454.x",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1111_j.1365-246x.2007.03454.x.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.103.104108",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.103.104108.md"
+    },
+    {
+      "paper_id": "10.1063_1.5126624",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1063_1.5126624.md"
+    },
+    {
+      "paper_id": "10.2465_jmps.101.95",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_jmps.101.95.md"
+    },
+    {
+      "paper_id": "10.1098_rsta.2022.0331",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1098_rsta.2022.0331.md"
+    },
+    {
+      "paper_id": "10.2465_jmps.060316",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_jmps.060316.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.064101",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.99.064101.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.3.264",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.3.264.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.21.221",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.21.221.md"
+    },
+    {
+      "paper_id": "10.1295_koron.52.97",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1295_koron.52.97.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.14.173",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.14.173.md"
+    },
+    {
+      "paper_id": "10.1103_physrevlett.101.185502",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevlett.101.185502.md"
+    },
+    {
+      "paper_id": "10.12693_aphyspola.115.709",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.12693_aphyspola.115.709.md"
+    },
+    {
+      "paper_id": "10.1038_srep17188",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_srep17188.md"
+    },
+    {
+      "paper_id": "10.1029_2019gl085476",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1029_2019gl085476.md"
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2009.04338.x",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1111_j.1365-246x.2009.04338.x.md"
+    },
+    {
+      "paper_id": "10.1029_2019gl085889",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1029_2019gl085889.md"
+    },
+    {
+      "paper_id": "10.5940_jcrsj.43.84",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.5940_jcrsj.43.84.md"
+    },
+    {
+      "paper_id": "10.4294_jpe1952.43.457",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4294_jpe1952.43.457.md"
+    },
+    {
+      "paper_id": "10.1093_gji_ggac180",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1093_gji_ggac180.md"
+    },
+    {
+      "paper_id": "10.2465_jmps.97.144",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_jmps.97.144.md"
+    },
+    {
+      "paper_id": "10.4236_jmp.2012.312238",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4236_jmp.2012.312238.md"
+    },
+    {
+      "paper_id": "10.1103_physrevmaterials.5.113602",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevmaterials.5.113602.md"
+    },
+    {
+      "paper_id": "10.1093_gji_ggad295",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1093_gji_ggad295.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.119",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.7.119.md"
+    },
+    {
+      "paper_id": "10.1038_s41467-021-21170-y",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_s41467-021-21170-y.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.1.177",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.1.177.md"
+    },
+    {
+      "paper_id": "10.2465_jmps.061103",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_jmps.061103.md"
+    },
+    {
+      "paper_id": "10.1002_2014jb011397",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1002_2014jb011397.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.23.103",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.23.103.md"
+    },
+    {
+      "paper_id": "10.1360_csb1999-44-15-1662",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1360_csb1999-44-15-1662.md"
+    },
+    {
+      "paper_id": "10.48175_ijarsct-7118",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.48175_ijarsct-7118.md"
+    },
+    {
+      "paper_id": "10.1038_srep34771",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_srep34771.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.102.184309",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.102.184309.md"
+    },
+    {
+      "paper_id": "10.1038_srep37896",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_srep37896.md"
+    },
+    {
+      "paper_id": "10.1093_nsr_nwaa270",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1093_nsr_nwaa270.md"
+    },
+    {
+      "paper_id": "10.2138_am-2021-7685ccby",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2138_am-2021-7685ccby.md"
+    },
+    {
+      "paper_id": "10.1186_s40645-016-0089-2",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1186_s40645-016-0089-2.md"
+    },
+    {
+      "paper_id": "10.3390_min12080922",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3390_min12080922.md"
+    },
+    {
+      "paper_id": "10.1007_s00269-016-0869-7",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1007_s00269-016-0869-7.md"
+    },
+    {
+      "paper_id": "10.1103_physrevlett.104.208501",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevlett.104.208501.md"
+    },
+    {
+      "paper_id": "10.2138_am-2023-9208",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2138_am-2023-9208.md"
+    },
+    {
+      "paper_id": "10.7498_aps.73.20240477",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.7498_aps.73.20240477.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.82.134101",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.82.134101.md"
+    },
+    {
+      "paper_id": "10.5185_amlett.2013.fdm.02",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.5185_amlett.2013.fdm.02.md"
+    },
+    {
+      "paper_id": "10.1029_2005gl022802",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1029_2005gl022802.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.12.112",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.12.112.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.166",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.7.166.md"
+    },
+    {
+      "paper_id": "10.2963_jjtp.5.269",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2963_jjtp.5.269.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.14.265",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.14.265.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.72.014114",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.72.014114.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.30.140",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.30.140.md"
+    },
+    {
+      "paper_id": "10.2465_gkk.150104",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_gkk.150104.md"
+    },
+    {
+      "paper_id": "10.1360_n072015-00363",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1360_n072015-00363.md"
+    },
+    {
+      "paper_id": "10.1038_srep15534",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_srep15534.md"
+    },
+    {
+      "paper_id": "10.1038_s41598-021-91180-9",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_s41598-021-91180-9.md"
+    },
+    {
+      "paper_id": "10.1029_2006gl025736",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1029_2006gl025736.md"
+    },
+    {
+      "paper_id": "10.1063_5.0017555",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1063_5.0017555.md"
+    },
+    {
+      "paper_id": "10.3390_ceramics7030078",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3390_ceramics7030078.md"
+    },
+    {
+      "paper_id": "10.3390_ma14051258",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3390_ma14051258.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.91.020101",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.91.020101.md"
+    },
+    {
+      "paper_id": "10.3390_min9090562",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3390_min9090562.md"
+    },
+    {
+      "paper_id": "10.1016_j.epsl.2021.116973",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1016_j.epsl.2021.116973.md"
+    },
+    {
+      "paper_id": "10.1186_s40645-020-00333-3",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1186_s40645-020-00333-3.md"
+    },
+    {
+      "paper_id": "10.1038_srep33337",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_srep33337.md"
+    },
+    {
+      "paper_id": "10.1007_s00269-015-0762-9",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1007_s00269-015-0762-9.md"
+    },
+    {
+      "paper_id": "10.1088_2516-1075_ac522b",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1088_2516-1075_ac522b.md"
+    },
+    {
+      "paper_id": "10.1038_s41598-020-63202-5",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_s41598-020-63202-5.md"
+    },
+    {
+      "paper_id": "10.26565_2312-4334-2023-2-23",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.26565_2312-4334-2023-2-23.md"
+    },
+    {
+      "paper_id": "10.2465_jmps.230422",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_jmps.230422.md"
+    },
+    {
+      "paper_id": "10.61326_actanatsci.v5i1.1",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.61326_actanatsci.v5i1.1.md"
+    },
+    {
+      "paper_id": "10.1016_j.crte.2018.06.012",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1016_j.crte.2018.06.012.md"
+    },
+    {
+      "paper_id": "10.1103_physrevlett.129.025701",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevlett.129.025701.md"
+    },
+    {
+      "paper_id": "10.2465_jmps.150417",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_jmps.150417.md"
+    },
+    {
+      "paper_id": "10.3390_min9100614",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3390_min9100614.md"
+    },
+    {
+      "paper_id": "10.2465_gkk1952.23.105",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_gkk1952.23.105.md"
+    },
+    {
+      "paper_id": "10.12693_aphyspola.91.659",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.12693_aphyspola.91.659.md"
+    },
+    {
+      "paper_id": "10.5026_jgeography.109.6_859",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.5026_jgeography.109.6_859.md"
+    },
+    {
+      "paper_id": "10.1063_1.3380848",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1063_1.3380848.md"
+    },
+    {
+      "paper_id": "10.1126_science.1198429",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1126_science.1198429.md"
+    },
+    {
+      "paper_id": "10.1038_s41467-018-07265-z",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_s41467-018-07265-z.md"
+    },
+    {
+      "paper_id": "10.2465_gkk.190107",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_gkk.190107.md"
+    },
+    {
+      "paper_id": "10.1007_s00269-019-01024-2",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1007_s00269-019-01024-2.md"
+    },
+    {
+      "paper_id": "10.1038_srep18347",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_srep18347.md"
+    },
+    {
+      "paper_id": "10.1038_ncomms15735",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_ncomms15735.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.98.054102",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.98.054102.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.3.19",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.3.19.md"
+    },
+    {
+      "paper_id": "10.3390_cryst13081258",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3390_cryst13081258.md"
+    },
+    {
+      "paper_id": "10.2465_gkk1952.26.15",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_gkk1952.26.15.md"
+    },
+    {
+      "paper_id": "10.1063_1.4926887",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1063_1.4926887.md"
+    },
+    {
+      "paper_id": "10.3724_j.issn.1007-2802.20240130",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3724_j.issn.1007-2802.20240130.md"
+    },
+    {
+      "paper_id": "10.2465_gkk1952.27.11",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2465_gkk1952.27.11.md"
+    },
+    {
+      "paper_id": "10.1295_koron.59.101",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1295_koron.59.101.md"
+    },
+    {
+      "paper_id": "10.4294_zisin1948.44.supplement_183",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4294_zisin1948.44.supplement_183.md"
+    },
+    {
+      "paper_id": "10.5194_nhess-12-1841-2012",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.5194_nhess-12-1841-2012.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.18.351",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.18.351.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.92.085142",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.92.085142.md"
+    },
+    {
+      "paper_id": "10.3390_min9120762",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3390_min9120762.md"
+    },
+    {
+      "paper_id": "10.2138_am-2022-8546",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2138_am-2022-8546.md"
+    },
+    {
+      "paper_id": "10.2138_am-2022-8559",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2138_am-2022-8559.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.094113",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.99.094113.md"
+    },
+    {
+      "paper_id": "10.1038_s43246-025-00792-5",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_s43246-025-00792-5.md"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.30.102",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4131_jshpreview.30.102.md"
+    },
+    {
+      "paper_id": "10.1038_s41467-021-22185-1",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_s41467-021-22185-1.md"
+    },
+    {
+      "paper_id": "10.1295_koron.58.56",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1295_koron.58.56.md"
+    },
+    {
+      "paper_id": "10.1029_2017jb015349",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1029_2017jb015349.md"
+    },
+    {
+      "paper_id": "10.1002_2017gl076536",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1002_2017gl076536.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.102.104112",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.102.104112.md"
+    },
+    {
+      "paper_id": "10.1029_2020jb020337",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1029_2020jb020337.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.107.184112",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.107.184112.md"
+    },
+    {
+      "paper_id": "10.2138_am-2019-6913",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2138_am-2019-6913.md"
+    },
+    {
+      "paper_id": "10.1038_s41467-021-26115-z",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_s41467-021-26115-z.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.184103",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.99.184103.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.84.134417",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.84.134417.md"
+    },
+    {
+      "paper_id": "10.2138_am-2020-7309",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2138_am-2020-7309.md"
+    },
+    {
+      "paper_id": "10.4401_ag-8397",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4401_ag-8397.md"
+    },
+    {
+      "paper_id": "10.1140_epjp_s13360-022-03211-7",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1140_epjp_s13360-022-03211-7.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.106.054103",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.106.054103.md"
+    },
+    {
+      "paper_id": "10.1360_n072017-00111",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1360_n072017-00111.md"
+    },
+    {
+      "paper_id": "10.1038_s41467-022-30100-5",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_s41467-022-30100-5.md"
+    },
+    {
+      "paper_id": "10.2183_pjab.68.161",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.2183_pjab.68.161.md"
+    },
+    {
+      "paper_id": "10.4401_ag-5107",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.4401_ag-5107.md"
+    },
+    {
+      "paper_id": "10.1002_2017gl073294",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1002_2017gl073294.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.90.195205",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.90.195205.md"
+    },
+    {
+      "paper_id": "10.1093_gji_ggu045",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1093_gji_ggu045.md"
+    },
+    {
+      "paper_id": "10.3390_min9110650",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.3390_min9110650.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.103.054401",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.103.054401.md"
+    },
+    {
+      "paper_id": "10.1103_physrevb.84.245129",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1103_physrevb.84.245129.md"
+    },
+    {
+      "paper_id": "10.1029_2020jb020783",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1029_2020jb020783.md"
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.12.005",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1016_j.pepi.2018.12.005.md"
+    },
+    {
+      "paper_id": "10.1002_2015jb012123",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1002_2015jb012123.md"
+    },
+    {
+      "paper_id": "10.1038_s41561-025-01725-0",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_s41561-025-01725-0.md"
+    },
+    {
+      "paper_id": "10.1038_s41598-021-00403-6",
+      "status": "success",
+      "source": "marker",
+      "path": "artifacts/markdown/10.1038_s41598-021-00403-6.md"
+    }
+  ]
+}

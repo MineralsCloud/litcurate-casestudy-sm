@@ -1,0 +1,1050 @@
+INFO litcurate.pipeline: Running stage: filter_abstracts
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_1): in=2535 out=1542 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_2): in=1674 out=917 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_3): in=2401 out=826 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_4): in=1974 out=1473 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_5): in=2673 out=1034 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_6): in=2518 out=1551 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_7): in=1753 out=730 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_8): in=1794 out=1014 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_9): in=2021 out=1099 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_10): in=2229 out=1329 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_11): in=1492 out=1335 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_12): in=2038 out=1034 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_13): in=2496 out=1356 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_14): in=2231 out=1183 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_15): in=2428 out=1471 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_16): in=1665 out=1801 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_17): in=2080 out=1670 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_18): in=1961 out=919 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_19): in=1987 out=1388 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_20): in=2617 out=2526 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_21): in=2091 out=1606 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_22): in=1815 out=1117 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_23): in=1751 out=988 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_24): in=2288 out=1699 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_25): in=2347 out=1442 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_26): in=2370 out=1200 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_27): in=2243 out=2037 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_28): in=1549 out=1182 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_29): in=4252 out=1464 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_30): in=1975 out=832 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_31): in=2136 out=1549 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_32): in=2746 out=2655 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_33): in=2009 out=1166 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_34): in=1920 out=1707 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_35): in=1706 out=1035 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_36): in=1451 out=1371 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_37): in=1628 out=966 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_38): in=1984 out=1314 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_39): in=1753 out=1251 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_40): in=2355 out=1256 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_41): in=2146 out=1097 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_42): in=2023 out=1726 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_43): in=1502 out=1034 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_44): in=1765 out=1698 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_45): in=2205 out=2556 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_46): in=2465 out=2009 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_47): in=1721 out=599 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_47 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_47a): in=841 out=693 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_47b): in=954 out=1085 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_48): in=2206 out=1739 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_49): in=1921 out=1650 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_50): in=1991 out=1350 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_51): in=2107 out=2349 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_52): in=2144 out=1016 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_53): in=1912 out=1696 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_54): in=2189 out=1085 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_55): in=1737 out=1821 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_55 incomplete (got 2/5 truncated=False); retrying 3 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_55a): in=633 out=385 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_55b): in=864 out=798 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_56): in=2098 out=1266 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_57): in=1679 out=1163 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_58): in=1617 out=1127 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_58 incomplete (got 2/5 truncated=False); retrying 3 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_58a): in=546 out=358 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_58b): in=827 out=601 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_59): in=2397 out=2128 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_60): in=2007 out=1444 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_61): in=2155 out=1600 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_62): in=2444 out=1089 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_63): in=2548 out=1410 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_64): in=1705 out=1906 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_65): in=1824 out=1746 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_66): in=1982 out=1936 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_67): in=1540 out=1473 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_68): in=2469 out=1155 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_69): in=1834 out=851 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_70): in=1848 out=1085 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_71): in=2526 out=1489 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_71 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_71a): in=852 out=953 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_71b): in=1353 out=2177 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_72): in=1558 out=1194 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_73): in=1666 out=1203 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_74): in=3203 out=1764 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_75): in=1867 out=2013 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_76): in=1700 out=1405 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_77): in=2080 out=3254 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_78): in=1786 out=1029 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_79): in=2212 out=1387 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_80): in=2382 out=1661 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_81): in=2509 out=1070 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_82): in=2145 out=1380 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_83): in=2195 out=1461 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_84): in=2004 out=924 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_85): in=2405 out=1717 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_86): in=1651 out=1778 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_87): in=1458 out=1297 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_88): in=1933 out=1039 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_89): in=2249 out=1555 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_90): in=2815 out=1249 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_91): in=1861 out=1679 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_91 incomplete (got 2/5 truncated=False); retrying 3 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_91a): in=703 out=948 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_91b): in=921 out=609 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_92): in=1978 out=981 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_93): in=1570 out=1147 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_94): in=3049 out=1184 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_95): in=1544 out=1124 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_96): in=1696 out=1625 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_97): in=1571 out=1202 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_98): in=2470 out=1009 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_99): in=1829 out=1751 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_100): in=1363 out=1755 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_101): in=2290 out=1279 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_102): in=1653 out=1313 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_103): in=2452 out=1212 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_104): in=1695 out=1741 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_105): in=1693 out=1263 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_106): in=2288 out=996 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_106 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_106a): in=1286 out=672 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_106b): in=1019 out=665 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_107): in=2550 out=2212 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_108): in=1994 out=1247 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_109): in=1801 out=775 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_110): in=1999 out=510 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_110 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_110a): in=917 out=984 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_110b): in=914 out=1072 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_111): in=1905 out=1701 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_112): in=2307 out=883 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_113): in=2380 out=1211 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_114): in=1980 out=1176 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_115): in=1812 out=1335 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_116): in=2507 out=980 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_117): in=2058 out=1336 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_118): in=2542 out=1309 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_119): in=1963 out=1349 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_120): in=1995 out=2412 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_120 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_120a): in=972 out=707 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_120b): in=1150 out=823 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_121): in=1854 out=1389 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_122): in=2244 out=1705 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_123): in=2298 out=1264 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_124): in=1572 out=4071 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_125): in=2611 out=1373 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_126): in=2642 out=1815 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_127): in=2327 out=2058 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_128): in=2330 out=956 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_129): in=1758 out=2089 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_130): in=2230 out=1456 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_131): in=1919 out=1657 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_132): in=1866 out=2432 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_133): in=2819 out=1626 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_134): in=2388 out=1212 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_135): in=1656 out=966 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_136): in=2319 out=1370 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_137): in=2171 out=945 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_138): in=2002 out=2076 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_139): in=1962 out=1789 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_140): in=1681 out=2124 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_141): in=1894 out=1805 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_142): in=2019 out=738 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_142 incomplete (got 2/5 truncated=False); retrying 3 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_142a): in=747 out=427 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_142b): in=830 out=823 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_143): in=1807 out=2442 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_144): in=1592 out=1550 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_144 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_144a): in=844 out=676 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_144b): in=1064 out=730 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_145): in=2022 out=1513 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_146): in=2110 out=1374 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_147): in=1984 out=1383 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_148): in=1444 out=1067 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_149): in=1658 out=1539 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_150): in=2541 out=1974 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_151): in=1821 out=2064 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_152): in=1400 out=1015 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_153): in=2207 out=2029 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_154): in=2856 out=966 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_155): in=1841 out=2363 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_156): in=1817 out=1494 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_157): in=2439 out=2124 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_158): in=1970 out=2176 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_159): in=2236 out=1129 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_160): in=2043 out=2198 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_161): in=2461 out=1115 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_162): in=1464 out=693 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_162 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_162a): in=875 out=950 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_162b): in=705 out=604 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_163): in=1849 out=985 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_164): in=2037 out=2328 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_165): in=1414 out=1974 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_166): in=1854 out=3225 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_167): in=2216 out=1324 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_168): in=2488 out=1448 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_169): in=1835 out=1055 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_170): in=2052 out=688 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_171): in=1812 out=1233 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_172): in=1534 out=1163 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_173): in=2073 out=1033 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_174): in=1632 out=1468 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_175): in=1522 out=1287 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_176): in=2112 out=868 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_177): in=2192 out=1204 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_178): in=1868 out=1314 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_179): in=1586 out=833 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_180): in=1832 out=902 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_181): in=2368 out=882 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_182): in=1632 out=2850 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_183): in=1917 out=1855 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_184): in=1732 out=921 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_185): in=1539 out=1419 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_186): in=1681 out=1324 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_187): in=1497 out=1159 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_188): in=1822 out=938 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_189): in=2034 out=1224 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_190): in=1699 out=1029 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_191): in=1818 out=1433 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_192): in=5398 out=1291 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_192 incomplete (got 2/5 truncated=False); retrying 3 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_192a): in=670 out=334 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_192b): in=737 out=547 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_193): in=2019 out=882 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_194): in=2888 out=1166 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_195): in=1320 out=871 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_196): in=1681 out=1196 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_197): in=1614 out=1994 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_198): in=1746 out=2072 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_199): in=2036 out=962 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_200): in=1683 out=1374 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_201): in=2646 out=1143 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_201 incomplete (got 4/5 truncated=False); retrying 1 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_201a): in=1268 out=392 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_202): in=1986 out=1021 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_203): in=1987 out=2731 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_204): in=1691 out=1485 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_205): in=1963 out=1848 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_206): in=1669 out=956 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_207): in=1984 out=1753 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_208): in=2159 out=1312 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_209): in=2118 out=1246 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_210): in=2091 out=1549 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_211): in=1726 out=1938 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_212): in=1732 out=1481 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_213): in=2401 out=1273 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_214): in=1795 out=1079 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_215): in=2077 out=2550 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_216): in=1731 out=1276 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_217): in=1843 out=1315 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_218): in=1819 out=1100 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_219): in=1972 out=2248 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_220): in=1928 out=1895 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_221): in=2373 out=1197 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_222): in=2322 out=1476 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_223): in=1725 out=1781 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_224): in=2401 out=1453 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_224 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_224a): in=932 out=862 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_224b): in=1356 out=644 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_225): in=2419 out=1819 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_226): in=1679 out=1212 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_227): in=1683 out=1890 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_228): in=1534 out=1170 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_229): in=1562 out=1109 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_230): in=1808 out=1443 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_231): in=1844 out=1984 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_232): in=1890 out=961 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_233): in=2467 out=780 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_234): in=1818 out=712 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_234 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_234a): in=919 out=904 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_234b): in=1111 out=615 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_235): in=2249 out=1038 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_235 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_235a): in=1176 out=983 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_235b): in=1133 out=628 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_236): in=1868 out=1937 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_237): in=2262 out=1405 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_238): in=1823 out=1493 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_239): in=2105 out=889 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_240): in=1946 out=1235 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_241): in=1444 out=767 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_242): in=1663 out=1136 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_243): in=1653 out=1226 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_244): in=2091 out=935 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_245): in=2263 out=850 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_246): in=2437 out=924 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_247): in=2207 out=1253 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_248): in=4748 out=1839 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_249): in=1896 out=1110 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_250): in=1600 out=970 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_251): in=2227 out=1081 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_252): in=1935 out=1307 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_253): in=1540 out=1769 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_254): in=1988 out=1197 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_255): in=1878 out=1431 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_256): in=1537 out=1465 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_257): in=1538 out=1622 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_258): in=1606 out=973 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_258 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_258a): in=747 out=677 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_258b): in=818 out=917 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_259): in=2212 out=1103 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_260): in=1420 out=1010 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_261): in=2723 out=1613 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_262): in=2166 out=1156 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_263): in=1484 out=845 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_264): in=2347 out=2514 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_265): in=1708 out=920 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_266): in=2555 out=784 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_267): in=2014 out=1517 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_268): in=2092 out=1904 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_269): in=1880 out=772 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_270): in=1659 out=1810 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_271): in=1500 out=1527 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_272): in=1933 out=554 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_272 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_272a): in=924 out=504 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_272b): in=1102 out=651 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_273): in=1952 out=1143 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_274): in=1980 out=1488 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_275): in=1494 out=998 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_276): in=2481 out=1880 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_277): in=2990 out=2007 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_278): in=1603 out=1110 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_279): in=1393 out=1027 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_280): in=2083 out=942 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_281): in=1557 out=1359 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_282): in=1579 out=963 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_283): in=1776 out=1120 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_284): in=1825 out=1086 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_285): in=1589 out=1051 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_286): in=1933 out=1219 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_287): in=2002 out=2257 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_288): in=1773 out=1981 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_289): in=2459 out=1932 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_290): in=2121 out=617 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_291): in=2178 out=1599 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_292): in=1774 out=2048 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_293): in=2133 out=2129 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_294): in=1614 out=1260 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_295): in=3006 out=2632 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_296): in=1897 out=1192 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_297): in=1593 out=1066 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_298): in=1784 out=672 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_299): in=1963 out=1216 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_300): in=1592 out=915 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_301): in=2214 out=1248 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_302): in=1673 out=1901 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_303): in=1583 out=1038 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_304): in=1551 out=1309 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_304 incomplete (got 2/5 truncated=False); retrying 3 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_304a): in=514 out=476 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_304b): in=893 out=475 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_305): in=2409 out=1109 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_306): in=2274 out=1544 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_307): in=1913 out=1388 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_308): in=1778 out=1190 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_309): in=2973 out=1350 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_310): in=2203 out=1143 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_311): in=1554 out=881 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_312): in=2861 out=801 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_313): in=2071 out=1313 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_314): in=1308 out=936 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_315): in=1726 out=1865 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_316): in=1488 out=1171 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_317): in=2297 out=1658 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_318): in=1494 out=1083 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_319): in=1674 out=2781 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_320): in=1872 out=927 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_321): in=2124 out=1093 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_322): in=2279 out=1200 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_323): in=1640 out=1187 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_324): in=1595 out=1451 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_325): in=1748 out=929 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_325 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_325a): in=1007 out=605 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_325b): in=894 out=503 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_326): in=1934 out=1048 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_327): in=1747 out=1982 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_328): in=1719 out=1149 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_329): in=1560 out=1256 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_330): in=1870 out=895 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_330 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_330a): in=1164 out=771 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_330b): in=1021 out=410 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_331): in=1573 out=1179 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_332): in=2132 out=2200 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_333): in=1529 out=1101 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_334): in=1867 out=928 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_335): in=2840 out=1202 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_336): in=1741 out=1313 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_337): in=2231 out=1050 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_338): in=3529 out=1004 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_339): in=2396 out=1163 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_340): in=1674 out=1623 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_341): in=1895 out=886 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_342): in=1965 out=1111 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_343): in=2284 out=1066 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_344): in=1687 out=1077 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_345): in=2262 out=1487 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_346): in=2128 out=1429 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_347): in=1356 out=953 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_348): in=2109 out=1053 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_349): in=2971 out=1114 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_350): in=2053 out=1732 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_351): in=2180 out=1792 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_352): in=1705 out=1006 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_353): in=1971 out=1091 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_354): in=1540 out=1277 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_355): in=2236 out=1334 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_356): in=2037 out=603 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_356 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_356a): in=989 out=571 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_356b): in=1259 out=708 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_357): in=1487 out=1103 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_358): in=1843 out=1717 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_359): in=1707 out=1018 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_360): in=1624 out=483 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_360 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_360a): in=845 out=375 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_360b): in=828 out=723 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_361): in=9271 out=1040 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_362): in=1504 out=1012 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_363): in=1654 out=1380 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_364): in=2163 out=1078 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_365): in=1681 out=958 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_366): in=1647 out=1286 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_367): in=2471 out=1133 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_368): in=2221 out=976 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_369): in=1543 out=728 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_370): in=2789 out=1169 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_371): in=4679 out=805 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_372): in=1608 out=1406 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_373): in=2367 out=1117 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_374): in=2205 out=1051 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_375): in=2196 out=1118 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_376): in=1528 out=909 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_377): in=1945 out=1163 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_377 incomplete (got 3/5 truncated=False); retrying 2 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_377a): in=579 out=499 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_377b): in=619 out=577 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_377b incomplete (got 0/1 truncated=False); retrying 1 missing
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_377b failed for single paper 10.1134_s1063783416060251 (truncated=False); marking pending
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_378): in=2297 out=1871 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_379): in=1605 out=1307 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_380): in=2084 out=916 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_380 incomplete (got 4/5 truncated=False); retrying 1 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_380a): in=570 out=542 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_381): in=2292 out=1404 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_382): in=2011 out=917 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_383): in=1675 out=2281 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_384): in=1880 out=1282 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_385): in=1497 out=777 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_386): in=1573 out=1092 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_387): in=1561 out=817 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_388): in=1782 out=1133 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_389): in=1416 out=1336 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_390): in=1968 out=901 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_391): in=2176 out=1281 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_392): in=2271 out=916 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_393): in=1742 out=1202 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_394): in=1912 out=1063 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_395): in=2188 out=893 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_396): in=2438 out=776 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_397): in=1800 out=1213 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_398): in=2000 out=1059 est_cost=$0.0000
+WARNING litcurate.stages.filter_abstracts: filter_abstracts batch_398 incomplete (got 1/5 truncated=False); retrying 4 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_398a): in=1110 out=1664 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_398b): in=874 out=456 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_399): in=2072 out=1556 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_abstracts (batch_400): in=1903 out=1290 est_cost=$0.0000
+INFO litcurate.pipeline: Completed stage filter_abstracts — Kept 485 / 2000 papers, 1 pending
+Stage completed: filter_abstracts
+Run ID: a1d73fc9948f
+╭──────────────────────────────────────────╮
+│ filter_abstracts                         │
+│ Papers kept after LLM abstract screening │
+╰──────────────────────────────────────────╯
+Path: 
+/home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifact
+s/papers_filtered.parquet
+
+Rows: 485
+                  paper_id                        doi                           
+title  year                                            journal  citation_count  
+frequency     score  keep                                                       
+filter_reason
+     10.2138_am-1997-5-623      10.2138/am-1997-5-623                           
+Elastic properties of orthorhombic MgSiO 3 perovskite at lower mantle pressures 
+1997                              American Mineralogist             153         
+19 20.481590  True                                      MgSiO perovskite 
+(bridgmanite) with first-principles elastic data.
+10.1088_0256-307x_23_8_101 10.1088/0256-307x/23/8/101                           
+First-Principles Study of Orthorhombic Perovskites MgSiO 3 up to 120 GPa and Its
+Geophysical Implications  2006                            Chinese Physics 
+Letters               6         19 19.687223  True                              
+DFT simulations, bulk modulus, P-V-T data for MgSiO3 perovskite, EOS focus
+  10.4131_jshpreview.7.113   10.4131/jshpreview.7.113                           
+Thermoelastic Properties of MgSiO3 and CaSiO3 Perovskites under Lower-Mantle 
+Conditions.  1998 The Review of High Pressure Science and Technology            
+1         19 19.631420  True                       P-V-T EOS model for 
+MgSiO3/CaSiO3 perovskites, density/sound velocity comparisons
+      10.1029_1999gl008397       10.1029/1999gl008397                    
+Thermoelastic properties and crystal structure of MgSiO3 perovskite at lower 
+mantle pressure and temperature conditions  2000                       
+Geophysical Research Letters             287         18 19.527407  True         
+P-V-T measurements, thermoelastic parameters for MgSiO3 perovskite, bulk modulus
+discussion
+      10.1029_2011jb008988       10.1029/2011jb008988 P‐V‐T equation of state of
+MgSiO3 perovskite based on the MgO pressure scale: A comprehensive reference for
+mineralogy of the lower mantle  2012        Journal of Geophysical Research 
+Atmospheres              77         18 19.401226  True                          
+P-V-T equations of state, Mie-Grüneisen-Debye model for MgSiO3 perovskite
+      10.1029_2001gl013011       10.1029/2001gl013011                           
+Equation of state of Al‐bearing perovskite to lower mantle pressure conditions  
+2001                       Geophysical Research Letters              46         
+18 19.047237  True                              EOS parameters (V0, K0, K0') for
+perovskite explicitly listed in abstract.
+      10.1029_2003gl019132       10.1029/2003gl019132                   Equation
+of state and phase stability of mantle perovskite up to 140 GPa shock pressure 
+and its geophysical implications  2004                       Geophysical 
+Research Letters              19         18 18.962907  True                     
+Uses Birch-Murnaghan EOS and reports K0s, K'0s for perovskite.
+      10.1029_2000jb900457       10.1029/2000jb900457     
+Pressure‐volume‐temperature equation of state of MgSiO3 perovskite from 
+molecular dynamics and constraints on lower mantle composition  2001        
+Journal of Geophysical Research Atmospheres              18         18 18.841111
+True                                         Thermal EOS of MgSiO3 perovskite 
+with V0, KT0, KT0' parameters.
+     10.4294_jpe1952.38.19      10.4294/jpe1952.38.19                           
+Pressure derivatives of elastic constants of single crystal MgO and MgAl2O4.  
+1990                    Journal of Physics of the Earth             215         
+17 18.528116  True                                             EOS of MgO 
+(periclase) and lattice dynamics relevant to K'.
+   10.1073_pnas.0506811103    10.1073/pnas.0506811103                           
+Equation of state of the postperovskite phase synthesized from a natural 
+(Mg,Fe)SiO 3 orthopyroxene  2006    Proceedings of the National Academy of 
+Sciences              92         17 18.354436  True                             
+EOS of postperovskite with bulk modulus, V0, K'(0) parameters.
+      10.1029_2012gl053075       10.1029/2012gl053075                           
+Acoustic velocities of pure and iron‐bearing magnesium silicate perovskite 
+measured to 25 GPa and 1200 K  2012                       Geophysical Research 
+Letters              55         17 18.330770  True Mentions adiabatic bulk 
+modulus Ks and pressure derivative for Mg-Fe perovskite (lower-mantle mineral).
+       10.2183_pjab.76.103        10.2183/pjab.76.103                           
+Compressibility of Mg0.9Al0.2Si0.9O3 perovskite  2000          Proceedings of 
+the Japan Academy Series B              27         17 18.068515  True           
+Discusses Birch-Murnaghan EOS and bulk modulus KT0 for Mg0.9Al0.2Si0.9O3 
+perovskite.
+      10.1029_2004gl019559       10.1029/2004gl019559                           
+Elasticity of single crystal and polycrystalline MgSiO3 perovskite by Brillouin 
+spectroscopy  2004                       Geophysical Research Letters           
+101         16 17.401247  True                     Discusses elastic moduli, 
+bulk modulus, and lower mantle mineral MgSiO3 perovskite.
+       10.1155_2013_502702        10.1155/2013/502702                           
+High Pressure Elastic Behavior of Synthetic Mg3Y2(SiO4)3Garnet up to 9 GPa  2013
+Advances in Materials Science and Engineering              32         16 
+17.140901  True                            Mentions Birch-Murnaghan EOS, K0, 
+K0', and lower mantle mineral Mg-Y garnet.
+      10.1029_2004gl020213       10.1029/2004gl020213                           
+Effect of aluminium on the compressibility of silicate perovskite  2004         
+Geophysical Research Letters              33         16 17.108886  True         
+Includes EOS parameters, Birch-Murnaghan, and aluminous MgSiO3 perovskite (lower
+mantle phase).
+         10.1063_1.2822458          10.1063/1.2822458                           
+Semiempirical pressure-volume-temperature equation of state: MgSiO3 perovskite 
+is an example  2007                         Journal of Applied Physics          
+13         16 16.871406  True                              Mentions perovskite, 
+B0, V0, and compares EOS models like Birch-Murnaghan.
+      10.2138_am-1999-0308       10.2138/am-1999-0308                           
+Effects of temperature and composition on the bulk modulus of (Mg,Fe)O  1999    
+American Mineralogist             229         15 16.485141  True                
+Analyzes MgO (ferropericlase component) with bulk modulus and temperature 
+effects.
+         10.1029_98gl51952          10.1029/98gl51952                           
+First‐principles determination of elastic properties of CaSiO3 perovskite at 
+lower mantle pressures  1998                       Geophysical Research Letters 
+72         15 16.357046  True                                       Discusses 
+CaSiO3 perovskite and its equation of state parameters.
+      10.1029_2005jb004251       10.1029/2005jb004251                           
+Elasticity of MgO to 11 GPa with an independent absolute pressure scale: 
+Implications for pressure calibration  2006        Journal of Geophysical 
+Research Atmospheres              63         15 16.258555  True                 
+Includes MgO (ferropericlase component) and reports bulk modulus K0S and shear 
+modulus.
+ 10.1107_s0909049505022326  10.1107/s0909049505022326                           
+Single-crystal synchrotron X-ray diffraction study of wüstite and 
+magnesiowüstite at lower-mantle pressures  2005                   Journal of 
+Synchrotron Radiation              50         15 16.169183  True                
+Mentions K0, K', and high-pressure experiments on magnesiowüstite (LM phase).
+
+... and 465 more rows

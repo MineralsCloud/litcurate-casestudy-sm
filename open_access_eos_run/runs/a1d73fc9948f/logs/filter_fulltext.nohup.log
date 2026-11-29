@@ -1,0 +1,484 @@
+INFO litcurate.pipeline: Running stage: filter_fulltext
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_1): in=18496 out=617 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_2): in=20562 out=925 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_3): in=19150 out=1655 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_4): in=19390 out=1129 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_5): in=18715 out=988 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_6): in=16691 out=1515 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_7): in=17764 out=673 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_8): in=16524 out=714 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_9): in=14842 out=930 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_10): in=19031 out=887 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_11): in=19589 out=856 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_12): in=19604 out=1193 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_13): in=18727 out=1308 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_14): in=19853 out=913 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_15): in=18956 out=872 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_16): in=17055 out=951 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_17): in=16500 out=1365 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_18): in=15779 out=1490 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_19): in=17379 out=886 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_20): in=18119 out=1410 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_21): in=15442 out=1687 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_22): in=18247 out=1052 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_23): in=18003 out=1565 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_24): in=17417 out=1093 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_25): in=19759 out=1059 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_26): in=18193 out=744 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_27): in=17331 out=821 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_28): in=17982 out=601 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_29): in=17887 out=841 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_30): in=16133 out=1156 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_31): in=15383 out=1221 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_32): in=22685 out=859 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_33): in=20482 out=390 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_33 incomplete (got 0/3 truncated=False); retrying 3 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_33a): in=8003 out=772 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_33b): in=33775 out=489 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_34): in=20482 out=683 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_34 incomplete (got 0/3 truncated=False); retrying 3 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_34a): in=19855 out=392 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_34b): in=20482 out=436 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_34b incomplete (got 0/2 truncated=False); retrying 2 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_34ba): in=20482 out=397 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_34ba incomplete (got 0/1 truncated=False); retrying 1 missing
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_34ba failed for single paper 10.1360_n072015-00363 (truncated=False); marking pending
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_34bb): in=36587 out=491 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_35): in=26456 out=972 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_36): in=17905 out=1582 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_37): in=20482 out=629 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_37 incomplete (got 0/3 truncated=False); retrying 3 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_37a): in=6849 out=1056 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_37b): in=20482 out=759 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_37b incomplete (got 0/2 truncated=False); retrying 2 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_37ba): in=6682 out=446 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_37bb): in=20482 out=522 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_37bb incomplete (got 0/1 truncated=False); retrying 1 missing
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_37bb failed for single paper 10.2465_gkk.150104 (truncated=False); marking pending
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_38): in=20482 out=725 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_38 incomplete (got 2/3 truncated=False); retrying 1 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_38a): in=20482 out=537 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_38a incomplete (got 0/1 truncated=False); retrying 1 missing
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_38a failed for single paper 10.2465_gkk.180109 (truncated=False); marking pending
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_39): in=25212 out=878 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_40): in=19619 out=888 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_41): in=21093 out=910 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_42): in=19174 out=1496 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_43): in=20852 out=1463 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_44): in=18384 out=1352 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_45): in=19709 out=680 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_46): in=16643 out=723 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_47): in=20482 out=731 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_47 incomplete (got 0/3 truncated=False); retrying 3 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_47a): in=29355 out=526 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_47b): in=20482 out=425 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_47b incomplete (got 0/2 truncated=False); retrying 2 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_47ba): in=20482 out=412 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_47ba incomplete (got 0/1 truncated=False); retrying 1 missing
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_47ba failed for single paper 10.4131_jshpreview.14.173 (truncated=False); marking pending
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_47bb): in=28515 out=335 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_48): in=20482 out=809 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_48 incomplete (got 1/3 truncated=False); retrying 2 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_48a): in=20482 out=455 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_48a incomplete (got 0/1 truncated=False); retrying 1 missing
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_48a failed for single paper 10.4131_jshpreview.21.221 (truncated=False); marking pending
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_48b): in=27333 out=405 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_49): in=8771 out=718 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_50): in=12123 out=1290 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_51): in=18210 out=829 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_52): in=18406 out=802 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_53): in=31569 out=1000 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_54): in=20482 out=442 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_54 incomplete (got 0/3 truncated=False); retrying 3 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_54a): in=14228 out=631 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_54b): in=20482 out=609 est_cost=$0.0000
+WARNING litcurate.stages.filter_fulltext: filter_fulltext batch_54b incomplete (got 0/2 truncated=False); retrying 2 missing
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_54ba): in=6895 out=427 est_cost=$0.0000
+INFO httpx: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM openai_compatible/filter_fulltext (batch_54bb): in=39860 out=561 est_cost=$0.0000
+INFO litcurate.pipeline: Completed stage filter_fulltext — Fulltext filter kept 64 / 190 papers, 5 pending
+Stage completed: filter_fulltext
+Run ID: a1d73fc9948f
+╭──────────────────────────────────╮
+│ filter_fulltext                  │
+│ LLM fulltext relevance screening │
+╰──────────────────────────────────╯
+Path: 
+/home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifact
+s/fulltext_filter_manifest.json
+
+{
+  "papers": [
+    {
+      "paper_id": "10.2465_gkk1952.21.69",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1029_97gl53196",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.23.103",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1038_srep34771",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1093_nsr_nwaa270",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.12.112",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.14.265",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.30.140",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.3390_ceramics7030078",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.3390_ma14051258",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1103_physrevb.91.020101",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1016_j.epsl.2021.116973",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.26565_2312-4334-2023-2-23",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.12693_aphyspola.91.659",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.5026_jgeography.109.6_859",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1038_srep18347",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1103_physrevb.98.054102",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.3.19",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.2465_gkk1952.26.15",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.3724_j.issn.1007-2802.20240130",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1295_koron.59.101",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.18.351",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.30.102",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1295_koron.58.56",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1002_2017gl076536",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.184103",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.2138_am-2020-7309",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.2183_pjab.68.161",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1002_2014gl062888",
+      "keep": true,
+      "status": "keep",
+      "reason": "Mentions fitting data with Birch-Murnaghan EOS and reports bulk
+modulus values (245 GPa, 253 GPa) for bridgmanite."
+    },
+    {
+      "paper_id": "10.1002_2014jb011397",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on OH content in perovskite, not EOS parameters like 
+V0/K0/K' for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1002_2015gl064400",
+      "keep": true,
+      "status": "keep",
+      "reason": "Provides numeric EOS parameters: K0=284 GPa, V0=162.6 Å³, K0’=4
+for Fe-bearing bridgmanite with Birch-Murnaghan fit."
+    },
+    {
+      "paper_id": "10.1002_2015jb012123",
+      "keep": true,
+      "status": "keep",
+      "reason": "Contains K0 and K0' values for hydrous wadsleyite/ringwoodite, 
+relevant to lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1002_2016gl069332",
+      "keep": false,
+      "status": "drop",
+      "reason": "No explicit numeric V0/K0/K' values for lower-mantle phases in 
+the excerpt."
+    },
+    {
+      "paper_id": "10.1002_2017gl073294",
+      "keep": false,
+      "status": "drop",
+      "reason": "Discusses geotherms but lacks numeric static EOS parameters for
+targeted phases."
+    },
+    {
+      "paper_id": "10.1007_s00269-015-0762-9",
+      "keep": false,
+      "status": "drop",
+      "reason": "No explicit numeric V0, K0, or K0' parameters for lower-mantle 
+phases."
+    },
+    {
+      "paper_id": "10.1007_s00269-016-0869-7",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on phase boundaries, not EOS parameters for specified 
+lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1007_s00269-019-01024-2",
+      "keep": false,
+      "status": "drop",
+      "reason": "Provides K0 and K0' but for kyanite, not a specified 
+lower-mantle phase."
+    },
+    {
+      "paper_id": "10.1007_s00269-022-01189-3",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0/K0/K' for LM phases like bridgmanite or 
+ferropericlase; focuses on SiC/Mg2Si."
+    },
+    {
+      "paper_id": "10.1007_s00269-022-01217-2",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0/K0/K' for LM phases; studies 
+magnetite-magnesioferrite spinels (not LM phases)."
+    },
+    {
+      "paper_id": "10.1007_s00339-013-7577-7",
+      "keep": true,
+      "status": "keep",
+      "reason": "Reports V0=207.55(11) Å³ and K0=1734(96) kbar (173.4 GPa) for 
+CaMnO3 perovskite, relevant to LM phases."
+    },
+    {
+      "paper_id": "10.1016_j.crte.2018.06.012",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0, K0, or K0' values explicitly listed for 
+lower-mantle phases in the excerpt."
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.02.004",
+      "keep": true,
+      "status": "keep",
+      "reason": "Mentions fitting V0, K0, and K0' parameters for MgSiO3 melt 
+using RTpress EOS model."
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.12.005",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on viscosity modeling, not static EOS parameters like 
+V0, K0, or K0' for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1029_2000jb900457",
+      "keep": true,
+      "status": "keep",
+      "reason": "Explicitly provides V0 = 165.40 Å³, K0 = 273 GPa, and K0' = 
+3.86 for MgSiO3 perovskite."
+    },
+    {
+      "paper_id": "10.1029_2005gl022802",
+      "keep": true,
+      "status": "keep",
+      "reason": "Provides K0 = 166 GPa and K0' = 4.2 for ferropericlase 
+(MgO/FeO) using the Birch-Murnaghan EOS."
+    },
+    {
+      "paper_id": "10.1029_2006gl025736",
+      "keep": false,
+      "status": "drop",
+      "reason": "No static EOS parameters (V0, K0, K0') for lower-mantle phases 
+are mentioned or tabulated."
+    },
+    {
+      "paper_id": "10.1029_2017jb015349",
+    
+
+... truncated

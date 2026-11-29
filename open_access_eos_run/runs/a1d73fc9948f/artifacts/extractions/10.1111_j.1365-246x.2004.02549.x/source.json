@@ -1,0 +1,27 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1111_j.1365-246x.2004.02549.x",
+  "extracted_at": "2026-11-15T06:17:20.613775Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1111/j.1365-246x.2004.02549.x",
+    "title": "Lower mantle composition and temperature from mineral physics and thermodynamic modelling",
+    "year": 2005,
+    "source_type": "journal",
+    "authors": [
+      "E. Mattern",
+      "J. Matas",
+      "Yanick Ricard",
+      "Jay D. Bass"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Geophysical Journal International"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

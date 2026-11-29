@@ -1,0 +1,33 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1038_s43246-025-00792-5",
+  "extracted_at": "2026-11-15T06:31:14.146355Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1038/s43246-025-00792-5",
+    "title": "The equations of state of nine materials up to 0.43 TPa for extreme pressure science",
+    "year": 2025,
+    "source_type": "journal",
+    "authors": [
+      "Takeshi Sakai",
+      "Hirokazu Kadobayashi",
+      "Yuki Nakamoto",
+      "Haruhiko Dekura",
+      "Naoki Ishimatsu",
+      "Saori Imada Kawaguchi",
+      "Yusuke Seto",
+      "Oki Sekizawa",
+      "Kiyofumi Nitta",
+      "Katsuya Shimizu"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Communications Materials"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

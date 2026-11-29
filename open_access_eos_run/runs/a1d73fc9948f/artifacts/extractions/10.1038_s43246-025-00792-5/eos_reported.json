@@ -1,0 +1,50 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.1038_s43246-025-00792-5",
+  "extracted_at": "2026-11-15T06:31:14.145364Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "periclase",
+        "composition": "MgO",
+        "structure": "B1 (rock salt)",
+        "sample": "MgO + Pt, runs #7a, #7b, #7c (LHDAC, Pt embedded in MgO, laser-annealed up to ~2000 K)",
+        "eos_model": "generalized Rydberg-Stacey (R-S) EoS",
+        "method": "static compression in laser-heated diamond anvil cell (LHDAC) with synchrotron XRD at SPring-8 BL10XU/BL37XU, calibrated against Cu pressure scale",
+        "V0": 74.698,
+        "V0_unit": "Å³/unit cell",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "assumed",
+        "K0": 160.6,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "assumed",
+        "Kp": "4.227 ± 0.009",
+        "Kp_name": "K'0",
+        "Kp_determination": "fitted",
+        "T_ref": "ambient temperature",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "this_study",
+        "evidence": "Table 2 | Rydberg-Stacey equation of state (R-S EoS) parameters calibrated by Cu-scale: MgO V0 = 74.698 Å³/unit cell (fix, Ref. 37 and references therein), K0 = 160.6 GPa (fix, Ref. 37), K'0 = 4.227 ±0.009, K'∞ = 5/3 (fix). 'During the fitting process, the zero-pressure volume (V0) and bulk modulus (K0) were fixed to the values in literatures except for high pressure phases (NaCl-B2 and Fe-hcp), and K'∞ was fixed to 5/3 (Table 2).'",
+        "confidence": 0.95,
+        "extra_info": {
+          "Kp_infinity": "5/3 (fixed)",
+          "V0_K0_source": "Ref. 37 and references therein",
+          "max_pressure": "314 GPa (run #7a), 144 GPa (run #7b), 55 GPa (run #7c)",
+          "pressure_scale": "copper scale (ref. 21, ramp compression)",
+          "notes": "V0 and K0 fixed to literature values during R-S EoS fitting; only K'0 was fitted to static compression data. MgO acted as thermal insulator and sample with Pt; repeatedly annealed up to ~2000 K during compression, volumes measured at ambient temperature."
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

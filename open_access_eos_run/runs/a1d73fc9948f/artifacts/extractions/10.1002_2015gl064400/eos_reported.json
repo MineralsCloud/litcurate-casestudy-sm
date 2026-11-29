@@ -1,0 +1,48 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.1002_2015gl064400",
+  "extracted_at": "2026-11-15T06:03:37.090503Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "bridgmanite",
+        "composition": "(Mg0.9Fe0.1)SiO3",
+        "structure": "perovskite",
+        "sample": "Pv10 with low-spin B site Fe3+ (P-V data above 25 GPa)",
+        "eos_model": "third-order Birch-Murnaghan",
+        "method": "synchrotron X-ray diffraction in diamond anvil cells (Ne pressure medium, Pt pressure calibrant)",
+        "V0": "162.6 (±0.3)",
+        "V0_unit": "Å³",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "fitted",
+        "K0": "284 (±4)",
+        "K0_unit": "GPa",
+        "K0_name": "KT0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 4,
+        "Kp_name": "KT0'",
+        "Kp_determination": "fixed",
+        "T_ref": 300,
+        "T_ref_unit": "K",
+        "origin": "this_study",
+        "evidence": "Using the derived width of the spin transition, the P-V data above 25 GPa fitted to the third-order Birch-Murnaghan EoS yield the isothermal bulk modulus, K_T0 = 284 (±4) GPa, and unit cell volume, V0 = 162.6 (±0.3) Å³, with a fixed K_T0' = 4 for Pv10 with the LS B site Fe3+.",
+        "confidence": 0.97,
+        "extra_info": {
+          "Fe_valence_states": "approximately 20% of the total Fe as Fe3+ occupying the octahedral (B) sites and 80% as Fe2+ in the pseudododecahedral (A) sites",
+          "spin_transition_range": "spin transition starts at 18 GPa and completes at 25 GPa, with 0.5(±0.1)% reduction in unit cell volume",
+          "pressure_range": "up to 125 GPa at 300 K",
+          "sample_synthesis": "presynthesized from enstatite powder in a multi-anvil apparatus; same batch as Lin et al. [2012]"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

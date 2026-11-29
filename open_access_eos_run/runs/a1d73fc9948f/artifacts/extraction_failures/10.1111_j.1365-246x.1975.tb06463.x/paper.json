@@ -1,0 +1,9 @@
+{
+  "paper_id": "10.1111_j.1365-246x.1975.tb06463.x",
+  "schema": "paper",
+  "error": "[Errno 2] No such file or directory: '/home/dummy-user/pipelineMinerals/reproduce/litcurate/schemas/minerals/eos_reported.yaml'",
+  "validation_errors": [],
+  "payload": null,
+  "raw_response_preview": "",
+  "raw_response_chars": 0
+}

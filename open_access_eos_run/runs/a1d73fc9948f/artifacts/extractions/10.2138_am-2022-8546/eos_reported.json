@@ -1,0 +1,127 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.2138_am-2022-8546",
+  "extracted_at": "2026-11-15T06:28:55.333540Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "stishovite (hydrous Al-bearing silica)",
+        "composition": "Si0.948Al0.052O1.983H0.018",
+        "structure": "tetragonal P4₂/mnm (rutile-type)",
+        "sample": "Al5 (run I1072)",
+        "eos_model": "third-order Birch-Murnaghan (BM3)",
+        "method": "single-crystal synchrotron X-ray diffraction in diamond-anvil cell (He pressure medium)",
+        "V0": "47.163(6)",
+        "V0_unit": "Å3",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "fitted",
+        "K0": "299.3(2.0)",
+        "K0_unit": "GPa",
+        "K0_name": "KT0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": "4.8 (fixed)",
+        "Kp_name": "K'T0",
+        "Kp_determination": "fixed",
+        "T_ref": "room temperature",
+        "P_ref": "ambient",
+        "origin": "this_study",
+        "evidence": "TABLE 1. Third-order Birch-Murnaghan equation of state parameters of tetragonal (P4₂/mnm) ... Al5: V0 47.163(6), KT0 299.3(2.0), K'T0 4.8 (fixed). 'Due to the limited pressure interval in which the tetragonal polymorph of Al5 is stable, its K'T0 was fixed to 4.8, as reported by Zhang et al. (2021) for SiO2 stishovite.' 'The KT0 value of our tetragonal sample Al5, i.e., 299(2) GPa, is smaller than that of SiO2 stishovite.'",
+        "confidence": 0.98,
+        "extra_info": {
+          "linear_EOS_axial_parameters": "a0 = 4.2006(2), Ma,0 = 659(10), M'a,0 = 28.4(1.8); c0 = 2.6734(5), Mc,0 = 1578(16), M'c,0 = 0 (fixed)",
+          "ambient_measured_unit_cell": "a = 4.1988(1) Å, c = 2.6730(1) Å, V = 47.125(3) Å3 (in-house single-crystal XRD at ambient conditions)",
+          "Kp_fixed_source": "Zhang et al. (2021) for SiO2 stishovite",
+          "stability": "tetragonal up to 13.83(3) GPa; splitting of a and b observed at 16.09(2) GPa"
+        }
+      },
+      {
+        "phase": "post-stishovite (hydrous Al-bearing silica, CaCl2-type)",
+        "composition": "Si0.948Al0.052O1.983H0.018",
+        "structure": "orthorhombic Pnnm (CaCl2-type)",
+        "sample": "Al5 (run I1072), high-pressure orthorhombic polymorph",
+        "eos_model": "third-order Birch-Murnaghan (BM3)",
+        "method": "single-crystal synchrotron X-ray diffraction in diamond-anvil cell (He pressure medium)",
+        "V0": "47.44(3)",
+        "V0_unit": "Å3",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "fitted",
+        "K0": "266(4)",
+        "K0_unit": "GPa",
+        "K0_name": "KT0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": "4.23(13)",
+        "Kp_name": "K'T0",
+        "Kp_determination": "fitted",
+        "T_ref": "room temperature",
+        "P_ref": "ambient",
+        "origin": "this_study",
+        "evidence": "TABLE 1: orthorhombic (Pnnm) Al5: V0 47.44(3), KT0 266(4), K'T0 4.23(13). 'The Al5 sample transformed to the orthorhombic polymorph upon compression to 16 GPa, displaying a drop of ~12% in its bulk modulus across the transformation.'",
+        "confidence": 0.98,
+        "extra_info": {
+          "linear_EOS_axial_parameters": "a0 = 4.175(2), Ma,0 = 1357(98), M'a,0 = 20.2(3.7); b0 = 4.269(6), Mb,0 = 327(20), M'b,0 = 14.6(9); c0 = 2.6757(4), Mc,0 = 1468(8), M'c,0 = 1.3 (fixed to the Al11 value)",
+          "note": "V0 is extrapolated/refined zero-pressure volume of the high-pressure orthorhombic phase, which is stable above ~16 GPa"
+        }
+      },
+      {
+        "phase": "post-stishovite (hydrous Al-bearing silica, CaCl2-type)",
+        "composition": "Si0.886Al0.114O1.980H0.074",
+        "structure": "orthorhombic Pnnm (CaCl2-type)",
+        "sample": "Al11 (run I1063)",
+        "eos_model": "third-order Birch-Murnaghan (BM3)",
+        "method": "single-crystal synchrotron X-ray diffraction in diamond-anvil cell (He pressure medium)",
+        "V0": "47.731(7)",
+        "V0_unit": "Å3",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "fitted",
+        "K0": "280.8(1.3)",
+        "K0_unit": "GPa",
+        "K0_name": "KT0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": "3.89(5)",
+        "Kp_name": "K'T0",
+        "Kp_determination": "fitted",
+        "T_ref": "room temperature",
+        "P_ref": "ambient",
+        "origin": "this_study",
+        "evidence": "TABLE 1: Al11 (Pnnm): V0 47.731(7), KT0 280.8(1.3), K'T0 3.89(5). 'The Al11 sample exhibited the CaCl2-type structure of post-stishovite already at ambient conditions... The orthorhombic symmetry of Al11 was retained upon compression to 50.13(4) GPa.'",
+        "confidence": 0.98,
+        "extra_info": {
+          "linear_EOS_axial_parameters": "a0 = 4.2546(1), Ma,0 = 760(5), M'a,0 = 30.0(5); b0 = 4.1843(4), Mb,0 = 573(4), M'b,0 = 9.73(15); c0 = 2.6828(2), Mc,0 = 1447(14), M'c,0 = 1.3(4)",
+          "ambient_measured_unit_cell": "a = 4.2597(2) Å, b = 4.1831(4) Å, c = 2.6829(1) Å, V = 47.806(6) Å3 (in-house single-crystal XRD at ambient conditions)"
+        }
+      },
+      {
+        "phase": "stishovite (SiO2)",
+        "composition": "SiO2",
+        "structure": "tetragonal P4₂/mnm (rutile-type)",
+        "sample": "literature SiO2 stishovite (Zhang et al. 2021)",
+        "eos_model": "not specified (value used as fixed K' in BM3 fit)",
+        "method": "single-crystal XRD measurements (Zhang et al. 2021)",
+        "Kp": 4.8,
+        "Kp_name": "K'T0",
+        "Kp_determination": "unknown",
+        "T_ref": "room temperature",
+        "P_ref": "ambient",
+        "origin": "cited",
+        "evidence": "'Due to the limited pressure interval in which the tetragonal polymorph of Al5 is stable, its K'T0 was fixed to 4.8, as reported by Zhang et al. (2021) for SiO2 stishovite based on single-crystal XRD measurements.'",
+        "confidence": 0.85,
+        "extra_info": {
+          "note": "Only K' is quoted from Zhang et al. (2021); no V0 or K0 from that study are numerically reported in this paper. The paper also notes 'Static compression and elasticity measurements on SiO2 reported, on average, a bulk modulus of 310 GPa for stishovite at ambient conditions (Weidner et al. 1982; Andrault et al. 2003; Jiang et al. 2009; Zhang et al. 2021)' — an averaged literature value, K0 ≈ 310 GPa."
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

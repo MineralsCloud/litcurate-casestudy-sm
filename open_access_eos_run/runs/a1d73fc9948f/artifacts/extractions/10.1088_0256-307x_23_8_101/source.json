@@ -1,0 +1,28 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1088_0256-307x_23_8_101",
+  "extracted_at": "2026-11-15T05:52:31.872100Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1088/0256-307x/23/8/101",
+    "title": "First-Principles Study of Orthorhombic Perovskites MgSiO 3 up to 120 GPa and Its Geophysical Implications",
+    "year": 2006,
+    "source_type": "journal",
+    "authors": [
+      "Deng Li-Wei",
+      "Zhao Ji-jun",
+      "Guang‐Fu Ji",
+      "Gong Zi-Zheng",
+      "Wei Dong-Qing"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Chinese Physics Letters"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

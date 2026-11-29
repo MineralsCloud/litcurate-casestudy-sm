@@ -1,0 +1,43 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.12693_aphyspola.115.709",
+  "extracted_at": "2026-11-15T06:21:33.661381Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "periclase",
+        "composition": "MgO",
+        "structure": "rock salt (B1)",
+        "sample": "Table II input parameters for MgO",
+        "eos_model": "new isothermal EOS based on volume dependence of Anderson-Grüneisen parameter delta_T (Eq. 14b/14c)",
+        "method": "phenomenological/theoretical calculation using literature input parameters",
+        "K0": 173,
+        "K0_unit": "kbar",
+        "K0_name": "B_T0",
+        "K0_type": "isothermal",
+        "K0_determination": "unknown",
+        "T_ref": "room temperature",
+        "P_ref": 0,
+        "P_ref_unit": "kbar",
+        "origin": "cited",
+        "evidence": "Table II: Values of input parameters used in the present work. MgO: r0[Å][15] = 2.105, α0[10^-4 k^-1][15] = 0.312, B_T0[kbar][15] = 173, δ_T0[16] = 4.29. 'For studying the dependence of interatomic separation r at room temperature, Eq. (14b) can be modified...'",
+        "confidence": 0.8,
+        "extra_info": {
+          "r0": "2.105 Å (interatomic separation at P=0, ref [13]/[15])",
+          "alpha0": "0.312 x 10^-4 k^-1 (volume thermal expansion coefficient, ref [15])",
+          "delta_T0": "4.29 (Anderson-Grüneisen parameter, ref [16])",
+          "k_parameter": "1.5 (dimensionless thermoelastic parameter, assumed)",
+          "note": "No V0 or K' reported; EOS parameterized via r0, B_T0, delta_T0, and k. Pressure-volume comparison data for MgO from Anderson and Zou [11] up to 109 kbar (Table VI).",
+          "K0_value_caution": "B_T0 = 173 kbar as printed in Table II is anomalously low for MgO (typical ~1620 kbar); value copied verbatim per instructions."
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1002_2015gl064400",
+  "extracted_at": "2026-11-15T06:03:37.091892Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1002/2015gl064400",
+    "title": "Effects of the Fe3+ spin transition on the equation of state of bridgmanite",
+    "year": 2015,
+    "source_type": "journal",
+    "authors": [
+      "Zhu Mao",
+      "Jung‐Fu Lin",
+      "Jing Yang",
+      "Toru Inoue",
+      "Vitali B. Prakapenka"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Geophysical Research Letters"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

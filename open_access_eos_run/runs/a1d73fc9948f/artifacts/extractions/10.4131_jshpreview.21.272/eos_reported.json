@@ -1,0 +1,107 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.4131_jshpreview.21.272",
+  "extracted_at": "2026-11-15T06:11:29.718691Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "bridgmanite (MgSiO3 perovskite)",
+        "composition": "(Fe0.08Mg0.92)SiO3",
+        "structure": "perovskite",
+        "sample": "(Fe0.08Mg0.92)SiO3 perovskite + Au mixed sintered sample, run M868, 300 K data over full pressure range (>90 GPa)",
+        "eos_model": "third-order Birch-Murnaghan",
+        "method": "in situ synchrotron X-ray diffraction in Kawai-type multianvil apparatus with sintered diamond anvils (SPring-8, SPEED-Mk.II)",
+        "K0": 268,
+        "K0_unit": "GPa",
+        "K0_name": "KT0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 3.8,
+        "Kp_name": "K′",
+        "Kp_determination": "fitted",
+        "T_ref": 300,
+        "T_ref_unit": "K",
+        "origin": "this_study",
+        "evidence": "300 K での体積データを 3 次の Birch-Murnaghan 状態方程式に当てはめた。その結果,等温体積弾性率(KT0)として 268 GPa,その圧力依存性(K′)として 3.8 を得た。 / The bulk modulus and its pressure derivative are determined to be 268 GPa and 3.8, respectively.",
+        "confidence": 0.95,
+        "extra_info": {
+          "high_T_parameters_assumed": "Gruneisen parameter g0=1.7, q=2.6, Debye temperature θ0=1030 K assumed for high-temperature compression curves (following [13])",
+          "pressure_scale": "Au equation of state (Tsuchiya 2003)",
+          "max_pressure": "97.2 GPa"
+        }
+      },
+      {
+        "phase": "bridgmanite (MgSiO3 perovskite)",
+        "composition": "(Fe0.08Mg0.92)SiO3",
+        "structure": "perovskite",
+        "sample": "(Fe0.08Mg0.92)SiO3 perovskite + Au mixed sintered sample, 300 K data restricted to P < 70 GPa",
+        "eos_model": "third-order Birch-Murnaghan",
+        "method": "in situ synchrotron X-ray diffraction in Kawai-type multianvil apparatus with sintered diamond anvils (SPring-8, SPEED-Mk.II)",
+        "K0": 257,
+        "K0_unit": "GPa",
+        "K0_name": "KT0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 4.3,
+        "Kp_name": "K′",
+        "Kp_determination": "fitted",
+        "T_ref": 300,
+        "T_ref_unit": "K",
+        "origin": "this_study",
+        "evidence": "70 GPa 未満のデータを用いて,体積弾性率とその圧力微分値をもとめた(Fig. 8)。その結果,KT0=257 GPa,K′=4.3 となった。 / The data in the pressure range less than 70 GPa were fitted to the third-order Birch-Murnaghan equation of state. The results show KT0 equal to 257 GPa and K′ equal to 4.3.",
+        "confidence": 0.95,
+        "extra_info": {
+          "note": "Fit restricted to <70 GPa to test possible spin transition of Fe in perovskite around 70 GPa; values agree with Katsura et al. [13]"
+        }
+      },
+      {
+        "phase": "bridgmanite (MgSiO3 perovskite)",
+        "composition": "(Mg,Fe)SiO3",
+        "structure": "perovskite",
+        "sample": "Katsura et al. (2009) [13], Kawai-type multianvil study up to ~50 GPa",
+        "eos_model": "Birch-Murnaghan (as in cited study)",
+        "method": "in situ X-ray diffraction in Kawai-type multianvil apparatus (cited study)",
+        "K0": 256,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 3.8,
+        "Kp_name": "pressure derivative",
+        "Kp_determination": "fitted",
+        "origin": "cited",
+        "evidence": "ここで決定された体積弾性率は,同様の実験手法により決定された,Katsura et al. の結果に比較して多少大きい[13]。彼らの報告では,体積弾性率は 256 GPa でその圧力微分は 3.8 となっている。",
+        "confidence": 0.9
+      },
+      {
+        "phase": "bridgmanite (MgSiO3 perovskite)",
+        "composition": "(Mg,Fe)SiO3",
+        "structure": "perovskite",
+        "sample": "Katsura et al. (2009) [13] fit with bulk modulus fixed to Brillouin scattering value of Sinogeikin et al. [14]",
+        "eos_model": "Birch-Murnaghan (as in cited study)",
+        "method": "in situ X-ray diffraction fit with K0 fixed to Brillouin scattering value (cited study)",
+        "K0": 253,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "assumed",
+        "Kp": 4.1,
+        "Kp_name": "pressure derivative",
+        "Kp_determination": "fitted",
+        "origin": "cited",
+        "evidence": "また,このとき,体積弾性率を,ブリリアン散乱から測定された値である 253 GPa [14]と固定した場合には,圧力微分は 4.1 となるとされている。",
+        "confidence": 0.9,
+        "extra_info": {
+          "K0_source": "Brillouin scattering measurement by Sinogeikin et al. (2004) [14], used as fixed value in the EOS fit of Katsura et al. [13]"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

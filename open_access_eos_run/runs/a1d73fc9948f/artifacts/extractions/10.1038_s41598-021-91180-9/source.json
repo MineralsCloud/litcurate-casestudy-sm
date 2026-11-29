@@ -1,0 +1,31 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1038_s41598-021-91180-9",
+  "extracted_at": "2026-11-15T06:25:34.095353Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1038/s41598-021-91180-9",
+    "title": "The influence of δ-(Al,Fe)OOH on seismic heterogeneities in Earth’s lower mantle",
+    "year": 2021,
+    "source_type": "journal",
+    "authors": [
+      "Itaru Ohira",
+      "Jennifer M. Jackson",
+      "W. Sturhahn",
+      "Gregory J. Finkelstein",
+      "Takaaki Kawazoe",
+      "Thomas S. Toellner",
+      "AKIO S. SUZUKI",
+      "Eiji Ohtani"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Scientific Reports"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

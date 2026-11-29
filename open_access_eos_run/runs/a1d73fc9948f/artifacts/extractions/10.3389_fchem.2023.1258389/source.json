@@ -1,0 +1,34 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.3389_fchem.2023.1258389",
+  "extracted_at": "2026-11-15T06:05:39.902669Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.3389/fchem.2023.1258389",
+    "title": "Crystal chemistry and compressibility of Fe0.5Mg0.5Al0.5Si0.5O3 and FeMg0.5Si0.5O3 silicate perovskites at pressures up to 95 GPa",
+    "year": 2023,
+    "source_type": "journal",
+    "authors": [
+      "Iuliia Koemets",
+      "Biao Wang",
+      "Egor Koemets",
+      "Takayuki Ishii",
+      "Zhaodong Liu",
+      "Catherine A McCammon",
+      "Artem Chanyshev",
+      "Tomoo Katsura",
+      "Michael Hanfland",
+      "A. I. Chumakov",
+      "Leonid Dubrovinsky"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Frontiers in Chemistry"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

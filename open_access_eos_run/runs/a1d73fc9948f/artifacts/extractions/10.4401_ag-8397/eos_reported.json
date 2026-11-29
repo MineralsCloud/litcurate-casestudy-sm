@@ -1,0 +1,247 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.4401_ag-8397",
+  "extracted_at": "2026-11-15T06:32:17.123667Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "phase H",
+        "composition": "MgSiO4H2 (Pure-Mg, 0 at% Fe)",
+        "structure": "P2/m",
+        "sample": "first-principles simulated pure-Mg phase H",
+        "eos_model": "linear fit of K vs P",
+        "method": "first-principles DFT (GGA-PBE, CASTEP), static 0 K, stress-strain elasticity",
+        "K0": 185.9,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "fitted",
+        "Kp": 3.63,
+        "Kp_name": "K' (pressure derivative of K)",
+        "Kp_determination": "fitted",
+        "T_ref": 0,
+        "T_ref_unit": "K",
+        "origin": "this_study",
+        "evidence": "The values of K0, G0, and pressure derivatives of K and G (K and G) were calculated by linear fitting the change in the values of K and G of the phase H with increasing pressure. The values of K0 are 185.9, 189, 193, 204.4, and 211.7 GPa ... The values of K are 3.63, 3.64, 3.61, 3.86, and 3.54 ... for pure-Mg, low-Fe, high-Fe, pure-Fe, and pure-Al phase H, respectively.",
+        "confidence": 0.9,
+        "extra_info": {
+          "G0_GPa": 136.1,
+          "Gprime": 0.87,
+          "note": "K0 and K' obtained by linear fitting K(P), not a Birch-Murnaghan fit; no V0 reported"
+        }
+      },
+      {
+        "phase": "phase H",
+        "composition": "Mg0.875Fe0.125SiO4H2 (Low-Fe, 12.5 at% Fe)",
+        "structure": "P2/m",
+        "sample": "first-principles simulated low-Fe phase H",
+        "eos_model": "linear fit of K vs P",
+        "method": "first-principles DFT (GGA-PBE, CASTEP), static 0 K, stress-strain elasticity",
+        "K0": 189,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "fitted",
+        "Kp": 3.64,
+        "Kp_name": "K' (pressure derivative of K)",
+        "Kp_determination": "fitted",
+        "T_ref": 0,
+        "T_ref_unit": "K",
+        "origin": "this_study",
+        "evidence": "The values of K0 are 185.9, 189, 193, 204.4, and 211.7 GPa, and that of G0 are 136.1, 128.7, 121.4, 113.6, and 161.9 GPa, respectively for pure-Mg, low-Fe, high-Fe, pure-Fe and pure-Al phase H. The values of K are 3.63, 3.64, 3.61, 3.86, and 3.54",
+        "confidence": 0.9,
+        "extra_info": {
+          "G0_GPa": 128.7,
+          "Gprime": 0.97
+        }
+      },
+      {
+        "phase": "phase H",
+        "composition": "Mg0.75Fe0.25SiO4H2 (High-Fe, 25 at% Fe)",
+        "structure": "P2/m",
+        "sample": "first-principles simulated high-Fe phase H",
+        "eos_model": "linear fit of K vs P",
+        "method": "first-principles DFT (GGA-PBE, CASTEP), static 0 K, stress-strain elasticity",
+        "K0": 193,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "fitted",
+        "Kp": 3.61,
+        "Kp_name": "K' (pressure derivative of K)",
+        "Kp_determination": "fitted",
+        "T_ref": 0,
+        "T_ref_unit": "K",
+        "origin": "this_study",
+        "evidence": "The values of K0 are 185.9, 189, 193, 204.4, and 211.7 GPa ... The values of K are 3.63, 3.64, 3.61, 3.86, and 3.54 ... for pure-Mg, low-Fe, high-Fe, pure-Fe, and pure-Al phase H, respectively.",
+        "confidence": 0.9,
+        "extra_info": {
+          "G0_GPa": 121.4,
+          "Gprime": 0.91
+        }
+      },
+      {
+        "phase": "phase H",
+        "composition": "FeSiO4H2 (Pure-Fe, 100 at% Fe)",
+        "structure": "P2/m",
+        "sample": "first-principles simulated pure-Fe phase H",
+        "eos_model": "linear fit of K vs P",
+        "method": "first-principles DFT (GGA-PBE, CASTEP), static 0 K, stress-strain elasticity",
+        "K0": 204.4,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "fitted",
+        "Kp": 3.86,
+        "Kp_name": "K' (pressure derivative of K)",
+        "Kp_determination": "fitted",
+        "T_ref": 0,
+        "T_ref_unit": "K",
+        "origin": "this_study",
+        "evidence": "The values of K0 are 185.9, 189, 193, 204.4, and 211.7 GPa ... The values of K are 3.63, 3.64, 3.61, 3.86, and 3.54 ... for pure-Mg, low-Fe, high-Fe, pure-Fe, and pure-Al phase H, respectively.",
+        "confidence": 0.9,
+        "extra_info": {
+          "G0_GPa": 113.6,
+          "Gprime": 0.87,
+          "spin_state": "high spin ferromagnetic Fe2+ (S=4/2)"
+        }
+      },
+      {
+        "phase": "phase H (pure-Al end-member, delta-AlOOH-type)",
+        "composition": "Al2O4H2 (Pure-Al)",
+        "structure": "P2/m",
+        "sample": "first-principles simulated pure-Al phase H (cited from Liu et al., 2017, 2018)",
+        "eos_model": "linear fit of K vs P",
+        "method": "first-principles DFT (GGA-PBE, CASTEP), static 0 K, stress-strain elasticity",
+        "K0": 211.7,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "fitted",
+        "Kp": 3.54,
+        "Kp_name": "K' (pressure derivative of K)",
+        "Kp_determination": "fitted",
+        "T_ref": 0,
+        "T_ref_unit": "K",
+        "origin": "this_study",
+        "evidence": "The values of K0 are 185.9, 189, 193, 204.4, and 211.7 GPa ... The values of K are 3.63, 3.64, 3.61, 3.86, and 3.54 ... for pure-Mg, low-Fe, high-Fe, pure-Fe, and pure-Al phase H, respectively.",
+        "confidence": 0.85,
+        "extra_info": {
+          "G0_GPa": 161.9,
+          "Gprime": 1.12
+        }
+      },
+      {
+        "phase": "phase H",
+        "composition": "MgSiO4H2 (pure-Mg)",
+        "sample": "experimental, Nishi et al. (2018), multi-anvil apparatus",
+        "eos_model": "third-order Birch-Murnaghan",
+        "method": "multi-anvil high-pressure experiment",
+        "K0": 204,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "fitted",
+        "Kp": 4,
+        "Kp_name": "K'",
+        "Kp_determination": "fixed",
+        "origin": "cited",
+        "evidence": "Nishi et al. (2018) found the K0 of pure-Mg phase H to be 204 GPa for the fixed value of K = 4, and 167 GPa for K = 5 by fitting the third-order Birch-Murnaghan equation of state.",
+        "confidence": 0.9,
+        "extra_info": {
+          "reference": "Nishi et al., 2018"
+        }
+      },
+      {
+        "phase": "phase H",
+        "composition": "MgSiO4H2 (pure-Mg)",
+        "sample": "experimental, Nishi et al. (2018), multi-anvil apparatus (alternative fit)",
+        "eos_model": "third-order Birch-Murnaghan",
+        "method": "multi-anvil high-pressure experiment",
+        "K0": 167,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "fitted",
+        "Kp": 5,
+        "Kp_name": "K'",
+        "Kp_determination": "fixed",
+        "origin": "cited",
+        "evidence": "Nishi et al. (2018) found the K0 of pure-Mg phase H to be 204 GPa for the fixed value of K = 4, and 167 GPa for K = 5 by fitting the third-order Birch-Murnaghan equation of state.",
+        "confidence": 0.85,
+        "extra_info": {
+          "reference": "Nishi et al., 2018"
+        }
+      },
+      {
+        "phase": "phase H",
+        "composition": "MgSiO4H2 (pure-Mg)",
+        "sample": "GGA-DFT calculation, Tsuchiya and Mookherjee (2015)",
+        "eos_model": "equation of state fit (model not specified in this paper)",
+        "method": "GGA-DFT first-principles calculation",
+        "K0": 147,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "fitted",
+        "Kp": 4.9,
+        "Kp_name": "K'",
+        "Kp_determination": "fitted",
+        "origin": "cited",
+        "evidence": "The GGA-DFT calculation [Tsuchiya and Mookherjee, 2015] returned the values of K0 and K of the pure-Mg phase H to be 147GPa and 4.9, respectively.",
+        "confidence": 0.85,
+        "extra_info": {
+          "reference": "Tsuchiya and Mookherjee, 2015, Sci. Rep. 5, 5534"
+        }
+      },
+      {
+        "phase": "phase H (pure-Al end-member, delta-AlOOH-type)",
+        "composition": "Al2O4H2 (pure-Al)",
+        "sample": "high-pressure experiment, San-FuruKawa et al. (2009)",
+        "eos_model": "equation of state fit with fixed K' = 4 (model not specified in this paper)",
+        "method": "high-pressure experiment",
+        "K0": 219,
+        "K0_unit": "GPa",
+        "K0_name": "K (zero-pressure bulk modulus)",
+        "K0_type": "unknown",
+        "K0_determination": "fitted",
+        "Kp": 4,
+        "Kp_name": "K'",
+        "Kp_determination": "fixed",
+        "origin": "cited",
+        "evidence": "The value of K for the pure-Al phase H was found to be 219GPa at the fixed value of K = 4 using the high-pressure experiment by San-FuruKawa et al. [2009], which is very close to the value of 211.7GPa obtained in this work.",
+        "confidence": 0.8,
+        "extra_info": {
+          "reference": "San-FuruKawa et al., 2009"
+        }
+      },
+      {
+        "phase": "periclase (MgO)",
+        "composition": "MgO",
+        "sample": "first-principles calculation, Karki et al. (1999)",
+        "eos_model": "pressure derivative of K (no explicit EOS model stated in this paper)",
+        "method": "first-principles calculation",
+        "Kp": 4.15,
+        "Kp_name": "pressure derivative of K (dK/dP)",
+        "Kp_determination": "fitted",
+        "origin": "cited",
+        "evidence": "The pressure and temperature derivatives for K and G for MgO [Karki et al., 1999], an important component of the lower mantle, were found to be 4.15, 2.44, and –0.015, –0.0216, respectively.",
+        "confidence": 0.55,
+        "extra_info": {
+          "dG_dP": 2.44,
+          "dK_dT": "-0.015",
+          "dG_dT": "-0.0216",
+          "note": "Only pressure/temperature derivatives quoted; no K0 or V0 reported in this paper for MgO",
+          "reference": "Karki et al., 1999"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "paper_id": "10.5194_ejm-37-773-2025",
+  "schema": "eos_reported",
+  "error": "Extraction for eos_reported failed validation: 'eos_entries' is a required property; Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)",
+  "validation_errors": [
+    "'eos_entries' is a required property",
+    "Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)"
+  ],
+  "payload": {
+    "phase": "CaSiO3 perovskite (davemaoite, Ca-Pv)",
+    "composition": "CaSiO3",
+    "structure": "cubic (Pm-3m)",
+    "sample": "This study, 8CaSiO3-0CaTiO3 supercell",
+    "eos_model": "third-order finite strain equation (Birch, 1978; Davies, 1974)",
+    "method": "first-principles DFT/LDA static calculations (VASP, PAW), E-V fitting",
+    "V0": 44.19,
+    "V0_unit": "Å3",
+    "V0_name": "V (volume per formula)",
+    "V0_basis": "unknown",
+    "V0_determination": "fitted",
+    "K0": 249.0,
+    "K0_unit": "GPa",
+    "K0_name": "K_T0",
+    "K0_type": "isothermal",
+    "K0_determination": "fitted",
+    "Kp": 4.14,
+    "Kp_name": "K'_T",
+    "Kp_determination": "fitted",
+    "T_ref": 0,
+    "T_ref_unit": "K",
+    "P_ref": 0,
+    "P_ref_unit": "GPa",
+    "origin": "this_study",
+    "evidence": "Table 2, This study: Cub CaSiO3, ρ=4.3654 g cm-3, V=44.19 Å3, K_T0=249.0, K_T'=4.14, K_S0=250.8, G0=174.2, G'=2.16, 130 GPa/0 K, DFT/LDA; 'The obtained minimum total energies (E) at different volumes (V) were fitted to the third-order finite strain equation to obtain unit-cell volume (V0), isothermal bulk modulus (K_T0), its pressure derivative (K'_T0)'.",
+    "confidence": 0.97,
+    "extra_info": {
+      "K_S0_GPa": 250.8,
+      "K_S0_note": "K_S0 calculated by Voigt–Reuss–Hill approximation",
+      "G0_GPa": 174.2,
+      "Gprime": 2.16,
+      "Gdoubleprime": -0.0149,
+      "density_g_cm3": 4.3654,
+      "P_max_T_max": "130 GPa / 0 K"
+    }
+  },
+  "raw_response_preview": "{\n  \"eos_entries\": [\n    {\n      \"phase\": \"CaSiO3 perovskite (davemaoite, Ca-Pv)\",\n      \"composition\": \"CaSiO3\",\n      \"structure\": \"cubic (Pm-3m)\",\n      \"sample\": \"This study, 8CaSiO3-0CaTiO3 supercell\",\n      \"eos_model\": \"third-order finite strain equation (Birch, 1978; Davies, 1974)\",\n      \"method\": \"first-principles DFT/LDA static calculations (VASP, PAW), E-V fitting\",\n      \"V0\": 44.19,\n      \"V0_unit\": \"Å3\",\n      \"V0_name\": \"V (volume per formula)\",\n      \"V0_basis\": \"unknown\",\n      \"V0_determination\": \"fitted\",\n      \"K0\": 249.0,\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"K_T0\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": 4.14,\n      \"Kp_name\": \"K'_T\",\n      \"Kp_determination\": \"fitted\",\n      \"T_ref\": 0,\n      \"T_ref_unit\": \"K\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"this_study\",\n      \"evidence\": \"Table 2, This study: Cub CaSiO3, ρ=4.3654 g cm-3, V=44.19 Å3, K_T0=249.0, K_T'=4.14, K_S0=250.8, G0=174.2, G'=2.16, 130 GPa/0 K, DFT/LDA; 'The obtained minimum total energies (E) at different volumes (V) were fitted to the third-order finite strain equation to obtain unit-cell volume (V0), isothermal bulk modulus (K_T0), its pressure derivative (K'_T0)'.\",\n      \"confidence\": 0.97,\n      \"extra_info\": {\n        \"K_S0_GPa\": 250.8,\n        \"K_S0_note\": \"K_S0 calculated by Voigt–Reuss–Hill approximation\",\n        \"G0_GPa\": 174.2,\n        \"Gprime\": 2.16,\n        \"Gdoubleprime\": -0.0149,\n        \"density_g_cm3\": 4.3654,\n        \"P_max_T_max\": \"130 GPa / 0 K\"\n      }\n    },\n    {\n      \"phase\": \"CaSiO3–CaTiO3 perovskite (Ca-Pv)\",\n      \"composition\": \"CaSi0.875Ti0.125O3\",\n      \"structure\": \"cubic (Pm-3m)\",\n      \"sample\": \"This study, 7CaSiO3-1CaTiO3 supercell\",\n      \"eos_model\": \"third-order finite strain equation (Birch, 1978; Davies, 1974)\",\n      \"method\": \"first-principles DFT/LDA static calculations (VASP, PAW), E-V fitting\",\n      \"V0\": 45.58,\n      \"V0_unit\": \"Å3\",\n      \"V0_name\": \"V (volume per formula)\",\n      \"V0_basis\": \"unknown\",\n      \"V0_determination\": \"fitted\",\n      \"K0\": 241.7,\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"K_T0\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": 4.16,\n      \"Kp_name\": \"K'_T\",\n      \"Kp_determination\": \"fitted\",\n      \"T_ref\": 0,\n      \"T_ref_unit\": \"K\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"this_study\",\n      \"evidence\": \"Table 2, This study: Cub CaSi0.875Ti0.125O3, ρ=4.3216 g cm-3, V=45.58 Å3, K_T0=241.7, K_T'=4.16, K_S0=242.5, G0=164.2, G'=2.07, 130 GPa/0 K, DFT/LDA.\",\n      \"confidence\": 0.97,\n      \"extra_info\": {\n        \"K_S0_GPa\": 242.5,\n        \"G0_GPa\": 164.2,\n        \"Gprime\": 2.07,\n        \"Gdoubleprime\": -0.0164,\n        \"density_g_cm3\": 4.3216,\n        \"P_max_T_max\": \"130 GPa / 0 K\"\n      }\n    },\n    {\n      \"phase\": \"CaSiO3–CaTiO3 perovskite (Ca-Pv)\",\n      \"composition\": \"CaSi0.75Ti0.25O3\",\n      \"structure\": \"cubic (Pm-3m)\",\n      \"sample\": \"This study, 6CaSiO3-2CaTiO3 supercell\",\n      \"eos_model\": \"third-order finite strain equation (Birch, 1978; Davies, 1974)\",\n      \"method\": \"first-principles DFT/LDA static calculations (VASP, PAW), E-V fitting\",\n      \"V0\": 46.86,\n      \"V0_unit\": \"Å3\",\n      \"V0_name\": \"V (volume per formula)\",\n      \"V0_basis\": \"unknown\",\n      \"V0_determination\": \"fitted\",\n      \"K0\": 237.2,\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"K_T0\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": 4.16,\n      \"Kp_name\": \"K'_T\",\n      \"Kp_determination\": \"fitted\",\n      \"T_ref\": 0,\n      \"T_ref_unit\": \"K\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"this_study\",\n      \"evidence\": \"Table 2, This study: Cub CaSi0.75Ti0.25O3, ρ=4.2917 g cm-3, V=46.86 Å3, K_T0=237.2, K_T'=4.16, K_S0=237.7, G0=157, G'=1.94, 130 GPa/0 K, DFT/LDA.\",\n      \"confidence\": 0.97,\n      \"extra_info\": {\n        \"K_S0_GPa\": 237.7,\n        \"G0_GPa\": 157,\n        \"Gprime\": 1.94,\n        \"Gdoubleprime\": -0.0163,\n        ",
+  "raw_response_chars": 25122
+}

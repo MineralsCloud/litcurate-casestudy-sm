@@ -1,0 +1,45 @@
+{
+  "paper_id": "10.1029_2000jb900457",
+  "schema": "eos_reported",
+  "error": "Extraction for eos_reported failed validation: 'eos_entries' is a required property; Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)",
+  "validation_errors": [
+    "'eos_entries' is a required property",
+    "Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)"
+  ],
+  "payload": {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3",
+    "structure": "orthorhombic (Pbnm)",
+    "sample": "Table 2, This work, Birch-Murnaghan EOS",
+    "eos_model": "third-order Birch-Murnaghan (thermal: P = P0(V,T0) + ΔPth)",
+    "method": "molecular dynamics (VIB potential)",
+    "V0": "165.40(6)",
+    "V0_unit": "Å3",
+    "V0_name": "V0",
+    "V0_basis": "unit_cell",
+    "V0_determination": "fitted",
+    "K0": "274(1)",
+    "K0_unit": "GPa",
+    "K0_name": "K_T0",
+    "K0_type": "isothermal",
+    "K0_determination": "fitted",
+    "Kp": "3.73(2)",
+    "Kp_name": "K'_T0",
+    "Kp_determination": "fitted",
+    "T_ref": 300,
+    "T_ref_unit": "K",
+    "P_ref": 0,
+    "P_ref_unit": "GPa",
+    "origin": "this_study",
+    "evidence": "Table 2: This work, Birch-Murnaghan EOS: V0 = 165.40(6) Å3, KT0 = 274(1) GPa, K'T0 = 3.73(2), a = -2.00(2) GPa, b = 0.00667(5) GPa K-1, χ2 = 0.08561.",
+    "confidence": 0.98,
+    "extra_info": {
+      "a_GPa": "-2.00(2)",
+      "b_GPa_per_K": "0.00667(5)",
+      "chi2_GPa": "0.08561",
+      "P_T_range": "0-140 GPa, 300-3000 K"
+    }
+  },
+  "raw_response_preview": "```json\n{\n  \"eos_entries\": [\n    {\n      \"phase\": \"MgSiO3 perovskite (bridgmanite)\",\n      \"composition\": \"MgSiO3\",\n      \"structure\": \"orthorhombic (Pbnm)\",\n      \"sample\": \"Table 2, This work, Birch-Murnaghan EOS\",\n      \"eos_model\": \"third-order Birch-Murnaghan (thermal: P = P0(V,T0) + ΔPth)\",\n      \"method\": \"molecular dynamics (VIB potential)\",\n      \"V0\": \"165.40(6)\",\n      \"V0_unit\": \"Å3\",\n      \"V0_name\": \"V0\",\n      \"V0_basis\": \"unit_cell\",\n      \"V0_determination\": \"fitted\",\n      \"K0\": \"274(1)\",\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"K_T0\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": \"3.73(2)\",\n      \"Kp_name\": \"K'_T0\",\n      \"Kp_determination\": \"fitted\",\n      \"T_ref\": 300,\n      \"T_ref_unit\": \"K\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"this_study\",\n      \"evidence\": \"Table 2: This work, Birch-Murnaghan EOS: V0 = 165.40(6) Å3, KT0 = 274(1) GPa, K'T0 = 3.73(2), a = -2.00(2) GPa, b = 0.00667(5) GPa K-1, χ2 = 0.08561.\",\n      \"confidence\": 0.98,\n      \"extra_info\": {\n        \"a_GPa\": \"-2.00(2)\",\n        \"b_GPa_per_K\": \"0.00667(5)\",\n        \"chi2_GPa\": \"0.08561\",\n        \"P_T_range\": \"0-140 GPa, 300-3000 K\"\n      }\n    },\n    {\n      \"phase\": \"MgSiO3 perovskite (bridgmanite)\",\n      \"composition\": \"MgSiO3\",\n      \"structure\": \"orthorhombic (Pbnm)\",\n      \"sample\": \"Table 2, This work, Universal EOS\",\n      \"eos_model\": \"Universal (Vinet) EOS (thermal: P = P0(V,T0) + ΔPth)\",\n      \"method\": \"molecular dynamics (VIB potential)\",\n      \"V0\": \"165.40(5)\",\n      \"V0_unit\": \"Å3\",\n      \"V0_name\": \"V0\",\n      \"V0_basis\": \"unit_cell\",\n      \"V0_determination\": \"fitted\",\n      \"K0\": \"273(1)\",\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"K_T0\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": \"3.86(2)\",\n      \"Kp_name\": \"K'_T0\",\n      \"Kp_determination\": \"fitted\",\n      \"T_ref\": 300,\n      \"T_ref_unit\": \"K\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"this_study\",\n      \"evidence\": \"Abstract: 'We find V0 = 165.40 Å3, KT0 = 273 GPa, K'T0 = 3.86...'; Table 2: Universal EOS: 165.40(5), 273(1), 3.86(2), a = -1.99(1), b = 0.00664(5), χ2 = 0.06712.\",\n      \"confidence\": 0.99,\n      \"extra_info\": {\n        \"a_GPa\": \"-1.99(1)\",\n        \"b_GPa_per_K\": \"0.00664(5)\",\n        \"chi2_GPa\": \"0.06712\",\n        \"P_T_range\": \"0-140 GPa, 300-3000 K\"\n      }\n    },\n    {\n      \"phase\": \"MgSiO3 perovskite (bridgmanite)\",\n      \"composition\": \"MgSiO3\",\n      \"structure\": \"orthorhombic (Pbnm)\",\n      \"sample\": \"Table 2, M91 (Mao et al. 1991)\",\n      \"eos_model\": \"unknown (parameters taken from Mao et al. [1991])\",\n      \"method\": \"experiment (resistively heated DAC, Mao et al. 1991)\",\n      \"V0\": \"162.49(7)\",\n      \"V0_unit\": \"Å3\",\n      \"V0_name\": \"V0\",\n      \"V0_basis\": \"unit_cell\",\n      \"V0_determination\": \"measured\",\n      \"K0\": \"261(4)\",\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"K_T0\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": 4,\n      \"Kp_name\": \"K'_T0\",\n      \"Kp_determination\": \"fixed\",\n      \"T_ref\": 300,\n      \"T_ref_unit\": \"K\",\n      \"origin\": \"cited\",\n      \"evidence\": \"Table 2: M91: V0 = 162.49(7) Å3, KT0 = 261(4) GPa, K'T0 = 4 (footnote b: 'Fixed equal to 4'); 'data taken from Mao et al. [1991] (M91)'.\",\n      \"confidence\": 0.95\n    },\n    {\n      \"phase\": \"MgSiO3 perovskite (bridgmanite)\",\n      \"composition\": \"MgSiO3\",\n      \"structure\": \"orthorhombic (Pbnm)\",\n      \"sample\": \"Table 2, F98 (Fiquet et al. 1998, 27 data points), all parameters free\",\n      \"eos_model\": \"Universal (Vinet) EOS (thermal: P = P0(V,T0) + ΔPth)\",\n      \"method\": \"fit to experimental P-V-T data (laser-heated DAC, Fiquet et al. 1998)\",\n      \"V0\": \"162.65(15)\",\n      \"V0_unit\": \"Å3\",\n      \"V0_name\": \"V0\",\n      \"V0_basis\": \"unit_cell\",\n      \"V0_determination\": \"fitted\",\n      \"K0\": \"262(6)\",\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"K_T0\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": \"",
+  "raw_response_chars": 28192
+}

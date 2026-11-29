@@ -1,0 +1,24 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.2465_gkk1952.22.195",
+  "extracted_at": "2026-11-15T06:02:34.122008Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.2465/gkk1952.22.195",
+    "title": "Effect of Pressure on the Crystal Structure of Certain Rock Forming Minerals.",
+    "year": 1993,
+    "source_type": "journal",
+    "authors": [
+      "Yasuhiro Kudoh"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Journal of the Mineralogical Society of Japan"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

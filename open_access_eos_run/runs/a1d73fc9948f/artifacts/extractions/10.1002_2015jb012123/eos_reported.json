@@ -1,0 +1,74 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.1002_2015jb012123",
+  "extracted_at": "2026-11-15T06:35:10.509505Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "periclase",
+        "composition": "MgO",
+        "structure": "cubic (B1)",
+        "sample": "single-crystal MgO loaded as secondary pressure marker in the same diamond-anvil cell",
+        "eos_model": "third-order Birch-Murnaghan",
+        "method": "parameters adopted from literature to calculate MgO pressures (pressure scale)",
+        "V0": 74.698,
+        "V0_unit": "Å^3",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "assumed",
+        "K0": 160.32,
+        "K0_unit": "GPa",
+        "K0_name": "K_T0",
+        "K0_type": "isothermal",
+        "K0_determination": "assumed",
+        "Kp": 4.08,
+        "Kp_name": "K0'",
+        "Kp_determination": "assumed",
+        "origin": "cited",
+        "evidence": "MgO pressures were calculated using the third-order Birch-Murnaghan (B-M) EOS with initial volume V0 = 74.698 (Å3), K_T0 = 160.32 GPa and K0' = 4.08 [Kennett and Jackson, 2009].",
+        "confidence": 0.95,
+        "extra_info": {
+          "source_reference": "Kennett and Jackson [2009]",
+          "role": "secondary pressure standard in DAC experiment"
+        }
+      },
+      {
+        "phase": "periclase",
+        "composition": "MgO",
+        "structure": "cubic (B1)",
+        "sample": "single-crystal MgO compressed in same diamond-anvil cell as wadsleyite/ringwoodite samples, neon pressure medium, ruby pressure scale",
+        "eos_model": "third-order Birch-Murnaghan",
+        "method": "static compression, single-crystal synchrotron X-ray diffraction in diamond-anvil cell (APS HPCAT 16-ID-B), up to 32 GPa",
+        "V0": "74.69(2)",
+        "V0_unit": "Å^3",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "fitted",
+        "K0": "163(2)",
+        "K0_unit": "GPa",
+        "K0_name": "K_T0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": "4.05(21)",
+        "Kp_name": "K_T0'",
+        "Kp_determination": "fitted",
+        "T_ref": "room temperature",
+        "origin": "this_study",
+        "evidence": "Prior to fitting, we tested the reliability of ruby pressures in this experiment by fitting the P-V data of MgO (Table 5) to a 3rd-order BM EOS. The resulting equation of state is V0 = 74.69(2) Å3, K_T0 = 163(2) GPa with K_T0' = 4.05(21), in excellent agreement with previous static compression, ultrasonic, Brillouin, and theoretical studies.",
+        "confidence": 0.97,
+        "extra_info": {
+          "pressure_scale": "ruby fluorescence, P(GPa) = A/B{[1+(Δλ/λ0)]^B−1}, A = 1904, B = 10.32 [Jacobsen et al., 2008]",
+          "P_max": "32 GPa",
+          "note": "Fit used as a consistency check of the ruby pressure scale; result consistent with Kennett and Jackson [2009] value of 4.08(4)."
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

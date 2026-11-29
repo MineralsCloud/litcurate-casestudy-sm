@@ -1,0 +1,107 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.1038_s41598-021-91180-9",
+  "extracted_at": "2026-11-15T06:25:34.093744Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "delta-(Al,Fe)OOH",
+        "composition": "δ-(Al0.877 57Fe0.123)OOH (δ-Fe12)",
+        "structure": "Pnnm-related, asymmetric (ordered) hydrogen bonds, high-spin Fe3+",
+        "sample": "δ-Fe12 (Fe/(Al+Fe) = 0.123(2)), ref. 22",
+        "eos_model": "2nd-order Birch-Murnaghan",
+        "method": "XRD (cited, ref. 22)",
+        "V0": "57.85 ± 0.02",
+        "V0_unit": "Å3",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "measured",
+        "K0": "147 ± 1",
+        "K0_unit": "GPa",
+        "K0_name": "K_T0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 4,
+        "Kp_name": "K_T'",
+        "Kp_determination": "fixed",
+        "T_ref": "ambient",
+        "P_ref": "ambient",
+        "origin": "cited",
+        "evidence": "The 2nd-order Birch-Murnaghan EoS parameters of δ-Fe12 with asymmetric (ordered) hydrogen bonds and high-spin state (K_T0 = 147 ± 1 GPa, K_T' = 4, V0 = 57.85 ± 0.02 Å3)22 were applied to the calculation of vD at ambient conditions",
+        "confidence": 0.95,
+        "extra_info": {
+          "usage": "applied to calculation of Debye sound velocity at ambient conditions",
+          "source_reference": "ref. 22 (Ohira et al. XRD/SMS study on δ-(Al,Fe)OOH)",
+          "note": "2nd-order BM EoS implies K' fixed at 4"
+        }
+      },
+      {
+        "phase": "delta-(Al,Fe)OOH",
+        "composition": "δ-(Al0.877 57Fe0.123)OOH (δ-Fe12)",
+        "structure": "Pnnm, symmetric (disordered) hydrogen bonds, high-spin Fe3+",
+        "sample": "δ-Fe12 (Fe/(Al+Fe) = 0.123(2)), ref. 22",
+        "eos_model": "spin crossover EoS (Birch-Murnaghan-type)",
+        "method": "XRD (cited, ref. 22)",
+        "V0": "57.5 ± 0.3",
+        "V0_unit": "Å3",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "fitted",
+        "K0": "155 ± 22",
+        "K0_unit": "GPa",
+        "K0_name": "K_T0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": "8 ± 2",
+        "Kp_name": "K_T'",
+        "Kp_determination": "fitted",
+        "origin": "cited",
+        "evidence": "the spin crossover EoS parameters for δ-Fe12 with symmetric (disordered) hydrogen bonds (high-spin state, K_T0 = 155 ± 22 GPa, K_T' = 8 ± 2, V0 = 57.5 ± 0.3 Å3; low-spin state, K_T0 = 241 ± 14 GPa, K_T' = 4, V0 = 55.2 ± 0.4 Å3)22 were used to calculate the vD at pressures higher than 20 GPa",
+        "confidence": 0.95,
+        "extra_info": {
+          "usage": "used to calculate vD at pressures higher than 20 GPa",
+          "spin_state": "high-spin",
+          "spin_crossover_pressure_range": "32–40 GPa (δ-Fe5 and δ-Fe12, ref. 22)",
+          "source_reference": "ref. 22"
+        }
+      },
+      {
+        "phase": "delta-(Al,Fe)OOH",
+        "composition": "δ-(Al0.877 57Fe0.123)OOH (δ-Fe12)",
+        "structure": "Pnnm, symmetric (disordered) hydrogen bonds, low-spin Fe3+",
+        "sample": "δ-Fe12 (Fe/(Al+Fe) = 0.123(2)), ref. 22",
+        "eos_model": "spin crossover EoS (Birch-Murnaghan-type)",
+        "method": "XRD (cited, ref. 22)",
+        "V0": "55.2 ± 0.4",
+        "V0_unit": "Å3",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "fitted",
+        "K0": "241 ± 14",
+        "K0_unit": "GPa",
+        "K0_name": "K_T0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 4,
+        "Kp_name": "K_T'",
+        "Kp_determination": "fixed",
+        "origin": "cited",
+        "evidence": "the spin crossover EoS parameters for δ-Fe12 with symmetric (disordered) hydrogen bonds (high-spin state, K_T0 = 155 ± 22 GPa, K_T' = 8 ± 2, V0 = 57.5 ± 0.3 Å3; low-spin state, K_T0 = 241 ± 14 GPa, K_T' = 4, V0 = 55.2 ± 0.4 Å3)22 were used to calculate the vD at pressures higher than 20 GPa",
+        "confidence": 0.95,
+        "extra_info": {
+          "usage": "used to calculate vD at pressures higher than 20 GPa (low-spin branch)",
+          "spin_state": "low-spin",
+          "thermal_parameters_from_delta_AlOOH_ref11": "γ0 = 0.64 ± 0.05, q = 1.8 ± 0.3, Θ0 = 1485 ± 300 K",
+          "source_reference": "ref. 22"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

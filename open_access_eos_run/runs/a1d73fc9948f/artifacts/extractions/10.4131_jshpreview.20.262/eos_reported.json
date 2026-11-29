@@ -1,0 +1,74 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.4131_jshpreview.20.262",
+  "extracted_at": "2026-11-15T06:03:03.302647Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "periclase",
+        "composition": "MgO",
+        "structure": "B1 (rock salt)",
+        "sample": "fine-grained polycrystalline MgO (initial grain size 9 μm, no crystallographic preferred orientation)",
+        "eos_model": "3rd-order Birch-Murnaghan (isothermal compression) + Mie-Grüneisen thermal pressure with Debye model, volume dependences after Stixrude and Lithgow-Bertelloni [18]",
+        "method": "simultaneous ultrasonic elastic wave velocity and in-situ synchrotron X-ray diffraction measurements in a multi-anvil apparatus (SPring-8 BL04B1), up to V/V0 ~0.9 (up to 23.6 GPa) and 300-1650 K; pressure-scale-free P-V-T determination",
+        "K0": "160.9(11)",
+        "K0_unit": "GPa",
+        "K0_name": "K_T0",
+        "K0_type": "isothermal",
+        "K0_determination": "assumed",
+        "Kp": "4.35(10)",
+        "Kp_name": "K'_T0",
+        "Kp_determination": "fitted",
+        "T_ref": 300,
+        "T_ref_unit": "K",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "this_study",
+        "evidence": "また g0 の計算で用いた KS0 と KT0 の整合性を保つために,式(8)と上記のパラメーターを用い KT0=160.9(11)を算出し,その値を解析に使用した。… 実験で得られた KS, V のデータについて,式(7), 式(10)-(18)を用いた解析を行った結果,K′T0=4.35(10),q0=1.5(5)が得られた。",
+        "confidence": 0.95,
+        "extra_info": {
+          "q0": "1.5(5) (fitted this study)",
+          "gamma0": "1.53(3), calculated via γ0 = α0 KS0 / ρ0 CP0 and fixed in the analysis",
+          "theta0_Debye": "773 K, fixed from heat capacity measurements [19]",
+          "alpha0": "3.12(6)×10^-5 K^-1 [21]",
+          "rho0": "3.583(1) g cm^-3",
+          "CP0": "37.47(11) J mol^-1 K^-1 [22]",
+          "note": "K_T0 was not fitted but calculated from cited adiabatic K_S0 = 163.2(10) [23] via Ks = KT(1+αγT) for consistency, then held in the fit; K0 unit (GPa) implied by context (pressures quoted in GPa), not explicitly stated next to the value",
+          "max_P": "23.6 GPa in this study's P-V-T relation of MgO",
+          "V0_note": "no numeric V0 reported; data presented as normalized V/V0"
+        }
+      },
+      {
+        "phase": "periclase",
+        "composition": "MgO",
+        "structure": "B1 (rock salt)",
+        "eos_model": "ambient adiabatic bulk modulus used as input to Birch-Murnaghan / Mie-Grüneisen analysis",
+        "method": "Brillouin/elasticity literature value (Sinogeikin and Bass [23]) used at ambient conditions",
+        "K0": "163.2(10)",
+        "K0_unit": "GPa",
+        "K0_name": "K_S0",
+        "K0_type": "adiabatic",
+        "K0_determination": "measured",
+        "T_ref": 300,
+        "T_ref_unit": "K",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "cited",
+        "evidence": "g0 の決定には, a0=3.12(6)×10-5 K-1 [21], r0=3.583(1) g cm-3, CP0=37.47(11) J mol-1 K-1 [22], KS0=163.2(10) [23]の値を用い,下記の式より g0=1.53(3)が得られた",
+        "confidence": 0.85,
+        "extra_info": {
+          "reference": "[23] S.V. Sinogeikin, J.D. Bass: Phys. Earth Planet. Inter., 120, 43 (2000)",
+          "usage": "used to compute γ0 = 1.53(3) and K_T0 = 160.9(11) for the self-consistent P-V-T analysis",
+          "unit_note": "unit (GPa) implied by context, not printed next to the value"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

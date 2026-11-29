@@ -1,0 +1,36 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1002_2015jb012123",
+  "extracted_at": "2026-11-15T06:35:10.510114Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1002/2015jb012123",
+    "title": "Comparative compressibility of hydrous wadsleyite and ringwoodite: Effect of H2O and implications for detecting water in the transition zone",
+    "year": 2015,
+    "source_type": "journal",
+    "authors": [
+      "Yun‐Yuan Chang",
+      "Steven D. Jacobsen",
+      "Craig R. Bina",
+      "Sylvia‐Monique Thomas",
+      "Joseph R. Smyth",
+      "Daniel J. Frost",
+      "Tiziana Boffa Ballaran",
+      "Catherine A McCammon",
+      "Erik H. Hauri",
+      "Toru Inoue",
+      "Hisayoshi Yurimoto",
+      "Yue Meng",
+      "Przemysław Dera"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Journal of Geophysical Research Solid Earth"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.3390_min11030322",
+  "extracted_at": "2026-11-15T06:14:29.160635Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.3390/min11030322",
+    "title": "Equations of State of Ca-Silicates and Phase Diagram of the CaSiO3 System under Upper Mantle Conditions",
+    "year": 2021,
+    "source_type": "journal",
+    "authors": [
+      "T. S. Sokolova",
+      "Peter I. Dorogokupets"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Minerals"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

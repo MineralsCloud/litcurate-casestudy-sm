@@ -1,0 +1,168 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.3389_fchem.2023.1258389",
+  "extracted_at": "2026-11-15T06:05:39.901343Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "Fe0.5Mg0.5Al0.5Si0.5O3 (LiNbO3-type, low-pressure polymorph of Fe,Al-bridgmanite)",
+        "composition": "Fe0.5Mg0.5Al0.5Si0.5O3",
+        "structure": "LiNbO3-type, space group R3c",
+        "sample": "single crystal synthesized in Kawai-type multi-anvil press",
+        "eos_model": "second-order Birch-Murnaghan (BM2)",
+        "method": "single-crystal X-ray diffraction in diamond anvil cell (ID15B, ESRF), Ne pressure medium",
+        "V0": "266.35 ± 0.08",
+        "V0_unit": "Å3",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "fitted",
+        "K0": "211 ± 10",
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 4,
+        "Kp_name": "K0' (implied by second-order BM EoS)",
+        "Kp_determination": "fixed",
+        "T_ref": "room temperature",
+        "P_ref": "0",
+        "P_ref_unit": "GPa",
+        "origin": "this_study",
+        "evidence": "Fe0.5Mg0.5Si0.5Al0.5O3 is stable in the LiNbO3-type structure below 8 ± 2 GPa. The BM2–EoS fitting gives K0 = 211 ± 10 GPa and V0 = 266.35 ± 0.08 Å3.",
+        "confidence": 0.95,
+        "extra_info": {
+          "stability_range": "stable below 8 ± 2 GPa",
+          "ambient_lattice_parameters": "a = b = 4.8790(1) Å, c = 12.9112(1) Å",
+          "Kp_note": "K' = 4 not stated explicitly; implied by use of BM2 EoS"
+        }
+      },
+      {
+        "phase": "silicate perovskite (Fe,Al-rich bridgmanite analogue)",
+        "composition": "Fe0.5Mg0.5Al0.5Si0.5O3",
+        "structure": "distorted (GdFeO3-type) perovskite, space group Pnma",
+        "sample": "single crystal synthesized in Kawai-type multi-anvil press",
+        "eos_model": "second-order Birch-Murnaghan (BM2)",
+        "method": "single-crystal X-ray diffraction in diamond anvil cell (ID15B, ESRF), Ne pressure medium",
+        "V0": "171.2 ± 0.2",
+        "V0_unit": "Å3",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "fitted",
+        "K0": "221 ± 3",
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 4,
+        "Kp_name": "K0' (implied by second-order BM EoS)",
+        "Kp_determination": "fixed",
+        "T_ref": "room temperature",
+        "P_ref": "0",
+        "P_ref_unit": "GPa",
+        "origin": "this_study",
+        "evidence": "Above 8 ± 2 GPa, Fe0.5Mg0.5Si0.5Al0.5O3 adopts a distorted perovskite structure with a smaller volume but a higher bulk modulus (V0 = 171.2 ± 0.2 Å3; K0 = 221 ± 3 GPa). ... The fitting of pressure–volume data for perovskite-structured phases with the second-order Birch–Murnaghan equation of state (BM2–EoS) resulted in a bulk modulus of 212(3) GPa for Fe0.5Mg0.5Al0.5Si0.5O3.",
+        "confidence": 0.85,
+        "extra_info": {
+          "stability_range": "perovskite structure stable above 8 ± 2 GPa",
+          "discrepancy_note": "Figure 4 caption gives K0 = 221 ± 3 GPa, while main text (Section 3.4) quotes 212(3) GPa for the same perovskite phase; both reported verbatim",
+          "polyhedral_moduli": "pA-site KA0 = 216 ± 6 GPa; oB-site KB0 = 238 ± 7 (Figure 5)",
+          "Kp_note": "K' = 4 not stated explicitly; implied by use of BM2 EoS"
+        }
+      },
+      {
+        "phase": "silicate double perovskite (Fe3+-rich bridgmanite-related phase)",
+        "composition": "FeMg0.5Si0.5O3",
+        "structure": "monoclinic double perovskite, space group P21/n (P12/n1)",
+        "sample": "single crystal synthesized in Kawai-type multi-anvil press",
+        "eos_model": "second-order Birch-Murnaghan (BM2)",
+        "method": "single-crystal X-ray diffraction in diamond anvil cell (ID15B, ESRF), Ne pressure medium; fit of data between 12 and 40 GPa",
+        "V0": "181.2 ± 0.5",
+        "V0_unit": "Å3",
+        "V0_name": "V0",
+        "V0_basis": "unit_cell",
+        "V0_determination": "fitted",
+        "K0": "199 ± 6",
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 4,
+        "Kp_name": "K0' (implied by second-order BM EoS)",
+        "Kp_determination": "fixed",
+        "T_ref": "room temperature",
+        "P_ref": "0",
+        "P_ref_unit": "GPa",
+        "origin": "this_study",
+        "evidence": "Above 12 ± 2 GPa, it adopts a monoclinic double-perovskite structure. The BM2–EoS fitting of data between 12 and 40 GPa gives K0 = 199 ± 6 GPa and V0 = 181.2 ± 0.5 Å3. ... a bulk modulus of 199(6) GPa for FeMg0.5Si0.5O3.",
+        "confidence": 0.95,
+        "extra_info": {
+          "stability_range": "double perovskite stable above 12 ± 2 GPa; fit restricted to 12–40 GPa",
+          "spin_transition": "elastic softening above 40 GPa attributed to spin transition of Fe3+ on B-sites",
+          "Kp_note": "K' = 4 not stated explicitly; implied by use of BM2 EoS"
+        }
+      },
+      {
+        "phase": "FeAlO3 bridgmanite end-member",
+        "composition": "FeAlO3",
+        "structure": "perovskite (bridgmanite end-member)",
+        "eos_model": "constrained from compositional trend of Al,Fe-bearing bridgmanite bulk moduli (not a direct P-V fit)",
+        "method": "extrapolation of this study's Al-rich sample bulk modulus together with previously reported bulk moduli for Al,Fe-bearing bridgmanite",
+        "K0": "194 ± 8",
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "T_ref": "room temperature",
+        "origin": "this_study",
+        "evidence": "the calculation of the bulk modulus for the Al-rich sample together with previously reported bulk moduli for Al, the Fe-bearing bridgmanite, allows us to constrain the bulk modulus of the pure FeAlO3 end-member K0 = 194 ± 8 GPa (Figure 7).",
+        "confidence": 0.85,
+        "extra_info": {
+          "note": "Derived end-member value, no V0 or K' reported"
+        }
+      },
+      {
+        "phase": "bridgmanite (MgSiO3 perovskite)",
+        "composition": "MgSiO3",
+        "structure": "orthorhombic GdFeO3-type perovskite",
+        "eos_model": "unknown (literature value)",
+        "method": "literature value (Ballaran et al., 2012)",
+        "K0": 251,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "origin": "cited",
+        "evidence": "The bulk moduli of the two perovskites are smaller than that of the MgSiO3 perovskite (251 GPa, Ballaran et al., 2012).",
+        "confidence": 0.9,
+        "extra_info": {
+          "reference": "Ballaran et al., 2012"
+        }
+      },
+      {
+        "phase": "bridgmanite (MgSiO3 perovskite end-member)",
+        "composition": "MgSiO3",
+        "structure": "orthorhombic GdFeO3-type perovskite",
+        "eos_model": "unknown (literature compilation)",
+        "method": "compressibility (Fiquet et al., 2000; Tsuchiya et al., 2004; Vanpeteghem et al., 2006) and Brillouin spectroscopy (Sinogeikin et al., 2004) studies",
+        "K0": "259–268",
+        "K0_unit": "GPa",
+        "K0_name": "isothermal bulk modulus",
+        "K0_type": "isothermal",
+        "K0_determination": "unknown",
+        "origin": "cited",
+        "evidence": "Compressibility (Fiquet et al., 2000; Tsuchiya et al., 2004; Vanpeteghem et al., 2006) and Brillouin spectroscopy (Sinogeikin et al., 2004) studies on the MgSiO3 bridgmanite end-member reported isothermal bulk modulus values ranging between 259 and 268 GPa.",
+        "confidence": 0.75,
+        "extra_info": {
+          "note": "Range across multiple cited studies, not a single EOS fit"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

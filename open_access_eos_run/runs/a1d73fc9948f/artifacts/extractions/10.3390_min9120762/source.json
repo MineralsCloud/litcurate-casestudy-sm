@@ -1,0 +1,26 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.3390_min9120762",
+  "extracted_at": "2026-11-15T06:28:16.965389Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.3390/min9120762",
+    "title": "Evaluating the Role of Iron-Rich (Mg,Fe)O in Ultralow Velocity Zones",
+    "year": 2019,
+    "source_type": "journal",
+    "authors": [
+      "Vasilije V. Dobrosavljevic",
+      "W. Sturhahn",
+      "Jennifer M. Jackson"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Minerals"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

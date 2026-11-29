@@ -1,0 +1,46 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.1093_gji_ggac180",
+  "extracted_at": "2026-11-15T06:22:16.642594Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "periclase",
+        "composition": "MgO",
+        "structure": "cubic (space group Fm-3m)",
+        "sample": "ab-initio simulated periclase (data from Karki et al. 2000)",
+        "eos_model": "Stixrude & Lithgow-Bertelloni (2005)",
+        "method": "weighted least-squares inversion of ab-initio isentropic stiffness tensor data (Karki et al. 2000); scalar EOS parameters fitted simultaneously with anisotropic parameters",
+        "V0": 11.33682,
+        "V0_unit": "cm3 mol-1",
+        "V0_name": "V0",
+        "V0_basis": "molar",
+        "V0_determination": "fitted",
+        "K0": 160.20484,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 4.17945,
+        "Kp_name": "K'0",
+        "Kp_determination": "fitted",
+        "origin": "this_study",
+        "evidence": "Table 2: 'Anisotropic parameters inverted from ab-initio data on periclase Karki et al. (2000). The scalar equation of state formulation is that of Stixrude & Lithgow-Bertelloni (2005). The following parameters were used for the volumetric part of the isotropic model: V0: 11.33682 cm3 mol-1, K0: 160.20484 GPa, K'0: 4.17945, Theta0: 767.09770 K, gamma0: 1.53632 and q0: 1.01212. All of these parameters were optimized apart from the Debye temperature Theta0, which was fixed at the value given by Stixrude & Lithgow-Bertelloni (2011).'",
+        "confidence": 0.95,
+        "extra_info": {
+          "Theta0": "767.09770 K (fixed at value from Stixrude & Lithgow-Bertelloni 2011)",
+          "gamma0": 1.53632,
+          "q0": 1.01212,
+          "notes": "Anisotropic Psi tensor parameters (a_pq, b_pq, c_pq) also reported in Table 2; data source for fit is ab-initio isentropic stiffness tensors of Karki et al. (2000) spanning 0-150 GPa and 0-3000 K. K0_type assigned as isothermal based on the Stixrude & Lithgow-Bertelloni (2005) formulation convention; not explicitly stated in text."
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

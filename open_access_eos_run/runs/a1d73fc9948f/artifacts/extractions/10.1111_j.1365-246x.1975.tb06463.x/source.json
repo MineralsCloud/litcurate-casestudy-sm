@@ -1,0 +1,24 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1111_j.1365-246x.1975.tb06463.x",
+  "extracted_at": "2026-11-15T06:04:36.759751Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1111/j.1365-246x.1975.tb06463.x",
+    "title": "On the Occurrence of (Mg, Fe)SiO3 in the Lower Mantle",
+    "year": 2007,
+    "source_type": "journal",
+    "authors": [
+      "EARL K. GRAHAM"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Geophysical Journal of the Royal Astronomical Society"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

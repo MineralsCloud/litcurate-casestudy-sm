@@ -1,0 +1,24 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1093_gji_ggac180",
+  "extracted_at": "2026-11-15T06:22:16.643205Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1093/gji/ggac180",
+    "title": "An anisotropic equation of state for high-pressure, high-temperature applications",
+    "year": 2022,
+    "source_type": "journal",
+    "authors": [
+      "Robert Myhill"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Geophysical Journal International"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

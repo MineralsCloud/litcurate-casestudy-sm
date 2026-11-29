@@ -1,0 +1,9 @@
+{
+  "paper_id": "10.4131_jshpreview.12.120",
+  "schema": "paper",
+  "error": "Extraction for eos_reported failed validation: 'measured' is not one of ['fitted', 'fixed', 'assumed', 'unknown']",
+  "validation_errors": [],
+  "payload": null,
+  "raw_response_preview": "",
+  "raw_response_chars": 0
+}

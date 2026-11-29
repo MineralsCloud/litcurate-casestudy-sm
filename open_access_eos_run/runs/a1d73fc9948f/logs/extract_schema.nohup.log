@@ -1,0 +1,907 @@
+INFO litcurate.pipeline: Running stage: extract_schema
+INFO litcurate.stages.extract_schema: extract_schema starting: 190 cleaned papers
+INFO litcurate.stages.extract_schema: extract_schema [1/190] 10.1088_0256-307x_23_8_101 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1088_0256-307x_23_8_101 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1088_0256-307x_23_8_101:eos_reported): in=9589 out=4199 est_cost=$0.0918
+INFO litcurate.stages.extract_schema: extract_schema 10.1088_0256-307x_23_8_101 schema eos_reported wrote eos_reported.json (7 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1088_0256-307x_23_8_101 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [1/190] 10.1088_0256-307x_23_8_101 completed
+INFO litcurate.stages.extract_schema: extract_schema [2/190] 10.4131_jshpreview.7.113 started
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.7.113 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.4131_jshpreview.7.113:eos_reported): in=6135 out=165 est_cost=$0.0209
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.7.113 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.7.113 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [2/190] 10.4131_jshpreview.7.113 completed
+INFO litcurate.stages.extract_schema: extract_schema [3/190] 10.1029_2000jb900457 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1029_2000jb900457 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+WARNING litcurate.clients.llm: LLM anthropic/extract_schema (10.1029_2000jb900457:eos_reported): truncated response (finish_reason=max_tokens out=16384 max_tokens=16384)
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1029_2000jb900457:eos_reported): in=20313 out=16384 est_cost=$0.3067 truncated=true
+ERROR litcurate.stages.extract_schema: extract_schema 10.1029_2000jb900457 schema eos_reported validation failed; wrote debug artifact /home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifacts/extraction_failures/10.1029_2000jb900457/eos_reported.json; errors=["'eos_entries' is a required property", "Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)"]
+ERROR litcurate.stages.extract_schema: extract_schema [3/190] 10.1029_2000jb900457 failed; debug artifact /home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifacts/extraction_failures/10.1029_2000jb900457/paper.json
+Traceback (most recent call last):
+  File "/home/dummy-user/pipelineMinerals/reproduce/litcurate/src/litcurate/stages/extract_schema.py", line 250, in run
+    raise ValueError(error)
+ValueError: Extraction for eos_reported failed validation: 'eos_entries' is a required property; Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)
+INFO litcurate.stages.extract_schema: extract_schema [4/190] 10.4294_jpe1952.38.19 skipped by gates: Mentions pressure derivatives of elastic constants for MgO but no explicit K0, K0', or V0 values.
+INFO litcurate.stages.extract_schema: extract_schema [5/190] 10.2183_pjab.76.103 started
+INFO litcurate.stages.extract_schema: extract_schema 10.2183_pjab.76.103 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.2183_pjab.76.103:eos_reported): in=10016 out=9772 est_cost=$0.1766
+INFO litcurate.stages.extract_schema: extract_schema 10.2183_pjab.76.103 schema eos_reported wrote eos_reported.json (19 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.2183_pjab.76.103 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [5/190] 10.2183_pjab.76.103 completed
+INFO litcurate.stages.extract_schema: extract_schema [6/190] 10.5940_jcrsj.35.190 skipped by gates: Mentions elastic data and bulk modulus (K0) for MgSiO3 but does not explicitly tabulate V0 or K0' for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [7/190] 10.1007_s00339-013-7577-7 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1007_s00339-013-7577-7 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1007_s00339-013-7577-7:eos_reported): in=16353 out=136 est_cost=$0.0511
+INFO litcurate.stages.extract_schema: extract_schema 10.1007_s00339-013-7577-7 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1007_s00339-013-7577-7 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [7/190] 10.1007_s00339-013-7577-7 completed
+INFO litcurate.stages.extract_schema: extract_schema [8/190] 10.1029_95gl01086 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1029_95gl01086 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1029_95gl01086:eos_reported): in=7185 out=5922 est_cost=$0.1104
+INFO litcurate.stages.extract_schema: extract_schema 10.1029_95gl01086 schema eos_reported wrote eos_reported.json (9 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1029_95gl01086 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [8/190] 10.1029_95gl01086 completed
+INFO litcurate.stages.extract_schema: extract_schema [9/190] 10.1016_j.pepi.2018.02.004 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1016_j.pepi.2018.02.004 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1016_j.pepi.2018.02.004:eos_reported): in=33311 out=3107 est_cost=$0.1465
+INFO litcurate.stages.extract_schema: extract_schema 10.1016_j.pepi.2018.02.004 schema eos_reported wrote eos_reported.json (2 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1016_j.pepi.2018.02.004 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [9/190] 10.1016_j.pepi.2018.02.004 completed
+INFO litcurate.stages.extract_schema: extract_schema [10/190] 10.1088_0953-8984_17_11_006 skipped by gates: Reports K0=167 GPa for SmNiO3, but SmNiO3 is not a target lower-mantle mineral; no K0' or V0 provided.
+INFO litcurate.stages.extract_schema: extract_schema [11/190] 10.3390_e15104300 started
+INFO litcurate.stages.extract_schema: extract_schema 10.3390_e15104300 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.3390_e15104300:eos_reported): in=10453 out=1310 est_cost=$0.0510
+INFO litcurate.stages.extract_schema: extract_schema 10.3390_e15104300 schema eos_reported wrote eos_reported.json (1 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.3390_e15104300 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [11/190] 10.3390_e15104300 completed
+INFO litcurate.stages.extract_schema: extract_schema [12/190] 10.1046_j.1365-246x.2001.00437.x started
+INFO litcurate.stages.extract_schema: extract_schema 10.1046_j.1365-246x.2001.00437.x schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1046_j.1365-246x.2001.00437.x:eos_reported): in=29324 out=10311 est_cost=$0.2426
+INFO litcurate.stages.extract_schema: extract_schema 10.1046_j.1365-246x.2001.00437.x schema eos_reported wrote eos_reported.json (17 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1046_j.1365-246x.2001.00437.x schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [12/190] 10.1046_j.1365-246x.2001.00437.x completed
+INFO litcurate.stages.extract_schema: extract_schema [13/190] 10.2465_minerj.17.290 started
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_minerj.17.290 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.2465_minerj.17.290:eos_reported): in=19383 out=4545 est_cost=$0.1263
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_minerj.17.290 schema eos_reported wrote eos_reported.json (6 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_minerj.17.290 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [13/190] 10.2465_minerj.17.290 completed
+INFO litcurate.stages.extract_schema: extract_schema [14/190] 10.1088_0953-8984_15_10_313 skipped by gates: No numeric static EOS parameters (V0, K0, K0') for lower-mantle minerals in the excerpt.
+INFO litcurate.stages.extract_schema: extract_schema [15/190] 10.15407_mfint.47.06.0601 started
+INFO litcurate.stages.extract_schema: extract_schema 10.15407_mfint.47.06.0601 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.15407_mfint.47.06.0601:eos_reported): in=16079 out=2602 est_cost=$0.0873
+INFO litcurate.stages.extract_schema: extract_schema 10.15407_mfint.47.06.0601 schema eos_reported wrote eos_reported.json (2 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.15407_mfint.47.06.0601 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [15/190] 10.15407_mfint.47.06.0601 completed
+INFO litcurate.stages.extract_schema: extract_schema [16/190] 10.2465_gkk1952.21.69 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [17/190] 10.2465_jmps.99.72 started
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_jmps.99.72 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.2465_jmps.99.72:eos_reported): in=8941 out=258 est_cost=$0.0307
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_jmps.99.72 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_jmps.99.72 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [17/190] 10.2465_jmps.99.72 completed
+INFO litcurate.stages.extract_schema: extract_schema [18/190] 10.4131_jshpreview.12.120 started
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.12.120 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.4131_jshpreview.12.120:eos_reported): in=12064 out=3316 est_cost=$0.0859
+ERROR litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.12.120 schema eos_reported validation failed; wrote debug artifact /home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifacts/extraction_failures/10.4131_jshpreview.12.120/eos_reported.json; errors=["'measured' is not one of ['fitted', 'fixed', 'assumed', 'unknown']"]
+ERROR litcurate.stages.extract_schema: extract_schema [18/190] 10.4131_jshpreview.12.120 failed; debug artifact /home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifacts/extraction_failures/10.4131_jshpreview.12.120/paper.json
+Traceback (most recent call last):
+  File "/home/dummy-user/pipelineMinerals/reproduce/litcurate/src/litcurate/stages/extract_schema.py", line 250, in run
+    raise ValueError(error)
+ValueError: Extraction for eos_reported failed validation: 'measured' is not one of ['fitted', 'fixed', 'assumed', 'unknown']
+INFO litcurate.stages.extract_schema: extract_schema [19/190] 10.1103_physrevb.90.140102 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.90.140102 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1103_physrevb.90.140102:eos_reported): in=9555 out=2465 est_cost=$0.0656
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.90.140102 schema eos_reported wrote eos_reported.json (3 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.90.140102 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [19/190] 10.1103_physrevb.90.140102 completed
+INFO litcurate.stages.extract_schema: extract_schema [20/190] 10.1093_gji_ggv223 skipped by gates: Focuses on MgO and thermal EOS, not lower-mantle phases; no relevant numeric parameters listed.
+INFO litcurate.stages.extract_schema: extract_schema [21/190] 10.2465_gkk1952.22.195 started
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_gkk1952.22.195 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.2465_gkk1952.22.195:eos_reported): in=7804 out=5920 est_cost=$0.1122
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_gkk1952.22.195 schema eos_reported wrote eos_reported.json (13 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_gkk1952.22.195 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [21/190] 10.2465_gkk1952.22.195 completed
+INFO litcurate.stages.extract_schema: extract_schema [22/190] 10.1029_97gl53196 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [23/190] 10.4131_jshpreview.20.262 started
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.20.262 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.4131_jshpreview.20.262:eos_reported): in=12605 out=2450 est_cost=$0.0746
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.20.262 schema eos_reported wrote eos_reported.json (2 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.20.262 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [23/190] 10.4131_jshpreview.20.262 completed
+INFO litcurate.stages.extract_schema: extract_schema [24/190] 10.2465_jmps.97.13 started
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_jmps.97.13 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.2465_jmps.97.13:eos_reported): in=10594 out=2313 est_cost=$0.0665
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_jmps.97.13 schema eos_reported wrote eos_reported.json (3 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_jmps.97.13 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [24/190] 10.2465_jmps.97.13 completed
+INFO litcurate.stages.extract_schema: extract_schema [25/190] 10.1002_2015gl064400 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1002_2015gl064400 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1002_2015gl064400:eos_reported): in=19171 out=917 est_cost=$0.0713
+INFO litcurate.stages.extract_schema: extract_schema 10.1002_2015gl064400 schema eos_reported wrote eos_reported.json (1 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1002_2015gl064400 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [25/190] 10.1002_2015gl064400 completed
+INFO litcurate.stages.extract_schema: extract_schema [26/190] 10.1111_j.1365-246x.1975.tb06463.x started
+INFO litcurate.stages.extract_schema: extract_schema 10.1111_j.1365-246x.1975.tb06463.x schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1111_j.1365-246x.1975.tb06463.x:eos_reported): in=18995 out=6595 est_cost=$0.1559
+INFO litcurate.stages.extract_schema: extract_schema 10.1111_j.1365-246x.1975.tb06463.x schema eos_reported wrote eos_reported.json (9 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1111_j.1365-246x.1975.tb06463.x schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [26/190] 10.1111_j.1365-246x.1975.tb06463.x completed
+INFO litcurate.stages.extract_schema: extract_schema [27/190] 10.3389_fchem.2023.1258389 started
+INFO litcurate.stages.extract_schema: extract_schema 10.3389_fchem.2023.1258389 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.3389_fchem.2023.1258389:eos_reported): in=15190 out=6300 est_cost=$0.1401
+INFO litcurate.stages.extract_schema: extract_schema 10.3389_fchem.2023.1258389 schema eos_reported wrote eos_reported.json (6 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.3389_fchem.2023.1258389 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [27/190] 10.3389_fchem.2023.1258389 completed
+INFO litcurate.stages.extract_schema: extract_schema [28/190] 10.1063_1.3662491 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1063_1.3662491 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+WARNING litcurate.clients.llm: LLM anthropic/extract_schema (10.1063_1.3662491:eos_reported): truncated response (finish_reason=max_tokens out=16384 max_tokens=16384)
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1063_1.3662491:eos_reported): in=11520 out=16384 est_cost=$0.2803 truncated=true
+ERROR litcurate.stages.extract_schema: extract_schema 10.1063_1.3662491 schema eos_reported validation failed; wrote debug artifact /home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifacts/extraction_failures/10.1063_1.3662491/eos_reported.json; errors=["'eos_entries' is a required property", "Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)"]
+ERROR litcurate.stages.extract_schema: extract_schema [28/190] 10.1063_1.3662491 failed; debug artifact /home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifacts/extraction_failures/10.1063_1.3662491/paper.json
+Traceback (most recent call last):
+  File "/home/dummy-user/pipelineMinerals/reproduce/litcurate/src/litcurate/stages/extract_schema.py", line 250, in run
+    raise ValueError(error)
+ValueError: Extraction for eos_reported failed validation: 'eos_entries' is a required property; Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)
+INFO litcurate.stages.extract_schema: extract_schema [29/190] 10.2465_gkk.180109 skipped by gates: llm returned no usable decision (truncated=False)
+INFO litcurate.stages.extract_schema: extract_schema [30/190] 10.1038_srep22652 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_srep22652 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1038_srep22652:eos_reported): in=16040 out=11498 est_cost=$0.2206
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_srep22652 schema eos_reported wrote eos_reported.json (17 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_srep22652 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [30/190] 10.1038_srep22652 completed
+INFO litcurate.stages.extract_schema: extract_schema [31/190] 10.3390_min7100183 started
+INFO litcurate.stages.extract_schema: extract_schema 10.3390_min7100183 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.3390_min7100183:eos_reported): in=36860 out=5742 est_cost=$0.1967
+INFO litcurate.stages.extract_schema: extract_schema 10.3390_min7100183 schema eos_reported wrote eos_reported.json (4 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.3390_min7100183 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [31/190] 10.3390_min7100183 completed
+INFO litcurate.stages.extract_schema: extract_schema [32/190] 10.1103_physrevb.109.094101 skipped by gates: No explicit numeric V0, K0, or K0' values for bridgmanite or related phases are listed in the excerpt.
+INFO litcurate.stages.extract_schema: extract_schema [33/190] 10.12693_aphyspola.140.131 started
+INFO litcurate.stages.extract_schema: extract_schema 10.12693_aphyspola.140.131 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.12693_aphyspola.140.131:eos_reported): in=12898 out=2234 est_cost=$0.0722
+INFO litcurate.stages.extract_schema: extract_schema 10.12693_aphyspola.140.131 schema eos_reported wrote eos_reported.json (2 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.12693_aphyspola.140.131 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [33/190] 10.12693_aphyspola.140.131 completed
+INFO litcurate.stages.extract_schema: extract_schema [34/190] 10.1103_3vgz-fnth skipped by gates: No numeric V0, K0, or K0' values listed in text or tables.
+INFO litcurate.stages.extract_schema: extract_schema [35/190] 10.3390_cryst14100837 skipped by gates: Focuses on thermodynamic properties (e.g., heat capacity) rather than static EOS parameters (V0, K0, K') for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [36/190] 10.4131_jshpreview.21.272 started
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.21.272 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.4131_jshpreview.21.272:eos_reported): in=10737 out=2543 est_cost=$0.0704
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.21.272 schema eos_reported wrote eos_reported.json (4 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.21.272 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [36/190] 10.4131_jshpreview.21.272 completed
+INFO litcurate.stages.extract_schema: extract_schema [37/190] 10.4131_jshpreview.7.72 started
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.7.72 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.4131_jshpreview.7.72:eos_reported): in=5005 out=1003 est_cost=$0.0301
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.7.72 schema eos_reported wrote eos_reported.json (1 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.7.72 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [37/190] 10.4131_jshpreview.7.72 completed
+INFO litcurate.stages.extract_schema: extract_schema [38/190] 10.1029_2018gl077764 skipped by gates: No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported.
+INFO litcurate.stages.extract_schema: extract_schema [39/190] 10.1007_s00269-022-01217-2 skipped by gates: No numeric V0/K0/K' for LM phases; studies magnetite-magnesioferrite spinels (not LM phases).
+INFO litcurate.stages.extract_schema: extract_schema [40/190] 10.1111_j.1365-246x.2009.04142.x skipped by gates: No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases explicitly listed or tabulated.
+INFO litcurate.stages.extract_schema: extract_schema [41/190] 10.1046_j.1365-246x.2000.00253.x skipped by gates: Discusses K' theory but lacks numeric V0/K0/K' values for LM phases.
+INFO litcurate.stages.extract_schema: extract_schema [42/190] 10.1103_physrevb.107.224109 skipped by gates: EOS models (Vinet, Birch-Murnaghan) are mentioned, but no explicit numeric V0, K0, or K0' values are shown in the excerpt.
+INFO litcurate.stages.extract_schema: extract_schema [43/190] 10.5194_ejm-37-773-2025 started
+INFO litcurate.stages.extract_schema: extract_schema 10.5194_ejm-37-773-2025 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+WARNING litcurate.clients.llm: LLM anthropic/extract_schema (10.5194_ejm-37-773-2025:eos_reported): truncated response (finish_reason=max_tokens out=16384 max_tokens=16384)
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.5194_ejm-37-773-2025:eos_reported): in=19424 out=16384 est_cost=$0.3040 truncated=true
+ERROR litcurate.stages.extract_schema: extract_schema 10.5194_ejm-37-773-2025 schema eos_reported validation failed; wrote debug artifact /home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifacts/extraction_failures/10.5194_ejm-37-773-2025/eos_reported.json; errors=["'eos_entries' is a required property", "Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)"]
+ERROR litcurate.stages.extract_schema: extract_schema [43/190] 10.5194_ejm-37-773-2025 failed; debug artifact /home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifacts/extraction_failures/10.5194_ejm-37-773-2025/paper.json
+Traceback (most recent call last):
+  File "/home/dummy-user/pipelineMinerals/reproduce/litcurate/src/litcurate/stages/extract_schema.py", line 250, in run
+    raise ValueError(error)
+ValueError: Extraction for eos_reported failed validation: 'eos_entries' is a required property; Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)
+INFO litcurate.stages.extract_schema: extract_schema [44/190] 10.1002_2016gl069332 skipped by gates: No explicit numeric V0/K0/K' values for lower-mantle phases in the excerpt.
+INFO litcurate.stages.extract_schema: extract_schema [45/190] 10.1038_s41598-017-05523-6 skipped by gates: Discusses thermal conductivity, not EOS parameters (V0, K0, K0') for LM phases.
+INFO litcurate.stages.extract_schema: extract_schema [46/190] 10.3390_min11030322 started
+INFO litcurate.stages.extract_schema: extract_schema 10.3390_min11030322 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.3390_min11030322:eos_reported): in=22751 out=2495 est_cost=$0.1057
+INFO litcurate.stages.extract_schema: extract_schema 10.3390_min11030322 schema eos_reported wrote eos_reported.json (1 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.3390_min11030322 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [46/190] 10.3390_min11030322 completed
+INFO litcurate.stages.extract_schema: extract_schema [47/190] 10.1007_s00269-022-01189-3 skipped by gates: No numeric V0/K0/K' for LM phases like bridgmanite or ferropericlase; focuses on SiC/Mg2Si.
+INFO litcurate.stages.extract_schema: extract_schema [48/190] 10.1111_j.1365-246x.2005.02642.x skipped by gates: No numeric V0/K0/K0' for LM phases in the provided excerpt.
+INFO litcurate.stages.extract_schema: extract_schema [49/190] 10.1046_j.1365-246x.1998.00560.x started
+INFO litcurate.stages.extract_schema: extract_schema 10.1046_j.1365-246x.1998.00560.x schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1046_j.1365-246x.1998.00560.x:eos_reported): in=48100 out=7135 est_cost=$0.2513
+INFO litcurate.stages.extract_schema: extract_schema 10.1046_j.1365-246x.1998.00560.x schema eos_reported wrote eos_reported.json (7 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1046_j.1365-246x.1998.00560.x schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [49/190] 10.1046_j.1365-246x.1998.00560.x completed
+INFO litcurate.stages.extract_schema: extract_schema [50/190] 10.1103_physrevlett.106.118501 skipped by gates: Discusses spin-state crossover, not numeric static EOS parameters for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [51/190] 10.1103_physreve.103.013203 skipped by gates: Focus on warm dense matter and dynamic conditions, not static EOS parameters (V0, K0, K0') for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [52/190] 10.1093_gji_ggab394 skipped by gates: No numeric V0/K0/K0' values for lower-mantle phases explicitly listed or tabulated.
+INFO litcurate.stages.extract_schema: extract_schema [53/190] 10.17485_ijst_v16i12.2507 started
+INFO litcurate.stages.extract_schema: extract_schema 10.17485_ijst_v16i12.2507 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.17485_ijst_v16i12.2507:eos_reported): in=14399 out=292 est_cost=$0.0476
+INFO litcurate.stages.extract_schema: extract_schema 10.17485_ijst_v16i12.2507 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.17485_ijst_v16i12.2507 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [53/190] 10.17485_ijst_v16i12.2507 completed
+INFO litcurate.stages.extract_schema: extract_schema [54/190] 10.1111_j.1365-246x.2004.02549.x started
+INFO litcurate.stages.extract_schema: extract_schema 10.1111_j.1365-246x.2004.02549.x schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1111_j.1365-246x.2004.02549.x:eos_reported): in=37431 out=11484 est_cost=$0.2846
+INFO litcurate.stages.extract_schema: extract_schema 10.1111_j.1365-246x.2004.02549.x schema eos_reported wrote eos_reported.json (14 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1111_j.1365-246x.2004.02549.x schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [54/190] 10.1111_j.1365-246x.2004.02549.x completed
+INFO litcurate.stages.extract_schema: extract_schema [55/190] 10.1002_2014gl062888 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1002_2014gl062888 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+WARNING litcurate.clients.llm: LLM anthropic/extract_schema (10.1002_2014gl062888:eos_reported): truncated response (finish_reason=max_tokens out=16384 max_tokens=16384)
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1002_2014gl062888:eos_reported): in=14818 out=16384 est_cost=$0.2902 truncated=true
+ERROR litcurate.stages.extract_schema: extract_schema 10.1002_2014gl062888 schema eos_reported validation failed; wrote debug artifact /home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifacts/extraction_failures/10.1002_2014gl062888/eos_reported.json; errors=["'eos_entries' is a required property", "Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)"]
+ERROR litcurate.stages.extract_schema: extract_schema [55/190] 10.1002_2014gl062888 failed; debug artifact /home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifacts/extraction_failures/10.1002_2014gl062888/paper.json
+Traceback (most recent call last):
+  File "/home/dummy-user/pipelineMinerals/reproduce/litcurate/src/litcurate/stages/extract_schema.py", line 250, in run
+    raise ValueError(error)
+ValueError: Extraction for eos_reported failed validation: 'eos_entries' is a required property; Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)
+INFO litcurate.stages.extract_schema: extract_schema [56/190] 10.1103_physrevb.101.024107 skipped by gates: No numeric static EOS parameters (V0, K0, K0') explicitly mentioned or tabulated in excerpt.
+INFO litcurate.stages.extract_schema: extract_schema [57/190] 10.1103_physrevb.63.224115 skipped by gates: Focuses on general EOS forms and parameters for simple metals, not lower-mantle phases like bridgmanite or perovskite.
+INFO litcurate.stages.extract_schema: extract_schema [58/190] 10.1111_j.1365-246x.2007.03454.x skipped by gates: No numeric V0/K0/K0' values for LM phases in the excerpt, only references to μ’0 (shear modulus derivative).
+INFO litcurate.stages.extract_schema: extract_schema [59/190] 10.1103_physrevb.103.104108 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.103.104108 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1103_physrevb.103.104108:eos_reported): in=16521 out=4801 est_cost=$0.1216
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.103.104108 schema eos_reported wrote eos_reported.json (7 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.103.104108 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [59/190] 10.1103_physrevb.103.104108 completed
+INFO litcurate.stages.extract_schema: extract_schema [60/190] 10.1063_1.5126624 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1063_1.5126624 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1063_1.5126624:eos_reported): in=17978 out=847 est_cost=$0.0666
+INFO litcurate.stages.extract_schema: extract_schema 10.1063_1.5126624 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1063_1.5126624 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [60/190] 10.1063_1.5126624 completed
+INFO litcurate.stages.extract_schema: extract_schema [61/190] 10.2465_jmps.101.95 skipped by gates: Focuses on elastic properties and phase transitions, but no numeric EOS parameters for specified minerals.
+INFO litcurate.stages.extract_schema: extract_schema [62/190] 10.1098_rsta.2022.0331 skipped by gates: Provides K0 and dK0/dP for boron carbide, but it is unrelated to specified lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [63/190] 10.2465_jmps.060316 skipped by gates: Only bulk modulus K_T (184 GPa) reported, without V0 or K0' for ringwoodite, and no explicit tabulation of EOS parameters for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [64/190] 10.1103_physrevb.99.064101 skipped by gates: No numeric static EOS parameters (V0, K0, K0') for CaSiO3 perovskite reported in excerpt.
+INFO litcurate.stages.extract_schema: extract_schema [65/190] 10.4131_jshpreview.3.264 started
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.3.264 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.4131_jshpreview.3.264:eos_reported): in=3071 out=64 est_cost=$0.0102
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.3.264 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.3.264 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [65/190] 10.4131_jshpreview.3.264 completed
+INFO litcurate.stages.extract_schema: extract_schema [66/190] 10.4131_jshpreview.21.221 skipped by gates: llm returned no usable decision (truncated=False)
+INFO litcurate.stages.extract_schema: extract_schema [67/190] 10.1295_koron.52.97 skipped by gates: No numeric static EOS parameters for lower-mantle minerals; focus on polymer p-v-T coefficients
+INFO litcurate.stages.extract_schema: extract_schema [68/190] 10.4131_jshpreview.14.173 skipped by gates: llm returned no usable decision (truncated=False)
+INFO litcurate.stages.extract_schema: extract_schema [69/190] 10.1103_physrevlett.101.185502 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevlett.101.185502 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1103_physrevlett.101.185502:eos_reported): in=11239 out=3397 est_cost=$0.0847
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevlett.101.185502 schema eos_reported wrote eos_reported.json (5 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevlett.101.185502 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [69/190] 10.1103_physrevlett.101.185502 completed
+INFO litcurate.stages.extract_schema: extract_schema [70/190] 10.12693_aphyspola.115.709 started
+INFO litcurate.stages.extract_schema: extract_schema 10.12693_aphyspola.115.709 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.12693_aphyspola.115.709:eos_reported): in=10331 out=1157 est_cost=$0.0483
+INFO litcurate.stages.extract_schema: extract_schema 10.12693_aphyspola.115.709 schema eos_reported wrote eos_reported.json (1 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.12693_aphyspola.115.709 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [70/190] 10.12693_aphyspola.115.709 completed
+INFO litcurate.stages.extract_schema: extract_schema [71/190] 10.1038_srep17188 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_srep17188 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1038_srep17188:eos_reported): in=16571 out=2303 est_cost=$0.0843
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_srep17188 schema eos_reported wrote eos_reported.json (2 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_srep17188 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [71/190] 10.1038_srep17188 completed
+INFO litcurate.stages.extract_schema: extract_schema [72/190] 10.1029_2019gl085476 skipped by gates: No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported.
+INFO litcurate.stages.extract_schema: extract_schema [73/190] 10.1111_j.1365-246x.2009.04338.x skipped by gates: No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases explicitly listed or tabulated.
+INFO litcurate.stages.extract_schema: extract_schema [74/190] 10.1029_2019gl085889 skipped by gates: No numeric static EOS parameters (V0/K0/K') for lower-mantle phases explicitly mentioned or tabulated.
+INFO litcurate.stages.extract_schema: extract_schema [75/190] 10.5940_jcrsj.43.84 skipped by gates: No numeric static EOS parameters (V0, K0, K0') explicitly listed for lower-mantle phases despite elastic moduli tables.
+INFO litcurate.stages.extract_schema: extract_schema [76/190] 10.4294_jpe1952.43.457 skipped by gates: No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases explicitly listed or tabulated.
+INFO litcurate.stages.extract_schema: extract_schema [77/190] 10.1093_gji_ggac180 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1093_gji_ggac180 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1093_gji_ggac180:eos_reported): in=27196 out=1586 est_cost=$0.1054
+INFO litcurate.stages.extract_schema: extract_schema 10.1093_gji_ggac180 schema eos_reported wrote eos_reported.json (1 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1093_gji_ggac180 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [77/190] 10.1093_gji_ggac180 completed
+INFO litcurate.stages.extract_schema: extract_schema [78/190] 10.2465_jmps.97.144 started
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_jmps.97.144 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.2465_jmps.97.144:eos_reported): in=17352 out=10986 est_cost=$0.2168
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_jmps.97.144 schema eos_reported wrote eos_reported.json (16 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_jmps.97.144 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [78/190] 10.2465_jmps.97.144 completed
+INFO litcurate.stages.extract_schema: extract_schema [79/190] 10.4236_jmp.2012.312238 skipped by gates: Reports K0 for SrMoO3 perovskite (not a relevant lower-mantle phase like bridgmanite or ferropericlase).
+INFO litcurate.stages.extract_schema: extract_schema [80/190] 10.1103_physrevmaterials.5.113602 skipped by gates: Focuses on phase transitions and decomposition, not static EOS parameters (V0, K0, K0').
+INFO litcurate.stages.extract_schema: extract_schema [81/190] 10.1093_gji_ggad295 skipped by gates: Discusses phase transition pressures (e.g., 90.5 GPa, 124 GPa) but no numeric V0/K0/K0' values for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [82/190] 10.4131_jshpreview.7.119 skipped by gates: Focuses on phase transitions, not static EOS parameters for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [83/190] 10.1038_s41467-021-21170-y skipped by gates: No static EOS parameters (V0, K0, K0') listed; data focuses on dynamic compression and density measurements, not static equations of state.
+INFO litcurate.stages.extract_schema: extract_schema [84/190] 10.4131_jshpreview.1.177 skipped by gates: No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported.
+INFO litcurate.stages.extract_schema: extract_schema [85/190] 10.2465_jmps.061103 skipped by gates: No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported.
+INFO litcurate.stages.extract_schema: extract_schema [86/190] 10.1002_2014jb011397 skipped by gates: Focuses on OH content in perovskite, not EOS parameters like V0/K0/K' for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [87/190] 10.4131_jshpreview.23.103 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [88/190] 10.1360_csb1999-44-15-1662 skipped by gates: No numeric V0, K0, or K0' parameters reported for lower-mantle phases; only empirical velocity-pressure relations and Birch law references.
+INFO litcurate.stages.extract_schema: extract_schema [89/190] 10.48175_ijarsct-7118 skipped by gates: No specific numeric V0/K0/K' values for lower-mantle phases are provided; focuses on theoretical relationships without tabulated EOS parameters.
+INFO litcurate.stages.extract_schema: extract_schema [90/190] 10.1038_srep34771 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [91/190] 10.1103_physrevb.102.184309 skipped by gates: No numeric V0, K0, or K0' parameters are explicitly listed in the excerpt for MgO.
+INFO litcurate.stages.extract_schema: extract_schema [92/190] 10.1038_srep37896 skipped by gates: Describes structural transitions and lattice parameters but lacks numeric static EOS parameters (V0, K0, K0') for targeted lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [93/190] 10.1093_nsr_nwaa270 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [94/190] 10.2138_am-2021-7685ccby started
+INFO litcurate.stages.extract_schema: extract_schema 10.2138_am-2021-7685ccby schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.2138_am-2021-7685ccby:eos_reported): in=38220 out=321 est_cost=$0.1195
+INFO litcurate.stages.extract_schema: extract_schema 10.2138_am-2021-7685ccby schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.2138_am-2021-7685ccby schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [94/190] 10.2138_am-2021-7685ccby completed
+INFO litcurate.stages.extract_schema: extract_schema [95/190] 10.1186_s40645-016-0089-2 skipped by gates: No explicit numeric V0, K0, or K0' values for bridgmanite or related phases.
+INFO litcurate.stages.extract_schema: extract_schema [96/190] 10.3390_min12080922 skipped by gates: Focuses on phase D (not a target lower-mantle phase) and lacks explicit numeric V0/K0/K' values in the provided excerpt.
+INFO litcurate.stages.extract_schema: extract_schema [97/190] 10.1007_s00269-016-0869-7 skipped by gates: Focuses on phase boundaries, not EOS parameters for specified lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [98/190] 10.1103_physrevlett.104.208501 skipped by gates: Focuses on thermal conductivity, not static EOS parameters for lower-mantle minerals.
+INFO litcurate.stages.extract_schema: extract_schema [99/190] 10.2138_am-2023-9208 started
+INFO litcurate.stages.extract_schema: extract_schema 10.2138_am-2023-9208 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.2138_am-2023-9208:eos_reported): in=14773 out=457 est_cost=$0.0512
+INFO litcurate.stages.extract_schema: extract_schema 10.2138_am-2023-9208 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.2138_am-2023-9208 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [99/190] 10.2138_am-2023-9208 completed
+INFO litcurate.stages.extract_schema: extract_schema [100/190] 10.7498_aps.73.20240477 skipped by gates: EOS parameters (B0=23.4 GPa, B0'=4.9) reported, but for DAP-2 (an explosive material), not lower-mantle phases like bridgmanite/perovskite/post-perovskite.
+INFO litcurate.stages.extract_schema: extract_schema [101/190] 10.1103_physrevb.82.134101 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.82.134101 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1103_physrevb.82.134101:eos_reported): in=25602 out=514 est_cost=$0.0845
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.82.134101 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.82.134101 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [101/190] 10.1103_physrevb.82.134101 completed
+INFO litcurate.stages.extract_schema: extract_schema [102/190] 10.5185_amlett.2013.fdm.02 started
+INFO litcurate.stages.extract_schema: extract_schema 10.5185_amlett.2013.fdm.02 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.5185_amlett.2013.fdm.02:eos_reported): in=8698 out=97 est_cost=$0.0275
+INFO litcurate.stages.extract_schema: extract_schema 10.5185_amlett.2013.fdm.02 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.5185_amlett.2013.fdm.02 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [102/190] 10.5185_amlett.2013.fdm.02 completed
+INFO litcurate.stages.extract_schema: extract_schema [103/190] 10.1029_2005gl022802 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1029_2005gl022802 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1029_2005gl022802:eos_reported): in=9593 out=1226 est_cost=$0.0472
+INFO litcurate.stages.extract_schema: extract_schema 10.1029_2005gl022802 schema eos_reported wrote eos_reported.json (1 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1029_2005gl022802 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [103/190] 10.1029_2005gl022802 completed
+INFO litcurate.stages.extract_schema: extract_schema [104/190] 10.4131_jshpreview.12.112 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [105/190] 10.4131_jshpreview.7.166 started
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.7.166 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.4131_jshpreview.7.166:eos_reported): in=6328 out=2497 est_cost=$0.0564
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.7.166 schema eos_reported wrote eos_reported.json (3 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.4131_jshpreview.7.166 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [105/190] 10.4131_jshpreview.7.166 completed
+INFO litcurate.stages.extract_schema: extract_schema [106/190] 10.2963_jjtp.5.269 skipped by gates: EOS parameters relate to organic mixtures, not lower-mantle phases like perovskite or bridgmanite.
+INFO litcurate.stages.extract_schema: extract_schema [107/190] 10.4131_jshpreview.14.265 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [108/190] 10.1103_physrevb.72.014114 skipped by gates: Mentions bulk modulus (K0) but does not provide explicit numeric values for V0, K0, or K0' for MgO or related deep-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [109/190] 10.4131_jshpreview.30.140 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [110/190] 10.2465_gkk.150104 skipped by gates: llm returned no usable decision (truncated=False)
+INFO litcurate.stages.extract_schema: extract_schema [111/190] 10.1360_n072015-00363 skipped by gates: llm returned no usable decision (truncated=False)
+INFO litcurate.stages.extract_schema: extract_schema [112/190] 10.1038_srep15534 skipped by gates: Phase H (MgSiO4H2) is not a target deep-mantle phase (e.g., bridgmanite, ferropericlase), and its parameters are not explicitly listed for LM phases.
+INFO litcurate.stages.extract_schema: extract_schema [113/190] 10.1038_s41598-021-91180-9 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_s41598-021-91180-9 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1038_s41598-021-91180-9:eos_reported): in=20145 out=3052 est_cost=$0.1062
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_s41598-021-91180-9 schema eos_reported wrote eos_reported.json (3 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_s41598-021-91180-9 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [113/190] 10.1038_s41598-021-91180-9 completed
+INFO litcurate.stages.extract_schema: extract_schema [114/190] 10.1029_2006gl025736 skipped by gates: No static EOS parameters (V0, K0, K0') for lower-mantle phases are mentioned or tabulated.
+INFO litcurate.stages.extract_schema: extract_schema [115/190] 10.1063_5.0017555 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1063_5.0017555 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1063_5.0017555:eos_reported): in=35764 out=132 est_cost=$0.1093
+INFO litcurate.stages.extract_schema: extract_schema 10.1063_5.0017555 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1063_5.0017555 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [115/190] 10.1063_5.0017555 completed
+INFO litcurate.stages.extract_schema: extract_schema [116/190] 10.3390_ceramics7030078 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [117/190] 10.3390_ma14051258 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [118/190] 10.1103_physrevb.91.020101 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [119/190] 10.3390_min9090562 skipped by gates: No numeric static EOS parameters (V0/K0/K') for lower-mantle phases; focuses on EoS limitations.
+INFO litcurate.stages.extract_schema: extract_schema [120/190] 10.1016_j.epsl.2021.116973 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [121/190] 10.1186_s40645-020-00333-3 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1186_s40645-020-00333-3 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1186_s40645-020-00333-3:eos_reported): in=12143 out=1862 est_cost=$0.0644
+INFO litcurate.stages.extract_schema: extract_schema 10.1186_s40645-020-00333-3 schema eos_reported wrote eos_reported.json (1 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1186_s40645-020-00333-3 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [121/190] 10.1186_s40645-020-00333-3 completed
+INFO litcurate.stages.extract_schema: extract_schema [122/190] 10.1038_srep33337 skipped by gates: Provides elastic moduli (K_S, G) and velocities but no V0, K0, or K0' parameters for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [123/190] 10.1007_s00269-015-0762-9 skipped by gates: No explicit numeric V0, K0, or K0' parameters for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [124/190] 10.1088_2516-1075_ac522b skipped by gates: Discusses ferropericlase but does not explicitly list V0, K0, or K0' values in the excerpt.
+INFO litcurate.stages.extract_schema: extract_schema [125/190] 10.1038_s41598-020-63202-5 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_s41598-020-63202-5 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1038_s41598-020-63202-5:eos_reported): in=18378 out=151 est_cost=$0.0574
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_s41598-020-63202-5 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_s41598-020-63202-5 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [125/190] 10.1038_s41598-020-63202-5 completed
+INFO litcurate.stages.extract_schema: extract_schema [126/190] 10.26565_2312-4334-2023-2-23 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [127/190] 10.2465_jmps.230422 started
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_jmps.230422 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.2465_jmps.230422:eos_reported): in=22260 out=2730 est_cost=$0.1077
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_jmps.230422 schema eos_reported wrote eos_reported.json (2 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_jmps.230422 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [127/190] 10.2465_jmps.230422 completed
+INFO litcurate.stages.extract_schema: extract_schema [128/190] 10.61326_actanatsci.v5i1.1 skipped by gates: EOS parameters (K0, K0') reported for synthetic perovskite-like framework [(C3H7)4N][Mn(N(CN)2)3], not for target lower-mantle minerals (e.g., bridgmanite, ferropericlase).
+INFO litcurate.stages.extract_schema: extract_schema [129/190] 10.1016_j.crte.2018.06.012 skipped by gates: No numeric V0, K0, or K0' values explicitly listed for lower-mantle phases in the excerpt.
+INFO litcurate.stages.extract_schema: extract_schema [130/190] 10.1103_physrevlett.129.025701 skipped by gates: No numeric V0, K0, or K0' parameters explicitly listed for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [131/190] 10.2465_jmps.150417 skipped by gates: EOS parameters (K0') discussed for K2CO3, not relevant lower-mantle phases like bridgmanite or perovskite.
+INFO litcurate.stages.extract_schema: extract_schema [132/190] 10.3390_min9100614 skipped by gates: Discusses phase transitions but lacks numeric static EOS parameters (V0/K0/K') for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [133/190] 10.2465_gkk1952.23.105 skipped by gates: No numeric V0, K0, or K0' parameters for lower-mantle phases explicitly mentioned or tabulated.
+INFO litcurate.stages.extract_schema: extract_schema [134/190] 10.12693_aphyspola.91.659 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [135/190] 10.5026_jgeography.109.6_859 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [136/190] 10.1063_1.3380848 skipped by gates: EOS parameters reported for MgWO4/ZnWO4, not lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [137/190] 10.1126_science.1198429 skipped by gates: Elastic moduli (C11, C44, C12) measured, but not standard static EOS parameters (V0, K0, K0') for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [138/190] 10.1038_s41467-018-07265-z skipped by gates: EOS parameters (V0, K0, K') are for silica polymorphs, not specified lower-mantle phases (e.g., bridgmanite, ferropericlase).
+INFO litcurate.stages.extract_schema: extract_schema [139/190] 10.2465_gkk.190107 started
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_gkk.190107 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.2465_gkk.190107:eos_reported): in=25775 out=56 est_cost=$0.0782
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_gkk.190107 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_gkk.190107 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [139/190] 10.2465_gkk.190107 completed
+INFO litcurate.stages.extract_schema: extract_schema [140/190] 10.1007_s00269-019-01024-2 skipped by gates: Provides K0 and K0' but for kyanite, not a specified lower-mantle phase.
+INFO litcurate.stages.extract_schema: extract_schema [141/190] 10.1038_srep18347 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [142/190] 10.1038_ncomms15735 skipped by gates: Focuses on melting curves and temperatures, not static EOS parameters (V0, K0, K0') for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [143/190] 10.1103_physrevb.98.054102 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [144/190] 10.4131_jshpreview.3.19 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [145/190] 10.3390_cryst13081258 skipped by gates: Jamesonite parameters (V0, K0, K') are present, but the mineral is not a lower-mantle phase of interest (e.g., bridgmanite, ferropericlase).
+INFO litcurate.stages.extract_schema: extract_schema [146/190] 10.2465_gkk1952.26.15 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [147/190] 10.1063_1.4926887 skipped by gates: No numeric static EOS parameters for target phases.
+INFO litcurate.stages.extract_schema: extract_schema [148/190] 10.3724_j.issn.1007-2802.20240130 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [149/190] 10.2465_gkk1952.27.11 started
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_gkk1952.27.11 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.2465_gkk1952.27.11:eos_reported): in=10168 out=2184 est_cost=$0.0633
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_gkk1952.27.11 schema eos_reported wrote eos_reported.json (3 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.2465_gkk1952.27.11 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [149/190] 10.2465_gkk1952.27.11 completed
+INFO litcurate.stages.extract_schema: extract_schema [150/190] 10.1295_koron.59.101 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [151/190] 10.4294_zisin1948.44.supplement_183 started
+INFO litcurate.stages.extract_schema: extract_schema 10.4294_zisin1948.44.supplement_183 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.4294_zisin1948.44.supplement_183:eos_reported): in=24578 out=122 est_cost=$0.0756
+INFO litcurate.stages.extract_schema: extract_schema 10.4294_zisin1948.44.supplement_183 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.4294_zisin1948.44.supplement_183 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [151/190] 10.4294_zisin1948.44.supplement_183 completed
+INFO litcurate.stages.extract_schema: extract_schema [152/190] 10.5194_nhess-12-1841-2012 skipped by gates: Focuses on diffusion in MgO, not lower-mantle EOS parameters (no V0/K0/K0' for target phases).
+INFO litcurate.stages.extract_schema: extract_schema [153/190] 10.4131_jshpreview.18.351 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [154/190] 10.1103_physrevb.92.085142 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.92.085142 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1103_physrevb.92.085142:eos_reported): in=10058 out=2828 est_cost=$0.0726
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.92.085142 schema eos_reported wrote eos_reported.json (3 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.92.085142 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [154/190] 10.1103_physrevb.92.085142 completed
+INFO litcurate.stages.extract_schema: extract_schema [155/190] 10.3390_min9120762 started
+INFO litcurate.stages.extract_schema: extract_schema 10.3390_min9120762 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.3390_min9120762:eos_reported): in=18772 out=4704 est_cost=$0.1269
+INFO litcurate.stages.extract_schema: extract_schema 10.3390_min9120762 schema eos_reported wrote eos_reported.json (5 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.3390_min9120762 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [155/190] 10.3390_min9120762 completed
+INFO litcurate.stages.extract_schema: extract_schema [156/190] 10.2138_am-2022-8546 started
+INFO litcurate.stages.extract_schema: extract_schema 10.2138_am-2022-8546 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.2138_am-2022-8546:eos_reported): in=23658 out=3972 est_cost=$0.1306
+INFO litcurate.stages.extract_schema: extract_schema 10.2138_am-2022-8546 schema eos_reported wrote eos_reported.json (4 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.2138_am-2022-8546 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [156/190] 10.2138_am-2022-8546 completed
+INFO litcurate.stages.extract_schema: extract_schema [157/190] 10.2138_am-2022-8559 started
+INFO litcurate.stages.extract_schema: extract_schema 10.2138_am-2022-8559 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.2138_am-2022-8559:eos_reported): in=25217 out=14448 est_cost=$0.2924
+INFO litcurate.stages.extract_schema: extract_schema 10.2138_am-2022-8559 schema eos_reported wrote eos_reported.json (22 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.2138_am-2022-8559 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [157/190] 10.2138_am-2022-8559 completed
+INFO litcurate.stages.extract_schema: extract_schema [158/190] 10.1103_physrevb.99.094113 skipped by gates: No numeric static EOS parameters (V0, K0, K0') for MgO explicitly listed in excerpt.
+INFO litcurate.stages.extract_schema: extract_schema [159/190] 10.1038_s43246-025-00792-5 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_s43246-025-00792-5 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1038_s43246-025-00792-5:eos_reported): in=20050 out=1444 est_cost=$0.0818
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_s43246-025-00792-5 schema eos_reported wrote eos_reported.json (1 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1038_s43246-025-00792-5 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [159/190] 10.1038_s43246-025-00792-5 completed
+INFO litcurate.stages.extract_schema: extract_schema [160/190] 10.4131_jshpreview.30.102 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [161/190] 10.1038_s41467-021-22185-1 skipped by gates: No explicit numeric static EOS parameters (V0, K0, K0') provided; discusses elastic properties but not EOS parameters for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [162/190] 10.1295_koron.58.56 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [163/190] 10.1029_2017jb015349 skipped by gates: No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported.
+INFO litcurate.stages.extract_schema: extract_schema [164/190] 10.1002_2017gl076536 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [165/190] 10.1103_physrevb.102.104112 skipped by gates: No numeric V0, K0, or K0' values listed in text or tables, only relative volume changes (ΔV0) mentioned.
+INFO litcurate.stages.extract_schema: extract_schema [166/190] 10.1029_2020jb020337 skipped by gates: Focuses on shock-compression phases and amorphization without reporting numeric V0/K0/K' values for bridgmanite or related phases.
+INFO litcurate.stages.extract_schema: extract_schema [167/190] 10.1103_physrevb.107.184112 skipped by gates: No numeric V0, K0, or K0' values are listed for lower-mantle phases; focuses on phase transitions and enthalpy/entropy changes.
+INFO litcurate.stages.extract_schema: extract_schema [168/190] 10.2138_am-2019-6913 skipped by gates: No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases are explicitly tabulated or mentioned.
+INFO litcurate.stages.extract_schema: extract_schema [169/190] 10.1038_s41467-021-26115-z skipped by gates: No numeric static EOS parameters (V0, K0, K0') listed; focuses on seismic and elastic effects of spin crossover, not static compression data.
+INFO litcurate.stages.extract_schema: extract_schema [170/190] 10.1103_physrevb.99.184103 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [171/190] 10.1103_physrevb.84.134417 skipped by gates: No numeric V0, K0, or K0' values listed for FeO or related phases.
+INFO litcurate.stages.extract_schema: extract_schema [172/190] 10.2138_am-2020-7309 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [173/190] 10.4401_ag-8397 started
+INFO litcurate.stages.extract_schema: extract_schema 10.4401_ag-8397 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.4401_ag-8397:eos_reported): in=15490 out=6726 est_cost=$0.1474
+INFO litcurate.stages.extract_schema: extract_schema 10.4401_ag-8397 schema eos_reported wrote eos_reported.json (10 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.4401_ag-8397 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [173/190] 10.4401_ag-8397 completed
+INFO litcurate.stages.extract_schema: extract_schema [174/190] 10.1140_epjp_s13360-022-03211-7 skipped by gates: No numeric V0, K0, or K0' parameters for lower-mantle phases listed.
+INFO litcurate.stages.extract_schema: extract_schema [175/190] 10.1103_physrevb.106.054103 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.106.054103 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1103_physrevb.106.054103:eos_reported): in=12978 out=4475 est_cost=$0.1061
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.106.054103 schema eos_reported wrote eos_reported.json (6 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.106.054103 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [175/190] 10.1103_physrevb.106.054103 completed
+INFO litcurate.stages.extract_schema: extract_schema [176/190] 10.1360_n072017-00111 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1360_n072017-00111 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1360_n072017-00111:eos_reported): in=56261 out=261 est_cost=$0.1727
+INFO litcurate.stages.extract_schema: extract_schema 10.1360_n072017-00111 schema eos_reported wrote eos_reported.json (0 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1360_n072017-00111 schema source skipped: prior schema eos_reported empty
+INFO litcurate.stages.extract_schema: extract_schema [176/190] 10.1360_n072017-00111 completed
+INFO litcurate.stages.extract_schema: extract_schema [177/190] 10.1038_s41467-022-30100-5 skipped by gates: No numeric EOS parameters (V0, K0, K0') for LM phases are explicitly mentioned or tabulated.
+INFO litcurate.stages.extract_schema: extract_schema [178/190] 10.2183_pjab.68.161 skipped by gates: only 0 signal hit(s); need 1
+INFO litcurate.stages.extract_schema: extract_schema [179/190] 10.4401_ag-5107 skipped by gates: Focuses on theoretical EOS modeling without specific numeric parameters for lower-mantle minerals like bridgmanite or perovskite.
+INFO litcurate.stages.extract_schema: extract_schema [180/190] 10.1002_2017gl073294 skipped by gates: Discusses geotherms but lacks numeric static EOS parameters for targeted phases.
+INFO litcurate.stages.extract_schema: extract_schema [181/190] 10.1103_physrevb.90.195205 skipped by gates: No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases are provided or tabulated.
+INFO litcurate.stages.extract_schema: extract_schema [182/190] 10.1093_gji_ggu045 skipped by gates: No explicit numeric V0, K0, or K0' for lower-mantle phases listed; only K80 and density trends provided.
+INFO litcurate.stages.extract_schema: extract_schema [183/190] 10.3390_min9110650 skipped by gates: No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported.
+INFO litcurate.stages.extract_schema: extract_schema [184/190] 10.1103_physrevb.103.054401 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.103.054401 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1103_physrevb.103.054401:eos_reported): in=28748 out=12038 est_cost=$0.2668
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.103.054401 schema eos_reported wrote eos_reported.json (18 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1103_physrevb.103.054401 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [184/190] 10.1103_physrevb.103.054401 completed
+INFO litcurate.stages.extract_schema: extract_schema [185/190] 10.1103_physrevb.84.245129 skipped by gates: Focuses on computational methods, not numeric static EOS parameters for specified phases.
+INFO litcurate.stages.extract_schema: extract_schema [186/190] 10.1029_2020jb020783 skipped by gates: Discusses redox effects on bridgmanite mineralogy but provides no numeric static EOS parameters (V0/K0/K') for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [187/190] 10.1016_j.pepi.2018.12.005 skipped by gates: Focuses on viscosity modeling, not static EOS parameters like V0, K0, or K0' for lower-mantle phases.
+INFO litcurate.stages.extract_schema: extract_schema [188/190] 10.1002_2015jb012123 started
+INFO litcurate.stages.extract_schema: extract_schema 10.1002_2015jb012123 schema eos_reported calling LLM model=claude-fable-5
+INFO httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+INFO litcurate.clients.llm: LLM anthropic/extract_schema (10.1002_2015jb012123:eos_reported): in=46467 out=2129 est_cost=$0.1713
+INFO litcurate.stages.extract_schema: extract_schema 10.1002_2015jb012123 schema eos_reported wrote eos_reported.json (2 entries)
+INFO litcurate.stages.extract_schema: extract_schema 10.1002_2015jb012123 schema source filled from papers_meta → source.json
+INFO litcurate.stages.extract_schema: extract_schema [188/190] 10.1002_2015jb012123 completed
+INFO litcurate.stages.extract_schema: extract_schema [189/190] 10.1038_s41561-025-01725-0 skipped by gates: Focuses on geochemical implications and thermodynamic modeling without numeric EOS parameters for LM phases.
+INFO litcurate.stages.extract_schema: extract_schema [190/190] 10.1038_s41598-021-00403-6 skipped by gates:  No numeric V0/K0/K0' parameters reported for bridgmanite or related phases.
+INFO litcurate.stages.extract_schema: extract_schema finished: success=59 failed=5 skipped=126
+INFO litcurate.pipeline: Completed stage extract_schema — Extracted schemas for 59 papers, 126 skipped by gates, 5 failed (see artifacts/extraction_failures/)
+Stage completed: extract_schema
+Run ID: a1d73fc9948f
+╭────────────────────────────╮
+│ extract_schema             │
+│ Schema extraction manifest │
+╰────────────────────────────╯
+Path: 
+/home/dummy-user/pipelineMinerals/reproduce/litcurate/runs/a1d73fc9948f/artifact
+s/extract_manifest.json
+
+{
+  "extractions": [
+    {
+      "paper_id": "10.1088_0256-307x_23_8_101",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": 
+"artifacts/extractions/10.1088_0256-307x_23_8_101/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": 
+"artifacts/extractions/10.1088_0256-307x_23_8_101/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.113",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": 
+"artifacts/extractions/10.4131_jshpreview.7.113/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1029_2000jb900457",
+      "status": "failed",
+      "error": "Extraction for eos_reported failed validation: 'eos_entries' is 
+a required property; Additional properties are not allowed ('K0', 
+'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 
+'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 
+'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 
+'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 
+'structure' were unexpected)",
+      "failure_artifact": 
+"artifacts/extraction_failures/10.1029_2000jb900457/paper.json"
+    },
+    {
+      "paper_id": "10.4294_jpe1952.38.19",
+      "status": "skipped",
+      "reason": "Mentions pressure derivatives of elastic constants for MgO but 
+no explicit K0, K0', or V0 values.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2183_pjab.76.103",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2183_pjab.76.103/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.2183_pjab.76.103/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.5940_jcrsj.35.190",
+      "status": "skipped",
+      "reason": "Mentions elastic data and bulk modulus (K0) for MgSiO3 but does
+not explicitly tabulate V0 or K0' for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1007_s00339-013-7577-7",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": 
+"artifacts/extractions/10.1007_s00339-013-7577-7/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1029_95gl01086",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1029_95gl01086/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1029_95gl01086/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.02.004",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": 
+"artifacts/extractions/10.1016_j.pepi.2018.02.004/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": 
+"artifacts/extractions/10.1016_j.pepi.2018.02.004/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1088_0953-8984_17_11_006",
+      "status": "skipped",
+      "reason": "Reports K0=167 GPa for SmNiO3, but SmNiO3 is not a target 
+lower-mantle mineral; no K0' or V0 provided.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.3390_e15104300",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.3390_e15104300/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.3390_e15104300/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.2001.00437.x",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": 
+"artifacts/extractions/10.1046_j.1365-246x.2001.00437.x/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": 
+"artifacts/extractions/10.1046_j.1365-246x.2001.00437.x/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.2465_minerj.17.290",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": 
+"artifacts/extractions/10.2465_minerj.17.290/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.2465_minerj.17.290/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1088_0953-8984_15_10_313",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle
+minerals in the excerpt.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.15407_mfint.47.06.0601",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": 
+"artifacts/extractions/10.15407_mfint.47.06.0601/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.15407_mfint.47.06.0601/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.2465_gkk1952.21.69",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2465_jmps.99.72",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+        
+
+... truncated

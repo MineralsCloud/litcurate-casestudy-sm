@@ -1,0 +1,90 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.2465_jmps.97.13",
+  "extracted_at": "2026-11-15T06:03:25.927815Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "MgSiO3 perovskite (bridgmanite, end member)",
+        "composition": "MgSiO3 (x=0.00)",
+        "structure": "orthorhombic perovskite (Pbnm)",
+        "sample": "MD simulation, end member crystal",
+        "eos_model": "4th order Birch-Murnaghan",
+        "method": "molecular dynamics simulation (CMAS94 two-body interatomic potential)",
+        "K0": "247.5(1)",
+        "K0_unit": "GPa",
+        "K0_name": "zero-pressure bulk modulus K0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "T_ref": 298,
+        "T_ref_unit": "K",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "this_study",
+        "evidence": "By applying the 4th order Birch-Murnaghan equation, zero-pressure bulk modulus K0 at 298 K is calculated to be 182(2) GPa (Model 1)-179(2) GPa (Model 2) for the solid solution with x=0.25, and 247.5(1) GPa for the end member x=0.00.",
+        "confidence": 0.95,
+        "extra_info": {
+          "bulk_modulus_at_50GPa_298K": "514 GPa for the end member x=0.00",
+          "note": "No numerical V0 or K' values are reported in the text; values are MD-derived, not experimental"
+        }
+      },
+      {
+        "phase": "aluminous perovskite (MgSiO3-Al2O3 solid solution)",
+        "composition": "(Mg0.75,Al0.25)(Al0.25,Si0.75)O3 (x=0.25, pyrope composition)",
+        "structure": "orthorhombic perovskite (Pbnm)",
+        "sample": "MD simulation, Model 1 (random coupled substitution)",
+        "eos_model": "4th order Birch-Murnaghan",
+        "method": "molecular dynamics simulation (CMAS94 two-body interatomic potential)",
+        "K0": "182(2)",
+        "K0_unit": "GPa",
+        "K0_name": "zero-pressure bulk modulus K0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "T_ref": 298,
+        "T_ref_unit": "K",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "this_study",
+        "evidence": "By applying the 4th order Birch-Murnaghan equation, zero-pressure bulk modulus K0 at 298 K is calculated to be 182(2) GPa (Model 1)-179(2) GPa (Model 2) for the solid solution with x=0.25, and 247.5(1) GPa for the end member x=0.00.",
+        "confidence": 0.95,
+        "extra_info": {
+          "bulk_modulus_at_50GPa_298K": "498 GPa (Model 1) for x=0.25",
+          "substitution_mechanism": "vacancy-free coupled substitution 2Al3+ -> Al(dodecahedral) + Al(octahedral), random substitution (Model 1)",
+          "note": "No numerical V0 or K' values are reported in the text; values are MD-derived, not experimental"
+        }
+      },
+      {
+        "phase": "aluminous perovskite (MgSiO3-Al2O3 solid solution)",
+        "composition": "(Mg0.75,Al0.25)(Al0.25,Si0.75)O3 (x=0.25, pyrope composition)",
+        "structure": "orthorhombic perovskite (Pbnm)",
+        "sample": "MD simulation, Model 2 (adjacent-pair coupled substitution, local charge balance)",
+        "eos_model": "4th order Birch-Murnaghan",
+        "method": "molecular dynamics simulation (CMAS94 two-body interatomic potential)",
+        "K0": "179(2)",
+        "K0_unit": "GPa",
+        "K0_name": "zero-pressure bulk modulus K0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "T_ref": 298,
+        "T_ref_unit": "K",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "this_study",
+        "evidence": "By applying the 4th order Birch-Murnaghan equation, zero-pressure bulk modulus K0 at 298 K is calculated to be 182(2) GPa (Model 1)-179(2) GPa (Model 2) for the solid solution with x=0.25, and 247.5(1) GPa for the end member x=0.00.",
+        "confidence": 0.95,
+        "extra_info": {
+          "bulk_modulus_at_50GPa_298K": "500 GPa (Model 2) for x=0.25",
+          "substitution_mechanism": "pair of (Mg2+ + Si4+) replaced by 2Al3+ at adjacent sites to satisfy local charge balance (Model 2)",
+          "note": "No numerical V0 or K' values are reported in the text; values are MD-derived, not experimental"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

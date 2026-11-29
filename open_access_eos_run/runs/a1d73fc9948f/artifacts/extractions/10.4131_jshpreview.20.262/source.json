@@ -1,0 +1,24 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.4131_jshpreview.20.262",
+  "extracted_at": "2026-11-15T06:03:03.303361Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.4131/jshpreview.20.262",
+    "title": "Pressure Determination by Simultaneous Ultrasonic and in situ X-ray Measurement at High Pressures and High Temperatures: MgO as an Example",
+    "year": 2010,
+    "source_type": "journal",
+    "authors": [
+      "Yoshio Kono"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "The Review of High Pressure Science and Technology"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

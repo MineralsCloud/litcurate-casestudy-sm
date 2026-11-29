@@ -1,0 +1,26 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.2465_jmps.230422",
+  "extracted_at": "2026-11-15T06:26:35.302162Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.2465/jmps.230422",
+    "title": "Pressure-induced phase transition of oxygen defective perovskite srebrodolskite Ca2Fe2O5",
+    "year": 2023,
+    "source_type": "journal",
+    "authors": [
+      "Risa Kuwamura",
+      "Sota Takagi",
+      "Atsushi Kyono"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Journal of Mineralogical and Petrological Sciences"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

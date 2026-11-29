@@ -1,0 +1,46 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.1029_2005gl022802",
+  "extracted_at": "2026-11-15T06:24:37.520749Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "ferropericlase",
+        "composition": "Mg0.83Fe0.17O (x = 0.17)",
+        "structure": "rocksalt (ferrous iron on octahedral site)",
+        "sample": "ferropericlase, x = 0.17",
+        "eos_model": "third-order Birch-Murnaghan",
+        "method": "literature-cited elasticity parameters used for thermodynamic modeling",
+        "K0": 166,
+        "K0_unit": "GPa",
+        "K0_name": "K0S",
+        "K0_type": "adiabatic",
+        "K0_determination": "unknown",
+        "Kp": 4.2,
+        "Kp_name": "∂K_S/∂P",
+        "Kp_determination": "unknown",
+        "T_ref": 300,
+        "T_ref_unit": "K",
+        "origin": "cited",
+        "evidence": "We will use a third-order Birch-Murnaghan equation of state (EOS) with K_{0T} = (K_{0S} + T(∂K_S/∂T))/(1 + αγT), K_{0S} = 166 GPa, and ∂K_S/∂P = 4.2 [Kung et al., 2002] (values for x = 0.17).",
+        "confidence": 0.95,
+        "extra_info": {
+          "K0T_relation": "K_{0T} = (K_{0S} + T(∂K_S/∂T))/(1 + αγT)",
+          "dKs_dT": "-0.019 GPa/K [Sinogeikin et al., 2000]",
+          "Gruneisen_parameter": "γ = 1.35 for 0.67 ≤ V/V0 ≤ 0.89 [Speziale et al., 2001]",
+          "thermal_expansion": "α = 2.763·10^-5 K^-1 + 1.439·10^-8 (coefficients as given; values for MgO) [Fiquet et al., 1999]",
+          "crystal_field_splitting_ambient": "Δ0 = 1.35 eV [Goto et al., 1980]",
+          "coupling_parameter": "ω_c0 = 0.1 eV used (estimated ω_c0 ≈ 0.09 eV for x = 0.17)",
+          "note": "No numeric V0 reported; V0 referenced only symbolically as volume at ambient conditions"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

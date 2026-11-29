@@ -1,0 +1,1144 @@
+{
+  "papers": [
+    {
+      "paper_id": "10.2465_gkk1952.21.69",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1029_97gl53196",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.23.103",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1038_srep34771",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1093_nsr_nwaa270",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.12.112",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.14.265",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.30.140",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.3390_ceramics7030078",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.3390_ma14051258",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1103_physrevb.91.020101",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1016_j.epsl.2021.116973",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.26565_2312-4334-2023-2-23",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.12693_aphyspola.91.659",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.5026_jgeography.109.6_859",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1038_srep18347",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1103_physrevb.98.054102",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.3.19",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.2465_gkk1952.26.15",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.3724_j.issn.1007-2802.20240130",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1295_koron.59.101",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.18.351",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.30.102",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1295_koron.58.56",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1002_2017gl076536",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.184103",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.2138_am-2020-7309",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.2183_pjab.68.161",
+      "keep": false,
+      "status": "skipped",
+      "reason": "skipped by pre_extract"
+    },
+    {
+      "paper_id": "10.1002_2014gl062888",
+      "keep": true,
+      "status": "keep",
+      "reason": "Mentions fitting data with Birch-Murnaghan EOS and reports bulk modulus values (245 GPa, 253 GPa) for bridgmanite."
+    },
+    {
+      "paper_id": "10.1002_2014jb011397",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on OH content in perovskite, not EOS parameters like V0/K0/K' for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1002_2015gl064400",
+      "keep": true,
+      "status": "keep",
+      "reason": "Provides numeric EOS parameters: K0=284 GPa, V0=162.6 Å³, K0’=4 for Fe-bearing bridgmanite with Birch-Murnaghan fit."
+    },
+    {
+      "paper_id": "10.1002_2015jb012123",
+      "keep": true,
+      "status": "keep",
+      "reason": "Contains K0 and K0' values for hydrous wadsleyite/ringwoodite, relevant to lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1002_2016gl069332",
+      "keep": false,
+      "status": "drop",
+      "reason": "No explicit numeric V0/K0/K' values for lower-mantle phases in the excerpt."
+    },
+    {
+      "paper_id": "10.1002_2017gl073294",
+      "keep": false,
+      "status": "drop",
+      "reason": "Discusses geotherms but lacks numeric static EOS parameters for targeted phases."
+    },
+    {
+      "paper_id": "10.1007_s00269-015-0762-9",
+      "keep": false,
+      "status": "drop",
+      "reason": "No explicit numeric V0, K0, or K0' parameters for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1007_s00269-016-0869-7",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on phase boundaries, not EOS parameters for specified lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1007_s00269-019-01024-2",
+      "keep": false,
+      "status": "drop",
+      "reason": "Provides K0 and K0' but for kyanite, not a specified lower-mantle phase."
+    },
+    {
+      "paper_id": "10.1007_s00269-022-01189-3",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0/K0/K' for LM phases like bridgmanite or ferropericlase; focuses on SiC/Mg2Si."
+    },
+    {
+      "paper_id": "10.1007_s00269-022-01217-2",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0/K0/K' for LM phases; studies magnetite-magnesioferrite spinels (not LM phases)."
+    },
+    {
+      "paper_id": "10.1007_s00339-013-7577-7",
+      "keep": true,
+      "status": "keep",
+      "reason": "Reports V0=207.55(11) Å³ and K0=1734(96) kbar (173.4 GPa) for CaMnO3 perovskite, relevant to LM phases."
+    },
+    {
+      "paper_id": "10.1016_j.crte.2018.06.012",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0, K0, or K0' values explicitly listed for lower-mantle phases in the excerpt."
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.02.004",
+      "keep": true,
+      "status": "keep",
+      "reason": "Mentions fitting V0, K0, and K0' parameters for MgSiO3 melt using RTpress EOS model."
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.12.005",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on viscosity modeling, not static EOS parameters like V0, K0, or K0' for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1029_2000jb900457",
+      "keep": true,
+      "status": "keep",
+      "reason": "Explicitly provides V0 = 165.40 Å³, K0 = 273 GPa, and K0' = 3.86 for MgSiO3 perovskite."
+    },
+    {
+      "paper_id": "10.1029_2005gl022802",
+      "keep": true,
+      "status": "keep",
+      "reason": "Provides K0 = 166 GPa and K0' = 4.2 for ferropericlase (MgO/FeO) using the Birch-Murnaghan EOS."
+    },
+    {
+      "paper_id": "10.1029_2006gl025736",
+      "keep": false,
+      "status": "drop",
+      "reason": "No static EOS parameters (V0, K0, K0') for lower-mantle phases are mentioned or tabulated."
+    },
+    {
+      "paper_id": "10.1029_2017jb015349",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported."
+    },
+    {
+      "paper_id": "10.1029_2018gl077764",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported."
+    },
+    {
+      "paper_id": "10.1029_2019gl085476",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported."
+    },
+    {
+      "paper_id": "10.1029_2019gl085889",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0/K0/K') for lower-mantle phases explicitly mentioned or tabulated."
+    },
+    {
+      "paper_id": "10.1029_2020jb020337",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on shock-compression phases and amorphization without reporting numeric V0/K0/K' values for bridgmanite or related phases."
+    },
+    {
+      "paper_id": "10.1029_2020jb020783",
+      "keep": false,
+      "status": "drop",
+      "reason": "Discusses redox effects on bridgmanite mineralogy but provides no numeric static EOS parameters (V0/K0/K') for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1029_95gl01086",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table 1 provides numeric V0, K0, and K0' values for MgO (ferropericlase/(Mg,Fe)O) at zero pressure."
+    },
+    {
+      "paper_id": "10.1038_ncomms15735",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on melting curves and temperatures, not static EOS parameters (V0, K0, K0') for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1038_s41467-018-07265-z",
+      "keep": false,
+      "status": "drop",
+      "reason": "EOS parameters (V0, K0, K') are for silica polymorphs, not specified lower-mantle phases (e.g., bridgmanite, ferropericlase)."
+    },
+    {
+      "paper_id": "10.1038_s41467-021-21170-y",
+      "keep": false,
+      "status": "drop",
+      "reason": "No static EOS parameters (V0, K0, K0') listed; data focuses on dynamic compression and density measurements, not static equations of state."
+    },
+    {
+      "paper_id": "10.1038_s41467-021-22185-1",
+      "keep": false,
+      "status": "drop",
+      "reason": "No explicit numeric static EOS parameters (V0, K0, K0') provided; discusses elastic properties but not EOS parameters for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1038_s41467-021-26115-z",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') listed; focuses on seismic and elastic effects of spin crossover, not static compression data."
+    },
+    {
+      "paper_id": "10.1038_s41467-022-30100-5",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric EOS parameters (V0, K0, K0') for LM phases are explicitly mentioned or tabulated."
+    },
+    {
+      "paper_id": "10.1038_s41561-025-01725-0",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on geochemical implications and thermodynamic modeling without numeric EOS parameters for LM phases."
+    },
+    {
+      "paper_id": "10.1038_s41598-017-05523-6",
+      "keep": false,
+      "status": "drop",
+      "reason": "Discusses thermal conductivity, not EOS parameters (V0, K0, K0') for LM phases."
+    },
+    {
+      "paper_id": "10.1038_s41598-020-63202-5",
+      "keep": true,
+      "status": "keep",
+      "reason": " Contains numeric V0=270(2) Å³ and K0 values (148(3) GPa, 166(1) GPa) with K0'=6.6 or fixed 4 for Mg2TiO4, though not a target phase."
+    },
+    {
+      "paper_id": "10.1038_s41598-021-00403-6",
+      "keep": false,
+      "status": "drop",
+      "reason": " No numeric V0/K0/K0' parameters reported for bridgmanite or related phases."
+    },
+    {
+      "paper_id": "10.1038_s41598-021-91180-9",
+      "keep": true,
+      "status": "keep",
+      "reason": " Provides numeric EOS parameters (V0=57.85 Å³, KT0=147 GPa, KT'=4) for δ-(Al,Fe)OOH with spin crossover states."
+    },
+    {
+      "paper_id": "10.1038_s43246-025-00792-5",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table 2 provides numeric V0, K0, and K0' for MgO (e.g., V0=74.698 Å³, K0=160.6 GPa, K0'=4.227)."
+    },
+    {
+      "paper_id": "10.1038_srep15534",
+      "keep": false,
+      "status": "drop",
+      "reason": "Phase H (MgSiO4H2) is not a target deep-mantle phase (e.g., bridgmanite, ferropericlase), and its parameters are not explicitly listed for LM phases."
+    },
+    {
+      "paper_id": "10.1038_srep17188",
+      "keep": true,
+      "status": "keep",
+      "reason": "Numeric K0 (152.5 GPa, 161.6 GPa) and K0' (4.1, fixed at 4) for ferropericlase are reported, meeting the criteria."
+    },
+    {
+      "paper_id": "10.1038_srep22652",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table 1 explicitly lists V0, K0, K0' values for MgSiO3 post-perovskite (e.g., V0 = 164.22 Å³, K0 = 205.4 GPa, K0' = 5.069)."
+    },
+    {
+      "paper_id": "10.1038_srep33337",
+      "keep": false,
+      "status": "drop",
+      "reason": "Provides elastic moduli (K_S, G) and velocities but no V0, K0, or K0' parameters for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1038_srep37896",
+      "keep": false,
+      "status": "drop",
+      "reason": "Describes structural transitions and lattice parameters but lacks numeric static EOS parameters (V0, K0, K0') for targeted lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.1998.00560.x",
+      "keep": true,
+      "status": "keep",
+      "reason": "Mentions numeric K_S' ≈ 3.8 and q ≈ 2 for perovskite, relevant to lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.2000.00253.x",
+      "keep": false,
+      "status": "drop",
+      "reason": "Discusses K' theory but lacks numeric V0/K0/K' values for LM phases."
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.2001.00437.x",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table 2 provides numeric K0, ρ0, and K'_∞ values for lower-mantle mineral mixtures."
+    },
+    {
+      "paper_id": "10.1063_1.3380848",
+      "keep": false,
+      "status": "drop",
+      "reason": "EOS parameters reported for MgWO4/ZnWO4, not lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1063_1.3662491",
+      "keep": true,
+      "status": "keep",
+      "reason": "EOS parameters (V0, K0, K0') for MgO (ferropericlase) from this study."
+    },
+    {
+      "paper_id": "10.1063_1.4926887",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters for target phases."
+    },
+    {
+      "paper_id": "10.1063_1.5126624",
+      "keep": true,
+      "status": "keep",
+      "reason": "V0 (18.7478216 Å/f.u.) is explicitly mentioned in the figure caption for MgO."
+    },
+    {
+      "paper_id": "10.1063_5.0017555",
+      "keep": true,
+      "status": "keep",
+      "reason": "V0 (18.7478216 Å/f.u.) is explicitly mentioned in the figure caption for Mg."
+    },
+    {
+      "paper_id": "10.1088_0256-307x_23_8_101",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table 1 provides K0 (264.0 GPa, 255.0 GPa) and K0' (3.83, 4.00) for MgSiO3 perovskite."
+    },
+    {
+      "paper_id": "10.1088_0953-8984_15_10_313",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle minerals in the excerpt."
+    },
+    {
+      "paper_id": "10.1088_0953-8984_17_11_006",
+      "keep": false,
+      "status": "drop",
+      "reason": "Reports K0=167 GPa for SmNiO3, but SmNiO3 is not a target lower-mantle mineral; no K0' or V0 provided."
+    },
+    {
+      "paper_id": "10.1088_2516-1075_ac522b",
+      "keep": false,
+      "status": "drop",
+      "reason": "Discusses ferropericlase but does not explicitly list V0, K0, or K0' values in the excerpt."
+    },
+    {
+      "paper_id": "10.1093_gji_ggab394",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0/K0/K0' values for lower-mantle phases explicitly listed or tabulated."
+    },
+    {
+      "paper_id": "10.1093_gji_ggac180",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table 2 provides V0=11.33682 cm³/mol, K0=160.20484 GPa, K0'=4.17945 for periclase (ferropericlase)."
+    },
+    {
+      "paper_id": "10.1093_gji_ggad295",
+      "keep": false,
+      "status": "drop",
+      "reason": "Discusses phase transition pressures (e.g., 90.5 GPa, 124 GPa) but no numeric V0/K0/K0' values for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1093_gji_ggu045",
+      "keep": false,
+      "status": "drop",
+      "reason": "No explicit numeric V0, K0, or K0' for lower-mantle phases listed; only K80 and density trends provided."
+    },
+    {
+      "paper_id": "10.1093_gji_ggv223",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on MgO and thermal EOS, not lower-mantle phases; no relevant numeric parameters listed."
+    },
+    {
+      "paper_id": "10.1098_rsta.2022.0331",
+      "keep": false,
+      "status": "drop",
+      "reason": "Provides K0 and dK0/dP for boron carbide, but it is unrelated to specified lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1103_3vgz-fnth",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0, K0, or K0' values listed in text or tables."
+    },
+    {
+      "paper_id": "10.1103_physrevb.101.024107",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') explicitly mentioned or tabulated in excerpt."
+    },
+    {
+      "paper_id": "10.1103_physrevb.102.104112",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0, K0, or K0' values listed in text or tables, only relative volume changes (ΔV0) mentioned."
+    },
+    {
+      "paper_id": "10.1103_physrevb.102.184309",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0, K0, or K0' parameters are explicitly listed in the excerpt for MgO."
+    },
+    {
+      "paper_id": "10.1103_physrevb.103.054401",
+      "keep": true,
+      "status": "keep",
+      "reason": "EoS parameters (V0, K0, K'0) are mentioned as tabulated in the supplementary material for ferromagnesite."
+    },
+    {
+      "paper_id": "10.1103_physrevb.103.104108",
+      "keep": true,
+      "status": "keep",
+      "reason": "Explicit numeric V0=46.39 Å³, K0=264 GPa, K0'=3.1 are provided for cubic CaSiO3 perovskite."
+    },
+    {
+      "paper_id": "10.1103_physrevb.106.054103",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table I explicitly lists V0, K0, and K0' for MgSiO3 perovskite (Pv) and post-perovskite (PPv)."
+    },
+    {
+      "paper_id": "10.1103_physrevb.107.184112",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0, K0, or K0' values are listed for lower-mantle phases; focuses on phase transitions and enthalpy/entropy changes."
+    },
+    {
+      "paper_id": "10.1103_physrevb.107.224109",
+      "keep": false,
+      "status": "drop",
+      "reason": "EOS models (Vinet, Birch-Murnaghan) are mentioned, but no explicit numeric V0, K0, or K0' values are shown in the excerpt."
+    },
+    {
+      "paper_id": "10.1103_physrevb.109.094101",
+      "keep": false,
+      "status": "drop",
+      "reason": "No explicit numeric V0, K0, or K0' values for bridgmanite or related phases are listed in the excerpt."
+    },
+    {
+      "paper_id": "10.1103_physrevb.63.224115",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on general EOS forms and parameters for simple metals, not lower-mantle phases like bridgmanite or perovskite."
+    },
+    {
+      "paper_id": "10.1103_physrevb.72.014114",
+      "keep": false,
+      "status": "drop",
+      "reason": "Mentions bulk modulus (K0) but does not provide explicit numeric values for V0, K0, or K0' for MgO or related deep-mantle phases."
+    },
+    {
+      "paper_id": "10.1103_physrevb.82.134101",
+      "keep": true,
+      "status": "keep",
+      "reason": "Provides numeric V0, K0 (181.0(6) GPa), and K0'=4 for CaTiO3, a perovskite-related phase."
+    },
+    {
+      "paper_id": "10.1103_physrevb.84.134417",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0, K0, or K0' values listed for FeO or related phases."
+    },
+    {
+      "paper_id": "10.1103_physrevb.84.245129",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on computational methods, not numeric static EOS parameters for specified phases."
+    },
+    {
+      "paper_id": "10.1103_physrevb.90.140102",
+      "keep": true,
+      "status": "keep",
+      "reason": "EOS parameters (V0, K0, K0') for PPv-II, Pv, PPv phases are explicitly tabulated in Table III using Vinet EOS."
+    },
+    {
+      "paper_id": "10.1103_physrevb.90.195205",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases are provided or tabulated."
+    },
+    {
+      "paper_id": "10.1103_physrevb.92.085142",
+      "keep": true,
+      "status": "keep",
+      "reason": "Bulk modulus (B=140 GPa) and lattice parameters for FeO (ferropericlase) are provided, with EOS fitting using Birch-Murnaghan equation."
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.064101",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for CaSiO3 perovskite reported in excerpt."
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.094113",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for MgO explicitly listed in excerpt."
+    },
+    {
+      "paper_id": "10.1103_physreve.103.013203",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focus on warm dense matter and dynamic conditions, not static EOS parameters (V0, K0, K0') for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1103_physrevlett.101.185502",
+      "keep": true,
+      "status": "keep",
+      "reason": "Contains numeric V0, K0, and K0' values for FeO in Table I, relevant to lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1103_physrevlett.104.208501",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on thermal conductivity, not static EOS parameters for lower-mantle minerals."
+    },
+    {
+      "paper_id": "10.1103_physrevlett.106.118501",
+      "keep": false,
+      "status": "drop",
+      "reason": "Discusses spin-state crossover, not numeric static EOS parameters for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1103_physrevlett.129.025701",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0, K0, or K0' parameters explicitly listed for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1103_physrevmaterials.5.113602",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on phase transitions and decomposition, not static EOS parameters (V0, K0, K0')."
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.1975.tb06463.x",
+      "keep": true,
+      "status": "keep",
+      "reason": "Provides isentropic bulk moduli (K0) values for MgSiO3 (2.55 Mb) and FeSiO3 (3.28 Mb), relevant to lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2004.02549.x",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table 1 explicitly lists V0, K0, K0' for MgPv, FePv, CaPv, MgMw, etc."
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2005.02642.x",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0/K0/K0' for LM phases in the provided excerpt."
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2007.03454.x",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0/K0/K0' values for LM phases in the excerpt, only references to μ’0 (shear modulus derivative)."
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2009.04142.x",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases explicitly listed or tabulated."
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2009.04338.x",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases explicitly listed or tabulated."
+    },
+    {
+      "paper_id": "10.1126_science.1198429",
+      "keep": false,
+      "status": "drop",
+      "reason": "Elastic moduli (C11, C44, C12) measured, but not standard static EOS parameters (V0, K0, K0') for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.1140_epjp_s13360-022-03211-7",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0, K0, or K0' parameters for lower-mantle phases listed."
+    },
+    {
+      "paper_id": "10.1186_s40645-016-0089-2",
+      "keep": false,
+      "status": "drop",
+      "reason": "No explicit numeric V0, K0, or K0' values for bridgmanite or related phases."
+    },
+    {
+      "paper_id": "10.1186_s40645-020-00333-3",
+      "keep": true,
+      "status": "keep",
+      "reason": "Provides V0=12.256 cm³/mol, K0=149.4 GPa, K0'=3.60 for FeO (ferropericlase) in Table 1."
+    },
+    {
+      "paper_id": "10.12693_aphyspola.115.709",
+      "keep": true,
+      "status": "keep",
+      "reason": "MgO (periclase) bulk modulus (B_T0 = 173 kbar) is tabulated, likely corresponding to K0."
+    },
+    {
+      "paper_id": "10.12693_aphyspola.140.131",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table I provides numeric V0/K0/K0' for MgO and CaO (lower-mantle minerals) with references"
+    },
+    {
+      "paper_id": "10.1295_koron.52.97",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters for lower-mantle minerals; focus on polymer p-v-T coefficients"
+    },
+    {
+      "paper_id": "10.1360_csb1999-44-15-1662",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0, K0, or K0' parameters reported for lower-mantle phases; only empirical velocity-pressure relations and Birch law references."
+    },
+    {
+      "paper_id": "10.1360_n072015-00363",
+      "keep": false,
+      "status": "pending",
+      "reason": "llm returned no usable decision (truncated=False)"
+    },
+    {
+      "paper_id": "10.1360_n072017-00111",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table 1 contains numeric V̄_i,0.1MPa values (e.g., 26.86±0.03 cm³/mol for SiO₂) and partial derivatives, which are static EOS parameters relevant to silicate melt models. The text discusses K_T,0 and K_T,0' parameters in the context of Birch-Murnaghan and Vinet equations, indicating numeric EOS parameters are included."
+    },
+    {
+      "paper_id": "10.15407_mfint.47.06.0601",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table 1 provides numeric V0 (via K0), K0, and K0' for MgSiO3-Perovskite and related phases like Postperovskite."
+    },
+    {
+      "paper_id": "10.17485_ijst_v16i12.2507",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table 1 lists K0 and K0' for MgO (ferropericlase component) and other materials, relevant to lower-mantle studies."
+    },
+    {
+      "paper_id": "10.2138_am-2019-6913",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases are explicitly tabulated or mentioned."
+    },
+    {
+      "paper_id": "10.2138_am-2021-7685ccby",
+      "keep": true,
+      "status": "keep",
+      "reason": "Contains numeric V0 values for orthopyroxene, clinopyroxene, and ilmenite phases (e.g., 897.299(16) Å³)."
+    },
+    {
+      "paper_id": "10.2138_am-2022-8546",
+      "keep": true,
+      "status": "keep",
+      "reason": "Provides K0 (KT0 = 166.3(15) GPa) and K0' (KT0′ = 4.46(12)) for Al-bearing stishovite/post-stishovite phases."
+    },
+    {
+      "paper_id": "10.2138_am-2022-8559",
+      "keep": true,
+      "status": "keep",
+      "reason": "Reports K0 (KT0 = 166.3(15) GPa) and K0' (KT0′ = 4.46(12)) for Fe-bearing Al-phase D using Birch-Murnaghan EOS."
+    },
+    {
+      "paper_id": "10.2138_am-2023-9208",
+      "keep": true,
+      "status": "keep",
+      "reason": "Provides numeric V0, K0, and K0' (fixed) for forsterite-type Mg2GeO4 and forsterite-III type phase using Birch-Murnaghan fit from this study."
+    },
+    {
+      "paper_id": "10.2183_pjab.76.103",
+      "keep": true,
+      "status": "keep",
+      "reason": "Provides numeric static EOS parameters (V0, K0, K0') for Mg-Al perovskite via Birch-Murnaghan fits and compiles literature data in Table II."
+    },
+    {
+      "paper_id": "10.2465_gkk.150104",
+      "keep": false,
+      "status": "pending",
+      "reason": "llm returned no usable decision (truncated=False)"
+    },
+    {
+      "paper_id": "10.2465_gkk.180109",
+      "keep": false,
+      "status": "pending",
+      "reason": "llm returned no usable decision (truncated=False)"
+    },
+    {
+      "paper_id": "10.2465_gkk.190107",
+      "keep": true,
+      "status": "keep",
+      "reason": "The paper discusses high-pressure crystal structures of iron oxides (FeO₂, Fe₃O₄, Fe₇O₉, etc.) and their geochemical implications, aligning with the Filter082 20 GPa context. It includes detailed phase diagrams, experimental synthesis under extreme conditions, and references to key studies (e.g., Sinmyo et al., 2016; Ishii et al., 2018)."
+    },
+    {
+      "paper_id": "10.2465_gkk1952.22.195",
+      "keep": true,
+      "status": "keep",
+      "reason": "The paper examines the effect of pressure on the crystal structure of mantle minerals (e.g., MgSiO₃, (Mg,Fe)₂SiO₄) and their bulk moduli, citing Birch's law and experimental data up to 20 GPa. It is directly relevant to high-pressure mineral physics and geophysical studies."
+    },
+    {
+      "paper_id": "10.2465_gkk1952.23.105",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric V0, K0, or K0' parameters for lower-mantle phases explicitly mentioned or tabulated."
+    },
+    {
+      "paper_id": "10.2465_gkk1952.27.11",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table 1 explicitly lists K0, K0', and V0 for (Mg,Fe)SiO3 perovskite, CaSiO3 perovskite, and magnesiowuestite with Birch-Murnaghan EOS parameters."
+    },
+    {
+      "paper_id": "10.2465_jmps.060316",
+      "keep": false,
+      "status": "drop",
+      "reason": "Only bulk modulus K_T (184 GPa) reported, without V0 or K0' for ringwoodite, and no explicit tabulation of EOS parameters for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.2465_jmps.061103",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported."
+    },
+    {
+      "paper_id": "10.2465_jmps.101.95",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on elastic properties and phase transitions, but no numeric EOS parameters for specified minerals."
+    },
+    {
+      "paper_id": "10.2465_jmps.150417",
+      "keep": false,
+      "status": "drop",
+      "reason": "EOS parameters (K0') discussed for K2CO3, not relevant lower-mantle phases like bridgmanite or perovskite."
+    },
+    {
+      "paper_id": "10.2465_jmps.230422",
+      "keep": true,
+      "status": "keep",
+      "reason": "Provides K0 = 127.8 GPa and K0' = 5.2 for srebrodolskite using Birch-Murnaghan EOS."
+    },
+    {
+      "paper_id": "10.2465_jmps.97.13",
+      "keep": true,
+      "status": "keep",
+      "reason": "Reports K0 values (182–247.5 GPa) for aluminous perovskite using Birch-Murnaghan fits."
+    },
+    {
+      "paper_id": "10.2465_jmps.97.144",
+      "keep": true,
+      "status": "keep",
+      "reason": "Lists K0 = 124 GPa, K0' = 3.57, and V0 = 111.00 Å³ for CaO B1 structure with Birch-Murnaghan EOS."
+    },
+    {
+      "paper_id": "10.2465_jmps.99.72",
+      "keep": true,
+      "status": "keep",
+      "reason": "V0 (39.51 cm³/mol) and K0 (182 GPa) for γ-Mg2SiO4 (perovskite) are tabulated, though K0' is not explicitly stated."
+    },
+    {
+      "paper_id": "10.2465_minerj.17.290",
+      "keep": true,
+      "status": "keep",
+      "reason": "K0 (CaSiO3 perovskite bulk modulus) and dK0/dP (K0') values are discussed in Table 6, relevant to deep-mantle phases."
+    },
+    {
+      "paper_id": "10.2963_jjtp.5.269",
+      "keep": false,
+      "status": "drop",
+      "reason": "EOS parameters relate to organic mixtures, not lower-mantle phases like perovskite or bridgmanite."
+    },
+    {
+      "paper_id": "10.3389_fchem.2023.1258389",
+      "keep": true,
+      "status": "keep",
+      "reason": "Provides V0, K0, and K0' values for Fe-rich silicate perovskite using Birch-Murnaghan EOS fits."
+    },
+    {
+      "paper_id": "10.3390_cryst13081258",
+      "keep": false,
+      "status": "drop",
+      "reason": "Jamesonite parameters (V0, K0, K') are present, but the mineral is not a lower-mantle phase of interest (e.g., bridgmanite, ferropericlase)."
+    },
+    {
+      "paper_id": "10.3390_cryst14100837",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on thermodynamic properties (e.g., heat capacity) rather than static EOS parameters (V0, K0, K') for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.3390_e15104300",
+      "keep": true,
+      "status": "keep",
+      "reason": "Contains V0=45.58 Å³, K_T0=236 GPa, K'_{T0}=3.9 for CaSiO3 perovskite."
+    },
+    {
+      "paper_id": "10.3390_min11030322",
+      "keep": true,
+      "status": "keep",
+      "reason": "Includes V0, K0, K' for CaSiO3-perovskite in Table 1 (e.g., V0=27.403 cm³/mol, K0=239 GPa, K'=4.13)."
+    },
+    {
+      "paper_id": "10.3390_min12080922",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on phase D (not a target lower-mantle phase) and lacks explicit numeric V0/K0/K' values in the provided excerpt."
+    },
+    {
+      "paper_id": "10.3390_min7100183",
+      "keep": true,
+      "status": "keep",
+      "reason": "Contains numeric K0 (167.01 GPa) and K0' values for MgO periclase, relevant to lower-mantle phases."
+    },
+    {
+      "paper_id": "10.3390_min9090562",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0/K0/K') for lower-mantle phases; focuses on EoS limitations."
+    },
+    {
+      "paper_id": "10.3390_min9100614",
+      "keep": false,
+      "status": "drop",
+      "reason": "Discusses phase transitions but lacks numeric static EOS parameters (V0/K0/K') for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.3390_min9110650",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported."
+    },
+    {
+      "paper_id": "10.3390_min9120762",
+      "keep": true,
+      "status": "keep",
+      "reason": "Explicitly reports V0 = 9.860 Å³, K0T = 155.3 GPa, K'0T = 3.79 for (Mg,Fe)O (ferropericlase)."
+    },
+    {
+      "paper_id": "10.4131_jshpreview.1.177",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported."
+    },
+    {
+      "paper_id": "10.4131_jshpreview.12.120",
+      "keep": true,
+      "status": "keep",
+      "reason": "Contains numeric V0 (11.2382 cm³/mol), K0 (157 GPa), and K0' (4.3) for MgO from MD simulations and comparisons with literature EOS parameters."
+    },
+    {
+      "paper_id": "10.4131_jshpreview.14.173",
+      "keep": false,
+      "status": "pending",
+      "reason": "llm returned no usable decision (truncated=False)"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.20.262",
+      "keep": true,
+      "status": "keep",
+      "reason": "Contains explicit numeric EOS parameters (KT0, K' T0) for MgO derived via Birch-Murnaghan fitting, with values reported in text and equations."
+    },
+    {
+      "paper_id": "10.4131_jshpreview.21.221",
+      "keep": false,
+      "status": "pending",
+      "reason": "llm returned no usable decision (truncated=False)"
+    },
+    {
+      "paper_id": "10.4131_jshpreview.21.272",
+      "keep": true,
+      "status": "keep",
+      "reason": "Contains numeric V0 (268 GPa), K0' (3.8) and K0 (257 GPa) for (Fe,Mg)SiO3 perovskite with Birch-Murnaghan fits."
+    },
+    {
+      "paper_id": "10.4131_jshpreview.3.264",
+      "keep": true,
+      "status": "keep",
+      "reason": "The paper presents experimental results on (Mg, Fe)SiO3 perovskite under extreme pressures (up to 95 GPa) using DAC. It includes detailed X-ray diffraction data, lattice parameter measurements, and elastic property analysis, which are critical for understanding mineral physics and Earth's mantle composition."
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.113",
+      "keep": true,
+      "status": "keep",
+      "reason": "Explicitly mentions Vo, Ko, K' in thermal EOS model and compares with experimental data."
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.119",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on phase transitions, not static EOS parameters for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.166",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table lists numeric EOS parameters (Bo, B', a0) for FeO, relevant to MgO/ferropericlase."
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.72",
+      "keep": true,
+      "status": "keep",
+      "reason": "Explicitly reports K0=349 GPa and K0'=6.0 for stishovite (a lower-mantle phase)."
+    },
+    {
+      "paper_id": "10.4236_jmp.2012.312238",
+      "keep": false,
+      "status": "drop",
+      "reason": "Reports K0 for SrMoO3 perovskite (not a relevant lower-mantle phase like bridgmanite or ferropericlase)."
+    },
+    {
+      "paper_id": "10.4294_jpe1952.38.19",
+      "keep": false,
+      "status": "drop",
+      "reason": "Mentions pressure derivatives of elastic constants for MgO but no explicit K0, K0', or V0 values."
+    },
+    {
+      "paper_id": "10.4294_jpe1952.43.457",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases explicitly listed or tabulated."
+    },
+    {
+      "paper_id": "10.4294_zisin1948.44.supplement_183",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table 2 includes numeric K0s, K'0s, and μ0 values for MgSiO3 perovskite and related phases, meeting criteria for tabulated parameters."
+    },
+    {
+      "paper_id": "10.4401_ag-5107",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on theoretical EOS modeling without specific numeric parameters for lower-mantle minerals like bridgmanite or perovskite."
+    },
+    {
+      "paper_id": "10.4401_ag-8397",
+      "keep": true,
+      "status": "keep",
+      "reason": "Table 1 contains numeric K (bulk modulus) and G (shear modulus) values for Phase H under high pressure, relevant to lower-mantle phases."
+    },
+    {
+      "paper_id": "10.48175_ijarsct-7118",
+      "keep": false,
+      "status": "drop",
+      "reason": "No specific numeric V0/K0/K' values for lower-mantle phases are provided; focuses on theoretical relationships without tabulated EOS parameters."
+    },
+    {
+      "paper_id": "10.5185_amlett.2013.fdm.02",
+      "keep": true,
+      "status": "keep",
+      "reason": "Tables 1 and 2 provide numeric bulk modulus (B) and shear modulus (G) values for perovskite-type materials, relevant to lower-mantle phases."
+    },
+    {
+      "paper_id": "10.5194_ejm-37-773-2025",
+      "keep": true,
+      "status": "keep",
+      "reason": "Contains numeric static EOS parameters (V0, K0, K0') for CaSiO3–CaTiO3 perovskite via third-order finite strain equation fitting."
+    },
+    {
+      "paper_id": "10.5194_nhess-12-1841-2012",
+      "keep": false,
+      "status": "drop",
+      "reason": "Focuses on diffusion in MgO, not lower-mantle EOS parameters (no V0/K0/K0' for target phases)."
+    },
+    {
+      "paper_id": "10.5940_jcrsj.35.190",
+      "keep": false,
+      "status": "drop",
+      "reason": "Mentions elastic data and bulk modulus (K0) for MgSiO3 but does not explicitly tabulate V0 or K0' for lower-mantle phases."
+    },
+    {
+      "paper_id": "10.5940_jcrsj.43.84",
+      "keep": false,
+      "status": "drop",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') explicitly listed for lower-mantle phases despite elastic moduli tables."
+    },
+    {
+      "paper_id": "10.61326_actanatsci.v5i1.1",
+      "keep": false,
+      "status": "drop",
+      "reason": "EOS parameters (K0, K0') reported for synthetic perovskite-like framework [(C3H7)4N][Mn(N(CN)2)3], not for target lower-mantle minerals (e.g., bridgmanite, ferropericlase)."
+    },
+    {
+      "paper_id": "10.7498_aps.73.20240477",
+      "keep": false,
+      "status": "drop",
+      "reason": "EOS parameters (B0=23.4 GPa, B0'=4.9) reported, but for DAP-2 (an explosive material), not lower-mantle phases like bridgmanite/perovskite/post-perovskite."
+    }
+  ]
+}

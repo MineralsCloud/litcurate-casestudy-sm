@@ -1,0 +1,31 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.4401_ag-8397",
+  "extracted_at": "2026-11-15T06:32:17.124256Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.4401/ag-8397",
+    "title": "The effect of Fe on crystal structure and elasticity superhydous Phase H under high pressure by First-principles calculations",
+    "year": 2020,
+    "source_type": "journal",
+    "authors": [
+      "Lei Liu",
+      "Longxing Yang",
+      "guangshu yang",
+      "Li Yi",
+      "Hong Liu",
+      "Xiaoyu Gu",
+      "Hanyu Wang",
+      "Chunqiang Zhuang"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Annals of Geophysics"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1016_j.pepi.2018.02.004",
+  "extracted_at": "2026-11-15T05:57:40.949505Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1016/j.pepi.2018.02.004",
+    "title": "An equation of state for high pressure-temperature liquids (RTpress) with application to MgSiO 3 melt",
+    "year": 2018,
+    "source_type": "journal",
+    "authors": [
+      "Aaron S. Wolf",
+      "Dan J. Bower"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Physics of The Earth and Planetary Interiors"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

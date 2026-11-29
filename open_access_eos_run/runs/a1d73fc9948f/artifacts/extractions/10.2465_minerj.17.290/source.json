@@ -1,0 +1,26 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.2465_minerj.17.290",
+  "extracted_at": "2026-11-15T06:00:09.222883Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.2465/minerj.17.290",
+    "title": "Calculation models of structures and physical properties of CaSiO3, CaMgSi2O6, and Ca2BaSi3O9 crystals.",
+    "year": 1995,
+    "source_type": "journal",
+    "authors": [
+      "Taketoshi TANIGUCHI",
+      "Masayuki Okuno",
+      "Takeo MATSUMOTΟ"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Mineralogical Journal"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

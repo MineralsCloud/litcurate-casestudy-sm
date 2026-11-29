@@ -1,0 +1,29 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.4131_jshpreview.7.166",
+  "extracted_at": "2026-11-15T06:25:04.181842Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.4131/jshpreview.7.166",
+    "title": "Ab-initio Study on the Phase Transition of MnO and FeO under High Pressure.",
+    "year": 1998,
+    "source_type": "journal",
+    "authors": [
+      "Z. Fang",
+      "K. Terakura",
+      "Hideaki Sawada",
+      "Tsuyoshi Miyazaki",
+      "Igor V. Solovyev",
+      "Yoshitada Morikawa"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "The Review of High Pressure Science and Technology"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

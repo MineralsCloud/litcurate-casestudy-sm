@@ -1,0 +1,28 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1038_srep17188",
+  "extracted_at": "2026-11-15T06:21:58.514912Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1038/srep17188",
+    "title": "Elasticity of Ferropericlase across the Spin Crossover in the Earth’s Lower Mantle",
+    "year": 2015,
+    "source_type": "journal",
+    "authors": [
+      "Jing Yang",
+      "X. Tong",
+      "Jung‐Fu Lin",
+      "Takuo Okuchi",
+      "Naotaka Tomioka"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Scientific Reports"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.2465_jmps.97.13",
+  "extracted_at": "2026-11-15T06:03:25.929269Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.2465/jmps.97.13",
+    "title": "Molecular dynamics simulation of MgSiO3-Al2O3 perovskite.",
+    "year": 2002,
+    "source_type": "journal",
+    "authors": [
+      "Tadashi Akamatsu",
+      "Ikumi KAMIOKA",
+      "Atsuhiro KIMURA",
+      "Katsuyuki Kawamura"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Journal of Mineralogical and Petrological Sciences"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

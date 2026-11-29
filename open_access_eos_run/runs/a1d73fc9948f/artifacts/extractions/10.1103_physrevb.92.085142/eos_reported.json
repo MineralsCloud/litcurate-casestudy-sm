@@ -1,0 +1,85 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.1103_physrevb.92.085142",
+  "extracted_at": "2026-11-15T06:27:33.369027Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "wüstite (B1 FeO)",
+        "composition": "FeO",
+        "structure": "B1 (rock-salt), cubic",
+        "sample": "non-spin-polarized GGA calculation",
+        "eos_model": "unknown",
+        "method": "GGA plane-wave pseudopotential calculation (computational, static)",
+        "K0": 232,
+        "K0_unit": "GPa",
+        "K0_name": "B",
+        "K0_type": "unknown",
+        "K0_determination": "fitted",
+        "origin": "this_study",
+        "evidence": "We first compute the electronic structure of FeO within non-spin-polarized GGA using the plane-wave pseudopotential approach... the calculated equilibrium lattice constant is found to be a=7.74 a.u. The calculated bulk modulus is B=232 GPa. ... We also note a strong overestimation of the bulk modulus, which is more than ~25 % off the experimetal value.",
+        "confidence": 0.8,
+        "extra_info": {
+          "equilibrium_lattice_constant": "a = 7.74 a.u.",
+          "note": "GGA result noted by the authors to strongly overestimate the bulk modulus (>~25% off experiment) and underestimate the lattice constant by ~6-7%",
+          "context": "FeO discussed as basic oxide component of Earth's lower mantle and outer core"
+        }
+      },
+      {
+        "phase": "wüstite (B1 FeO), high-spin phase",
+        "composition": "FeO",
+        "structure": "B1 (rock-salt), cubic, paramagnetic high-spin",
+        "sample": "GGA+DMFT calculation (U = 7 eV, J = 0.89 eV)",
+        "eos_model": "third-order Birch-Murnaghan",
+        "method": "fully charge self-consistent GGA+DMFT total-energy calculation; total energy fitted with third-order Birch-Murnaghan EOS separately for low- and high-volume regions",
+        "K0": 140,
+        "K0_unit": "GPa",
+        "K0_name": "B",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "T_ref": 1160,
+        "T_ref_unit": "K",
+        "origin": "this_study",
+        "evidence": "We fit the calculated total energy using the third-order Birch-Murnaghan equation of states separately for the low- and high-volume regions. ... We find the equilibrium lattice constant a = 8.36 a.u., which is less than 1-2 % off the experimental value. The calculated bulk modulus is B = 140 GPa, the local magnetic moment ~3.7 muB. The calculations are performed in the paramagnetic state at temperature T = 1160 K.",
+        "confidence": 0.9,
+        "extra_info": {
+          "equilibrium_lattice_constant": "a = 8.36 a.u.",
+          "local_magnetic_moment": "~3.7 muB",
+          "U": "7 eV",
+          "J": "0.89 eV",
+          "note": "V0 is reported as an equilibrium lattice constant (a.u.), not as a cell/molar volume; no K' reported"
+        }
+      },
+      {
+        "phase": "wüstite (B1 FeO), low-spin phase",
+        "composition": "FeO",
+        "structure": "B1 (rock-salt), cubic, paramagnetic low-spin",
+        "sample": "GGA+DMFT calculation (U = 7 eV, J = 0.89 eV), high-pressure LS phase",
+        "eos_model": "third-order Birch-Murnaghan",
+        "method": "fully charge self-consistent GGA+DMFT total-energy calculation; total energy fitted with third-order Birch-Murnaghan EOS separately for low- and high-volume regions",
+        "K0": 162,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus (LS phase)",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "T_ref": 1160,
+        "T_ref_unit": "K",
+        "origin": "this_study",
+        "evidence": "In addition, we note that the bulk modulus in the HS phase is somewhat smaller than that in the LS phase (162 GPa), implying an enhancement of the compressibility at the phase transition.",
+        "confidence": 0.8,
+        "extra_info": {
+          "U": "5-7 eV calculations reported; main results with U = 7 eV, J = 0.89 eV",
+          "transition_pressure": "p = 73 GPa (HS-LS / MIT), volume collapse ~8.5 % at nu ~ 0.72",
+          "note": "LS-phase bulk modulus from BM3 fit of high-pressure (low-volume) branch; no reference volume or K' reported for this branch"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

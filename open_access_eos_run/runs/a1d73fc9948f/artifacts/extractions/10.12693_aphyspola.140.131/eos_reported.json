@@ -1,0 +1,71 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.12693_aphyspola.140.131",
+  "extracted_at": "2026-11-15T06:11:03.769366Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "periclase",
+        "composition": "MgO",
+        "structure": "B1 (rock salt)",
+        "eos_model": "n-th power Eulerian finite strain EOS (third-order, n = 1.5; also compared to Birch-Murnaghan n = 2 and third-power Eulerian n = 3)",
+        "method": "theoretical / analytical EOS formulation using literature input parameters",
+        "K0": 161.6,
+        "K0_unit": "GPa",
+        "K0_name": "K_T",
+        "K0_type": "isothermal",
+        "K0_determination": "measured",
+        "Kp": 4.13,
+        "Kp_name": "K'_T",
+        "Kp_determination": "unknown",
+        "T_ref": 300,
+        "T_ref_unit": "K",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "cited",
+        "evidence": "TABLE I: The input parameters bulk moduli (K_T) (in GPa) and pressure derivative of bulk moduli (K'_T) (dimensionless) at ambient pressure (P = 0) and room temperature (300 K) recorded in respective reference papers. | MgO: K_T = 161.6 [2], K'_T = 4.13 [15]. 'These oxides are also a major constituent of earth's lower mantle (between 600 and 2900 km in depth)'.",
+        "confidence": 0.95,
+        "extra_info": {
+          "K0_source_reference": "[2]",
+          "Kp_source_reference": "[15]",
+          "notes": "No V0 value is reported numerically; EOS expressed in terms of compression V/V0. Input parameters used in new Eulerian n-th power EOS (eqs. 36-38), Birch-Murnaghan EOS (eqs. 39-41), and third-power Eulerian EOS (eqs. 42-44)."
+        }
+      },
+      {
+        "phase": "lime (CaO, B1 alkaline earth oxide)",
+        "composition": "CaO",
+        "structure": "B1 (rock salt)",
+        "eos_model": "n-th power Eulerian finite strain EOS (third-order, n = 1.5; also compared to Birch-Murnaghan n = 2 and third-power Eulerian n = 3)",
+        "method": "theoretical / analytical EOS formulation using literature input parameters",
+        "K0": 110.6,
+        "K0_unit": "GPa",
+        "K0_name": "K_T",
+        "K0_type": "isothermal",
+        "K0_determination": "measured",
+        "Kp": 4.05,
+        "Kp_name": "K'_T",
+        "Kp_determination": "unknown",
+        "T_ref": 300,
+        "T_ref_unit": "K",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "cited",
+        "evidence": "TABLE I: The input parameters bulk moduli (K_T) (in GPa) and pressure derivative of bulk moduli (K'_T) (dimensionless) at ambient pressure (P = 0) and room temperature (300 K) recorded in respective reference papers. | CaO: K_T = 110.6 [2], K'_T = 4.05 [16]. 'These oxides are also a major constituent of earth's lower mantle (between 600 and 2900 km in depth)'.",
+        "confidence": 0.8,
+        "extra_info": {
+          "K0_source_reference": "[2]",
+          "Kp_source_reference": "[16]",
+          "lower_mantle_framing": "Paper explicitly frames alkaline earth oxides as major constituents of earth's lower mantle (600-2900 km depth)",
+          "notes": "No V0 value is reported numerically; EOS expressed in terms of compression V/V0. Experimental comparison includes Speziale et al. [19] single-crystal Brillouin scattering to 25.2 GPa and powder X-ray diffraction to 65.2 GPa."
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

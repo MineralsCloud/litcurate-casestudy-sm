@@ -1,0 +1,24 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1103_physrevb.92.085142",
+  "extracted_at": "2026-11-15T06:27:33.369959Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1103/physrevb.92.085142",
+    "title": "Metal-insulator transition and local-moment collapse in FeO under pressure",
+    "year": 2015,
+    "source_type": "journal",
+    "authors": [
+      "I. Leonov"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Physical Review B"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

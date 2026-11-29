@@ -1,0 +1,25 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1103_physrevb.90.140102",
+  "extracted_at": "2026-11-15T06:01:40.465714Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1103/physrevb.90.140102",
+    "title": "Prediction of a potential high-pressure structure of FeSiO3",
+    "year": 2014,
+    "source_type": "journal",
+    "authors": [
+      "R. E. Cohen",
+      "Yangzheng Lin"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Physical Review B"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

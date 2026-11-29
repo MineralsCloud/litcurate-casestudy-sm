@@ -1,0 +1,2146 @@
+{
+  "extractions": [
+    {
+      "paper_id": "10.1088_0256-307x_23_8_101",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1088_0256-307x_23_8_101/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1088_0256-307x_23_8_101/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.113",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.4131_jshpreview.7.113/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1029_2000jb900457",
+      "status": "failed",
+      "error": "Extraction for eos_reported failed validation: 'eos_entries' is a required property; Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)",
+      "failure_artifact": "artifacts/extraction_failures/10.1029_2000jb900457/paper.json"
+    },
+    {
+      "paper_id": "10.4294_jpe1952.38.19",
+      "status": "skipped",
+      "reason": "Mentions pressure derivatives of elastic constants for MgO but no explicit K0, K0', or V0 values.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2183_pjab.76.103",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2183_pjab.76.103/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.2183_pjab.76.103/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.5940_jcrsj.35.190",
+      "status": "skipped",
+      "reason": "Mentions elastic data and bulk modulus (K0) for MgSiO3 but does not explicitly tabulate V0 or K0' for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1007_s00339-013-7577-7",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1007_s00339-013-7577-7/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1029_95gl01086",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1029_95gl01086/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1029_95gl01086/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.02.004",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1016_j.pepi.2018.02.004/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1016_j.pepi.2018.02.004/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1088_0953-8984_17_11_006",
+      "status": "skipped",
+      "reason": "Reports K0=167 GPa for SmNiO3, but SmNiO3 is not a target lower-mantle mineral; no K0' or V0 provided.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.3390_e15104300",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.3390_e15104300/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.3390_e15104300/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.2001.00437.x",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1046_j.1365-246x.2001.00437.x/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1046_j.1365-246x.2001.00437.x/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.2465_minerj.17.290",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2465_minerj.17.290/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.2465_minerj.17.290/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1088_0953-8984_15_10_313",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle minerals in the excerpt.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.15407_mfint.47.06.0601",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.15407_mfint.47.06.0601/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.15407_mfint.47.06.0601/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.2465_gkk1952.21.69",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2465_jmps.99.72",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2465_jmps.99.72/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.4131_jshpreview.12.120",
+      "status": "failed",
+      "error": "Extraction for eos_reported failed validation: 'measured' is not one of ['fitted', 'fixed', 'assumed', 'unknown']",
+      "failure_artifact": "artifacts/extraction_failures/10.4131_jshpreview.12.120/paper.json"
+    },
+    {
+      "paper_id": "10.1103_physrevb.90.140102",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1103_physrevb.90.140102/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1103_physrevb.90.140102/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1093_gji_ggv223",
+      "status": "skipped",
+      "reason": "Focuses on MgO and thermal EOS, not lower-mantle phases; no relevant numeric parameters listed.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2465_gkk1952.22.195",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2465_gkk1952.22.195/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.2465_gkk1952.22.195/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1029_97gl53196",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4131_jshpreview.20.262",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.4131_jshpreview.20.262/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.4131_jshpreview.20.262/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.2465_jmps.97.13",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2465_jmps.97.13/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.2465_jmps.97.13/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1002_2015gl064400",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1002_2015gl064400/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1002_2015gl064400/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.1975.tb06463.x",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1111_j.1365-246x.1975.tb06463.x/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1111_j.1365-246x.1975.tb06463.x/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.3389_fchem.2023.1258389",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.3389_fchem.2023.1258389/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.3389_fchem.2023.1258389/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1063_1.3662491",
+      "status": "failed",
+      "error": "Extraction for eos_reported failed validation: 'eos_entries' is a required property; Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)",
+      "failure_artifact": "artifacts/extraction_failures/10.1063_1.3662491/paper.json"
+    },
+    {
+      "paper_id": "10.2465_gkk.180109",
+      "status": "skipped",
+      "reason": "llm returned no usable decision (truncated=False)",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_srep22652",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1038_srep22652/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1038_srep22652/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.3390_min7100183",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.3390_min7100183/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.3390_min7100183/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1103_physrevb.109.094101",
+      "status": "skipped",
+      "reason": "No explicit numeric V0, K0, or K0' values for bridgmanite or related phases are listed in the excerpt.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.12693_aphyspola.140.131",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.12693_aphyspola.140.131/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.12693_aphyspola.140.131/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1103_3vgz-fnth",
+      "status": "skipped",
+      "reason": "No numeric V0, K0, or K0' values listed in text or tables.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.3390_cryst14100837",
+      "status": "skipped",
+      "reason": "Focuses on thermodynamic properties (e.g., heat capacity) rather than static EOS parameters (V0, K0, K') for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4131_jshpreview.21.272",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.4131_jshpreview.21.272/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.4131_jshpreview.21.272/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.72",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.4131_jshpreview.7.72/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.4131_jshpreview.7.72/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1029_2018gl077764",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1007_s00269-022-01217-2",
+      "status": "skipped",
+      "reason": "No numeric V0/K0/K' for LM phases; studies magnetite-magnesioferrite spinels (not LM phases).",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2009.04142.x",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases explicitly listed or tabulated.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.2000.00253.x",
+      "status": "skipped",
+      "reason": "Discusses K' theory but lacks numeric V0/K0/K' values for LM phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.107.224109",
+      "status": "skipped",
+      "reason": "EOS models (Vinet, Birch-Murnaghan) are mentioned, but no explicit numeric V0, K0, or K0' values are shown in the excerpt.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.5194_ejm-37-773-2025",
+      "status": "failed",
+      "error": "Extraction for eos_reported failed validation: 'eos_entries' is a required property; Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)",
+      "failure_artifact": "artifacts/extraction_failures/10.5194_ejm-37-773-2025/paper.json"
+    },
+    {
+      "paper_id": "10.1002_2016gl069332",
+      "status": "skipped",
+      "reason": "No explicit numeric V0/K0/K' values for lower-mantle phases in the excerpt.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_s41598-017-05523-6",
+      "status": "skipped",
+      "reason": "Discusses thermal conductivity, not EOS parameters (V0, K0, K0') for LM phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.3390_min11030322",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.3390_min11030322/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.3390_min11030322/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1007_s00269-022-01189-3",
+      "status": "skipped",
+      "reason": "No numeric V0/K0/K' for LM phases like bridgmanite or ferropericlase; focuses on SiC/Mg2Si.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2005.02642.x",
+      "status": "skipped",
+      "reason": "No numeric V0/K0/K0' for LM phases in the provided excerpt.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.1998.00560.x",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1046_j.1365-246x.1998.00560.x/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1046_j.1365-246x.1998.00560.x/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1103_physrevlett.106.118501",
+      "status": "skipped",
+      "reason": "Discusses spin-state crossover, not numeric static EOS parameters for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physreve.103.013203",
+      "status": "skipped",
+      "reason": "Focus on warm dense matter and dynamic conditions, not static EOS parameters (V0, K0, K0') for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1093_gji_ggab394",
+      "status": "skipped",
+      "reason": "No numeric V0/K0/K0' values for lower-mantle phases explicitly listed or tabulated.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.17485_ijst_v16i12.2507",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.17485_ijst_v16i12.2507/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2004.02549.x",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1111_j.1365-246x.2004.02549.x/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1111_j.1365-246x.2004.02549.x/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1002_2014gl062888",
+      "status": "failed",
+      "error": "Extraction for eos_reported failed validation: 'eos_entries' is a required property; Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)",
+      "failure_artifact": "artifacts/extraction_failures/10.1002_2014gl062888/paper.json"
+    },
+    {
+      "paper_id": "10.1103_physrevb.101.024107",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') explicitly mentioned or tabulated in excerpt.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.63.224115",
+      "status": "skipped",
+      "reason": "Focuses on general EOS forms and parameters for simple metals, not lower-mantle phases like bridgmanite or perovskite.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2007.03454.x",
+      "status": "skipped",
+      "reason": "No numeric V0/K0/K0' values for LM phases in the excerpt, only references to μ’0 (shear modulus derivative).",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.103.104108",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1103_physrevb.103.104108/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1103_physrevb.103.104108/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1063_1.5126624",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1063_1.5126624/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.2465_jmps.101.95",
+      "status": "skipped",
+      "reason": "Focuses on elastic properties and phase transitions, but no numeric EOS parameters for specified minerals.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1098_rsta.2022.0331",
+      "status": "skipped",
+      "reason": "Provides K0 and dK0/dP for boron carbide, but it is unrelated to specified lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2465_jmps.060316",
+      "status": "skipped",
+      "reason": "Only bulk modulus K_T (184 GPa) reported, without V0 or K0' for ringwoodite, and no explicit tabulation of EOS parameters for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.064101",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for CaSiO3 perovskite reported in excerpt.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4131_jshpreview.3.264",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.4131_jshpreview.3.264/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.4131_jshpreview.21.221",
+      "status": "skipped",
+      "reason": "llm returned no usable decision (truncated=False)",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1295_koron.52.97",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters for lower-mantle minerals; focus on polymer p-v-T coefficients",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4131_jshpreview.14.173",
+      "status": "skipped",
+      "reason": "llm returned no usable decision (truncated=False)",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevlett.101.185502",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1103_physrevlett.101.185502/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1103_physrevlett.101.185502/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.12693_aphyspola.115.709",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.12693_aphyspola.115.709/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.12693_aphyspola.115.709/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1038_srep17188",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1038_srep17188/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1038_srep17188/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1029_2019gl085476",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2009.04338.x",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases explicitly listed or tabulated.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1029_2019gl085889",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0/K0/K') for lower-mantle phases explicitly mentioned or tabulated.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.5940_jcrsj.43.84",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') explicitly listed for lower-mantle phases despite elastic moduli tables.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4294_jpe1952.43.457",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases explicitly listed or tabulated.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1093_gji_ggac180",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1093_gji_ggac180/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1093_gji_ggac180/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.2465_jmps.97.144",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2465_jmps.97.144/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.2465_jmps.97.144/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.4236_jmp.2012.312238",
+      "status": "skipped",
+      "reason": "Reports K0 for SrMoO3 perovskite (not a relevant lower-mantle phase like bridgmanite or ferropericlase).",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevmaterials.5.113602",
+      "status": "skipped",
+      "reason": "Focuses on phase transitions and decomposition, not static EOS parameters (V0, K0, K0').",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1093_gji_ggad295",
+      "status": "skipped",
+      "reason": "Discusses phase transition pressures (e.g., 90.5 GPa, 124 GPa) but no numeric V0/K0/K0' values for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.119",
+      "status": "skipped",
+      "reason": "Focuses on phase transitions, not static EOS parameters for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_s41467-021-21170-y",
+      "status": "skipped",
+      "reason": "No static EOS parameters (V0, K0, K0') listed; data focuses on dynamic compression and density measurements, not static equations of state.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4131_jshpreview.1.177",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2465_jmps.061103",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1002_2014jb011397",
+      "status": "skipped",
+      "reason": "Focuses on OH content in perovskite, not EOS parameters like V0/K0/K' for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4131_jshpreview.23.103",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1360_csb1999-44-15-1662",
+      "status": "skipped",
+      "reason": "No numeric V0, K0, or K0' parameters reported for lower-mantle phases; only empirical velocity-pressure relations and Birch law references.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.48175_ijarsct-7118",
+      "status": "skipped",
+      "reason": "No specific numeric V0/K0/K' values for lower-mantle phases are provided; focuses on theoretical relationships without tabulated EOS parameters.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_srep34771",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.102.184309",
+      "status": "skipped",
+      "reason": "No numeric V0, K0, or K0' parameters are explicitly listed in the excerpt for MgO.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_srep37896",
+      "status": "skipped",
+      "reason": "Describes structural transitions and lattice parameters but lacks numeric static EOS parameters (V0, K0, K0') for targeted lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1093_nsr_nwaa270",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2138_am-2021-7685ccby",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2138_am-2021-7685ccby/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1186_s40645-016-0089-2",
+      "status": "skipped",
+      "reason": "No explicit numeric V0, K0, or K0' values for bridgmanite or related phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.3390_min12080922",
+      "status": "skipped",
+      "reason": "Focuses on phase D (not a target lower-mantle phase) and lacks explicit numeric V0/K0/K' values in the provided excerpt.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1007_s00269-016-0869-7",
+      "status": "skipped",
+      "reason": "Focuses on phase boundaries, not EOS parameters for specified lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevlett.104.208501",
+      "status": "skipped",
+      "reason": "Focuses on thermal conductivity, not static EOS parameters for lower-mantle minerals.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2138_am-2023-9208",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2138_am-2023-9208/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.7498_aps.73.20240477",
+      "status": "skipped",
+      "reason": "EOS parameters (B0=23.4 GPa, B0'=4.9) reported, but for DAP-2 (an explosive material), not lower-mantle phases like bridgmanite/perovskite/post-perovskite.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.82.134101",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1103_physrevb.82.134101/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.5185_amlett.2013.fdm.02",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.5185_amlett.2013.fdm.02/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1029_2005gl022802",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1029_2005gl022802/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1029_2005gl022802/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.4131_jshpreview.12.112",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.166",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.4131_jshpreview.7.166/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.4131_jshpreview.7.166/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.2963_jjtp.5.269",
+      "status": "skipped",
+      "reason": "EOS parameters relate to organic mixtures, not lower-mantle phases like perovskite or bridgmanite.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4131_jshpreview.14.265",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.72.014114",
+      "status": "skipped",
+      "reason": "Mentions bulk modulus (K0) but does not provide explicit numeric values for V0, K0, or K0' for MgO or related deep-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4131_jshpreview.30.140",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2465_gkk.150104",
+      "status": "skipped",
+      "reason": "llm returned no usable decision (truncated=False)",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1360_n072015-00363",
+      "status": "skipped",
+      "reason": "llm returned no usable decision (truncated=False)",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_srep15534",
+      "status": "skipped",
+      "reason": "Phase H (MgSiO4H2) is not a target deep-mantle phase (e.g., bridgmanite, ferropericlase), and its parameters are not explicitly listed for LM phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_s41598-021-91180-9",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1038_s41598-021-91180-9/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1038_s41598-021-91180-9/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1029_2006gl025736",
+      "status": "skipped",
+      "reason": "No static EOS parameters (V0, K0, K0') for lower-mantle phases are mentioned or tabulated.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1063_5.0017555",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1063_5.0017555/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.3390_ceramics7030078",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.3390_ma14051258",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.91.020101",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.3390_min9090562",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0/K0/K') for lower-mantle phases; focuses on EoS limitations.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1016_j.epsl.2021.116973",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1186_s40645-020-00333-3",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1186_s40645-020-00333-3/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1186_s40645-020-00333-3/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1038_srep33337",
+      "status": "skipped",
+      "reason": "Provides elastic moduli (K_S, G) and velocities but no V0, K0, or K0' parameters for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1007_s00269-015-0762-9",
+      "status": "skipped",
+      "reason": "No explicit numeric V0, K0, or K0' parameters for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1088_2516-1075_ac522b",
+      "status": "skipped",
+      "reason": "Discusses ferropericlase but does not explicitly list V0, K0, or K0' values in the excerpt.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_s41598-020-63202-5",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1038_s41598-020-63202-5/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.26565_2312-4334-2023-2-23",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2465_jmps.230422",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2465_jmps.230422/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.2465_jmps.230422/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.61326_actanatsci.v5i1.1",
+      "status": "skipped",
+      "reason": "EOS parameters (K0, K0') reported for synthetic perovskite-like framework [(C3H7)4N][Mn(N(CN)2)3], not for target lower-mantle minerals (e.g., bridgmanite, ferropericlase).",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1016_j.crte.2018.06.012",
+      "status": "skipped",
+      "reason": "No numeric V0, K0, or K0' values explicitly listed for lower-mantle phases in the excerpt.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevlett.129.025701",
+      "status": "skipped",
+      "reason": "No numeric V0, K0, or K0' parameters explicitly listed for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2465_jmps.150417",
+      "status": "skipped",
+      "reason": "EOS parameters (K0') discussed for K2CO3, not relevant lower-mantle phases like bridgmanite or perovskite.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.3390_min9100614",
+      "status": "skipped",
+      "reason": "Discusses phase transitions but lacks numeric static EOS parameters (V0/K0/K') for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2465_gkk1952.23.105",
+      "status": "skipped",
+      "reason": "No numeric V0, K0, or K0' parameters for lower-mantle phases explicitly mentioned or tabulated.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.12693_aphyspola.91.659",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.5026_jgeography.109.6_859",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1063_1.3380848",
+      "status": "skipped",
+      "reason": "EOS parameters reported for MgWO4/ZnWO4, not lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1126_science.1198429",
+      "status": "skipped",
+      "reason": "Elastic moduli (C11, C44, C12) measured, but not standard static EOS parameters (V0, K0, K0') for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_s41467-018-07265-z",
+      "status": "skipped",
+      "reason": "EOS parameters (V0, K0, K') are for silica polymorphs, not specified lower-mantle phases (e.g., bridgmanite, ferropericlase).",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2465_gkk.190107",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2465_gkk.190107/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1007_s00269-019-01024-2",
+      "status": "skipped",
+      "reason": "Provides K0 and K0' but for kyanite, not a specified lower-mantle phase.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_srep18347",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_ncomms15735",
+      "status": "skipped",
+      "reason": "Focuses on melting curves and temperatures, not static EOS parameters (V0, K0, K0') for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.98.054102",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4131_jshpreview.3.19",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.3390_cryst13081258",
+      "status": "skipped",
+      "reason": "Jamesonite parameters (V0, K0, K') are present, but the mineral is not a lower-mantle phase of interest (e.g., bridgmanite, ferropericlase).",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2465_gkk1952.26.15",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1063_1.4926887",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters for target phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.3724_j.issn.1007-2802.20240130",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2465_gkk1952.27.11",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2465_gkk1952.27.11/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.2465_gkk1952.27.11/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1295_koron.59.101",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4294_zisin1948.44.supplement_183",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.4294_zisin1948.44.supplement_183/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.5194_nhess-12-1841-2012",
+      "status": "skipped",
+      "reason": "Focuses on diffusion in MgO, not lower-mantle EOS parameters (no V0/K0/K0' for target phases).",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4131_jshpreview.18.351",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.92.085142",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1103_physrevb.92.085142/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1103_physrevb.92.085142/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.3390_min9120762",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.3390_min9120762/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.3390_min9120762/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.2138_am-2022-8546",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2138_am-2022-8546/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.2138_am-2022-8546/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.2138_am-2022-8559",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.2138_am-2022-8559/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.2138_am-2022-8559/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.094113",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for MgO explicitly listed in excerpt.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_s43246-025-00792-5",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1038_s43246-025-00792-5/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1038_s43246-025-00792-5/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.4131_jshpreview.30.102",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_s41467-021-22185-1",
+      "status": "skipped",
+      "reason": "No explicit numeric static EOS parameters (V0, K0, K0') provided; discusses elastic properties but not EOS parameters for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1295_koron.58.56",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1029_2017jb015349",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1002_2017gl076536",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.102.104112",
+      "status": "skipped",
+      "reason": "No numeric V0, K0, or K0' values listed in text or tables, only relative volume changes (ΔV0) mentioned.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1029_2020jb020337",
+      "status": "skipped",
+      "reason": "Focuses on shock-compression phases and amorphization without reporting numeric V0/K0/K' values for bridgmanite or related phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.107.184112",
+      "status": "skipped",
+      "reason": "No numeric V0, K0, or K0' values are listed for lower-mantle phases; focuses on phase transitions and enthalpy/entropy changes.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2138_am-2019-6913",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases are explicitly tabulated or mentioned.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_s41467-021-26115-z",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') listed; focuses on seismic and elastic effects of spin crossover, not static compression data.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.184103",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.84.134417",
+      "status": "skipped",
+      "reason": "No numeric V0, K0, or K0' values listed for FeO or related phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2138_am-2020-7309",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4401_ag-8397",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.4401_ag-8397/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.4401_ag-8397/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1140_epjp_s13360-022-03211-7",
+      "status": "skipped",
+      "reason": "No numeric V0, K0, or K0' parameters for lower-mantle phases listed.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.106.054103",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1103_physrevb.106.054103/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1103_physrevb.106.054103/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1360_n072017-00111",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1360_n072017-00111/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "status": "skipped",
+          "reason": "prior schema eos_reported empty"
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1038_s41467-022-30100-5",
+      "status": "skipped",
+      "reason": "No numeric EOS parameters (V0, K0, K0') for LM phases are explicitly mentioned or tabulated.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.2183_pjab.68.161",
+      "status": "skipped",
+      "reason": "only 0 signal hit(s); need 1",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.4401_ag-5107",
+      "status": "skipped",
+      "reason": "Focuses on theoretical EOS modeling without specific numeric parameters for lower-mantle minerals like bridgmanite or perovskite.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1002_2017gl073294",
+      "status": "skipped",
+      "reason": "Discusses geotherms but lacks numeric static EOS parameters for targeted phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.90.195205",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases are provided or tabulated.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1093_gji_ggu045",
+      "status": "skipped",
+      "reason": "No explicit numeric V0, K0, or K0' for lower-mantle phases listed; only K80 and density trends provided.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.3390_min9110650",
+      "status": "skipped",
+      "reason": "No numeric static EOS parameters (V0, K0, K0') for lower-mantle phases reported.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1103_physrevb.103.054401",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1103_physrevb.103.054401/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1103_physrevb.103.054401/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1103_physrevb.84.245129",
+      "status": "skipped",
+      "reason": "Focuses on computational methods, not numeric static EOS parameters for specified phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1029_2020jb020783",
+      "status": "skipped",
+      "reason": "Discusses redox effects on bridgmanite mineralogy but provides no numeric static EOS parameters (V0/K0/K') for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.12.005",
+      "status": "skipped",
+      "reason": "Focuses on viscosity modeling, not static EOS parameters like V0, K0, or K0' for lower-mantle phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1002_2015jb012123",
+      "status": "success",
+      "schemas": [
+        {
+          "schema": "eos_reported",
+          "path": "artifacts/extractions/10.1002_2015jb012123/eos_reported.json",
+          "schema_version": "2.1",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        },
+        {
+          "schema": "source",
+          "path": "artifacts/extractions/10.1002_2015jb012123/source.json",
+          "schema_version": "Source",
+          "validation": {
+            "valid": true,
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "paper_id": "10.1038_s41561-025-01725-0",
+      "status": "skipped",
+      "reason": "Focuses on geochemical implications and thermodynamic modeling without numeric EOS parameters for LM phases.",
+      "schemas": []
+    },
+    {
+      "paper_id": "10.1038_s41598-021-00403-6",
+      "status": "skipped",
+      "reason": " No numeric V0/K0/K0' parameters reported for bridgmanite or related phases.",
+      "schemas": []
+    }
+  ]
+}

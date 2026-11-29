@@ -1,0 +1,45 @@
+{
+  "paper_id": "10.1002_2014gl062888",
+  "schema": "eos_reported",
+  "error": "Extraction for eos_reported failed validation: 'eos_entries' is a required property; Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)",
+  "validation_errors": [
+    "'eos_entries' is a required property",
+    "Additional properties are not allowed ('K0', 'K0_determination', 'K0_name', 'K0_type', 'K0_unit', 'Kp', 'Kp_determination', 'Kp_name', 'P_ref', 'P_ref_unit', 'T_ref', 'T_ref_unit', 'V0', 'V0_basis', 'V0_determination', 'V0_name', 'V0_unit', 'composition', 'confidence', 'eos_model', 'evidence', 'extra_info', 'method', 'origin', 'phase', 'sample', 'structure' were unexpected)"
+  ],
+  "payload": {
+    "phase": "bridgmanite",
+    "composition": "MgSiO3 (x=0)",
+    "structure": "perovskite",
+    "sample": "single crystal (computational), Table 1 'This study'",
+    "eos_model": "unknown",
+    "method": "first-principles LDA calculation",
+    "V0": 163.2,
+    "V0_unit": "Å³",
+    "V0_name": "V",
+    "V0_basis": "unit_cell",
+    "V0_determination": "fitted",
+    "K0": 245.5,
+    "K0_unit": "GPa",
+    "K0_name": "KS",
+    "K0_type": "adiabatic",
+    "K0_determination": "fitted",
+    "Kp": 3.96,
+    "Kp_name": "K′",
+    "Kp_determination": "fitted",
+    "T_ref": 300,
+    "T_ref_unit": "K",
+    "P_ref": 0,
+    "P_ref_unit": "GPa",
+    "origin": "this_study",
+    "evidence": "Table 1: '163.2 | 0 | 10.72 | 6.42 | 245.5 | 168.2 | 3.96 | 1.79 | This study, single crystal/LDA'; 'Table 1 compares calculated elastic properties at zero pressure and 300 K'",
+    "confidence": 0.95,
+    "extra_info": {
+      "G0_GPa": 168.2,
+      "Gp": 1.79,
+      "VP_km_s": 10.72,
+      "VS_km_s": 6.42
+    }
+  },
+  "raw_response_preview": "```json\n{\n  \"eos_entries\": [\n    {\n      \"phase\": \"bridgmanite\",\n      \"composition\": \"MgSiO3 (x=0)\",\n      \"structure\": \"perovskite\",\n      \"sample\": \"single crystal (computational), Table 1 'This study'\",\n      \"eos_model\": \"unknown\",\n      \"method\": \"first-principles LDA calculation\",\n      \"V0\": 163.2,\n      \"V0_unit\": \"Å³\",\n      \"V0_name\": \"V\",\n      \"V0_basis\": \"unit_cell\",\n      \"V0_determination\": \"fitted\",\n      \"K0\": 245.5,\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"KS\",\n      \"K0_type\": \"adiabatic\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": 3.96,\n      \"Kp_name\": \"K′\",\n      \"Kp_determination\": \"fitted\",\n      \"T_ref\": 300,\n      \"T_ref_unit\": \"K\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"this_study\",\n      \"evidence\": \"Table 1: '163.2 | 0 | 10.72 | 6.42 | 245.5 | 168.2 | 3.96 | 1.79 | This study, single crystal/LDA'; 'Table 1 compares calculated elastic properties at zero pressure and 300 K'\",\n      \"confidence\": 0.95,\n      \"extra_info\": {\n        \"G0_GPa\": 168.2,\n        \"Gp\": 1.79,\n        \"VP_km_s\": 10.72,\n        \"VS_km_s\": 6.42\n      }\n    },\n    {\n      \"phase\": \"bridgmanite\",\n      \"composition\": \"(Mg0.95Fe0.05)SiO3 (x=0.05)\",\n      \"structure\": \"perovskite\",\n      \"sample\": \"single crystal (computational), Low QS state, Table 1 'This study'\",\n      \"eos_model\": \"unknown\",\n      \"method\": \"first-principles LDA+U calculation\",\n      \"V0\": 163.3,\n      \"V0_unit\": \"Å³\",\n      \"V0_name\": \"V\",\n      \"V0_basis\": \"unit_cell\",\n      \"V0_determination\": \"fitted\",\n      \"K0\": 245.8,\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"KS\",\n      \"K0_type\": \"adiabatic\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": 4.03,\n      \"Kp_name\": \"K′\",\n      \"Kp_determination\": \"fitted\",\n      \"T_ref\": 300,\n      \"T_ref_unit\": \"K\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"this_study\",\n      \"evidence\": \"Table 1: '163.3 | 0.05 | 10.63 | 6.34 | 245.8 | 167.02 | 4.03 | 1.79 | This study, single crystal/LDA+U (Low QS)'\",\n      \"confidence\": 0.95,\n      \"extra_info\": {\n        \"G0_GPa\": 167.02,\n        \"Gp\": 1.79,\n        \"VP_km_s\": 10.63,\n        \"VS_km_s\": 6.34\n      }\n    },\n    {\n      \"phase\": \"bridgmanite\",\n      \"composition\": \"(Mg0.875Fe0.125)SiO3 (x=0.125)\",\n      \"structure\": \"perovskite\",\n      \"sample\": \"Low-QS state, Table 2, 300 K\",\n      \"eos_model\": \"3rd-order Birch-Murnaghan\",\n      \"method\": \"first-principles LDA+U calculation, QHA-based EOS fit\",\n      \"V0\": 163.81,\n      \"V0_unit\": \"Å³\",\n      \"V0_name\": \"V\",\n      \"V0_basis\": \"unit_cell\",\n      \"V0_determination\": \"fitted\",\n      \"K0\": 247.16,\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"KT\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": 4.05,\n      \"Kp_name\": \"K′\",\n      \"Kp_determination\": \"fitted\",\n      \"T_ref\": 300,\n      \"T_ref_unit\": \"K\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"this_study\",\n      \"evidence\": \"Table 2: 'Low-QS | 163.81 | 247.16 | 4.05' at 300K; 'The 3rd-order Birch-Murnaghan equation of state was used to fit these combined results.'\",\n      \"confidence\": 0.95\n    },\n    {\n      \"phase\": \"bridgmanite\",\n      \"composition\": \"(Mg0.875Fe0.125)SiO3 (x=0.125)\",\n      \"structure\": \"perovskite\",\n      \"sample\": \"Low-QS state, Table 2, 700 K\",\n      \"eos_model\": \"3rd-order Birch-Murnaghan\",\n      \"method\": \"first-principles LDA+U calculation, QHA-based EOS fit\",\n      \"V0\": 165.62,\n      \"V0_unit\": \"Å³\",\n      \"V0_name\": \"V\",\n      \"V0_basis\": \"unit_cell\",\n      \"V0_determination\": \"fitted\",\n      \"K0\": 234.05,\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"KT\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": 4.12,\n      \"Kp_name\": \"K′\",\n      \"Kp_determination\": \"fitted\",\n      \"T_ref\": 700,\n      \"T_ref_unit\": \"K\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"this_study\",\n      \"evidence\": \"Table 2: 'Low-QS | ... 700K: 165.62 | 234.05 | 4.12'\",\n      \"confidence\": 0.95\n    },\n    {\n      \"phase\": \"bridgmanite\",\n  ",
+  "raw_response_chars": 22816
+}

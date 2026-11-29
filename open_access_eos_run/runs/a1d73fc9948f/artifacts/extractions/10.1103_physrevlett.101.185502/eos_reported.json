@@ -1,0 +1,144 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.1103_physrevlett.101.185502",
+  "extracted_at": "2026-11-15T06:21:19.708475Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "wüstite (B1 FeO)",
+        "composition": "FeO (stoichiometric)",
+        "structure": "B1 (NaCl-type), type-II AFM, assumed cubic",
+        "sample": "DMC calculation, this work",
+        "eos_model": "Murnaghan",
+        "method": "fixed-node diffusion Monte Carlo (DMC), static compression at T = 0",
+        "K0": "170(10)",
+        "K0_unit": "GPa",
+        "K0_name": "K_0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": "5.3(7)",
+        "Kp_name": "K_0' = (dK_0/dP)_T",
+        "Kp_determination": "fitted",
+        "T_ref": 0,
+        "T_ref_unit": "K",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "this_study",
+        "evidence": "The DMC energy as a function of volume, together with fitted Murnaghan equation of state, is presented in Fig. 2. TABLE I: Equilibrium lattice constant a0, bulk modulus K0 and its derivative K0' = (dK0/dP)_T calculated in this work (DMC and PBE0_20)... DMC: a0 = 4.324(6) Å, K0 = 170(10) GPa, K0' = 5.3(7).",
+        "confidence": 0.95,
+        "extra_info": {
+          "a0_lattice_constant": "4.324(6) Å",
+          "note": "No zero-pressure volume V0 is tabulated; only the equilibrium lattice constant a0 is given. Cohesion energy E_coh = 9.66 ± 0.04 eV/FeO; electronic gap 2.8 ± 0.3 eV. FeO is framed as a constituent of the deep Earth's interior (Fe endmember of (Mg,Fe)O)."
+        }
+      },
+      {
+        "phase": "wüstite (B1 FeO)",
+        "composition": "FeO (stoichiometric)",
+        "structure": "B1 (NaCl-type), type-II AFM",
+        "sample": "PBE0_20 hybrid DFT calculation, this work",
+        "eos_model": "Murnaghan",
+        "method": "hybrid DFT (PBE0 with 20% exact exchange), static calculation",
+        "K0": 182,
+        "K0_unit": "GPa",
+        "K0_name": "K_0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 3.7,
+        "Kp_name": "K_0' = (dK_0/dP)_T",
+        "Kp_determination": "fitted",
+        "T_ref": 0,
+        "T_ref_unit": "K",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "this_study",
+        "evidence": "TABLE I: Equilibrium lattice constant a0, bulk modulus K0 and its derivative K0' = (dK0/dP)_T calculated in this work (DMC and PBE0_20)... PBE0_20: a0 = 4.328 Å, K0 = 182 GPa, K0' = 3.7.",
+        "confidence": 0.9,
+        "extra_info": {
+          "a0_lattice_constant": "4.328 Å",
+          "note": "PBE0_20 = PBE0 hybrid functional with mixing weight a = 0.2 (20% exact exchange); used to construct the DMC guiding wave function."
+        }
+      },
+      {
+        "phase": "wüstite (B1 FeO)",
+        "composition": "FeO",
+        "structure": "B1 (NaCl-type)",
+        "sample": "GGA calculation, literature (Ref. 3)",
+        "eos_model": "unknown",
+        "method": "DFT-GGA calculation",
+        "K0": 180,
+        "K0_unit": "GPa",
+        "K0_name": "K_0",
+        "K0_type": "isothermal",
+        "K0_determination": "unknown",
+        "Kp": 3.6,
+        "Kp_name": "K_0' = (dK_0/dP)_T",
+        "Kp_determination": "unknown",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "cited",
+        "evidence": "TABLE I ... GGA [3]: a0 = 4.28 Å, K0 = 180 GPa, K0' = 3.6.",
+        "confidence": 0.85,
+        "extra_info": {
+          "a0_lattice_constant": "4.28 Å",
+          "reference": "Z. Fang, et al., Phys. Rev. B 59, 762 (1999)"
+        }
+      },
+      {
+        "phase": "wüstite (B1 FeO)",
+        "composition": "FeO",
+        "structure": "B1 (NaCl-type)",
+        "sample": "LDA calculation, literature (Ref. 5)",
+        "eos_model": "unknown",
+        "method": "DFT-LDA calculation",
+        "K0": 173,
+        "K0_unit": "GPa",
+        "K0_name": "K_0",
+        "K0_type": "isothermal",
+        "K0_determination": "unknown",
+        "Kp": 4.2,
+        "Kp_name": "K_0' = (dK_0/dP)_T",
+        "Kp_determination": "unknown",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "cited",
+        "evidence": "TABLE I ... LDA [5]: a0 = 4.136 Å, K0 = 173 GPa, K0' = 4.2.",
+        "confidence": 0.85,
+        "extra_info": {
+          "a0_lattice_constant": "4.136 Å",
+          "reference": "D. G. Isaak, et al., Phys. Rev. B 47, 7720 (1993)"
+        }
+      },
+      {
+        "phase": "wüstite (B1 FeO)",
+        "composition": "FeO (non-stoichiometric; a0 extrapolated to stoichiometric FeO)",
+        "structure": "B1 (NaCl-type)",
+        "sample": "experiment, literature (Refs. 23, 24)",
+        "eos_model": "unknown",
+        "method": "experiment (elastic-wave measurements for K0 and K0', Ref. 24)",
+        "K0": 152.3,
+        "K0_unit": "GPa",
+        "K0_name": "K_0",
+        "K0_type": "unknown",
+        "K0_determination": "measured",
+        "Kp": 4.92,
+        "Kp_name": "K_0' = (dK_0/dP)_T",
+        "Kp_determination": "unknown",
+        "origin": "cited",
+        "evidence": "TABLE I ... experiment: a0 = 4.334 [23], K0 = 152.3 [24], K0' = 4.92 [24]. The experimental lattice constant is extrapolated to the stoichiometric FeO, whereas the values of K0 and K0' are not. The extrapolated value of bulk modulus K0 is estimated around 180 GPa [23, 24].",
+        "confidence": 0.85,
+        "extra_info": {
+          "a0_lattice_constant": "4.334 Å [23]",
+          "K0_extrapolated_to_stoichiometry": "around 180 GPa [23, 24]",
+          "references": "C. A. McCammon et al., Phys. Chem. Minerals 10, 106 (1984) [23]; I. Jackson, et al., J. Geophys. Res. 95, 21671 (1990) [24]"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "notes": "Reported phase strings grouped under the phase name used in the table. Strings under not_mapped are left as Unspecified.",
+  "phases": {
+    "Bridgmanite": {
+      "aliases": [
+        "bridgmanite (MgSiO3 perovskite)",
+        "bridgmanite",
+        "perovskite (bridgmanite)",
+        "MgSiO3 perovskite (bridgmanite)",
+        "bridgmanite ((Mg,Fe)SiO3 perovskite)",
+        "bridgmanite (Pv)",
+        "perovskite",
+        "perovskite (MgSiO3 perovskite / bridgmanite)",
+        "perovskite (pv)",
+        "perovskite (Al-bearing MgSiO3 perovskite / bridgmanite)",
+        "Fe-bearing bridgmanite ((Mg,Fe)SiO3 perovskite)",
+        "bridgmanite (MgSiO3 end-member)",
+        "bridgmanite (aluminous MgSiO3 perovskite)",
+        "bridgmanite (MgSiO3 perovskite, Pv)",
+        "bridgmanite (iron-bearing)",
+        "MgSiO3 perovskite (Mg-pv end-member)",
+        "MgSiO3 perovskite (hypothetical cubic)",
+        "aluminous perovskite (MgSiO3-Al2O3 solid solution)",
+        "bridgmanite (Fe,Al-bearing)",
+        "bridgmanite (Fe3+-rich)",
+        "bridgmanite (Mg-Pv, MgSiO3 perovskite)",
+        "bridgmanite (perovskite-type MgSiO3)",
+        "bridgmanite / (Mg,Fe)SiO3 perovskite",
+        "bridgmanite / MgSiO3 perovskite",
+        "perovskite (GdFeO3-type, Pbnm)",
+        "perovskite (bridgmanite, Al-bearing MgSiO3 perovskite)",
+        "silicate perovskite (bridgmanite)",
+        "(Mg,Fe)SiO3 perovskite (Fe-bearing bridgmanite)",
+        "(Mg,Fe)SiO3 perovskite (bridgmanite)",
+        "Al-bearing MgSiO3 perovskite",
+        "Fe,Al-rich silicate perovskite (bridgmanite-type)",
+        "Fe0.5Mg0.5Al0.5Si0.5O3 (LiNbO3-type, low-pressure phase of Fe,Al-rich silicate perovskite composition)",
+        "FeAlO3 end-member bridgmanite (perovskite)",
+        "Mg-Fe perovskite (bridgmanite)",
+        "Mg-perovskite (bridgmanite)",
+        "Mg-silicate perovskite (bridgmanite)",
+        "MgSi-perovskite (bridgmanite)",
+        "MgSi-perovskite (bridgmanite), Al end-member",
+        "MgSi-perovskite (bridgmanite), Fe end-member",
+        "MgSi-perovskite (bridgmanite), Na end-member",
+        "MgSiO3 perovskite (bridgmanite), high-temperature phase",
+        "aluminous MgSiO3 perovskite",
+        "bridgmanite ((Mg,Fe)SiO3 perovskite, Pv25)",
+        "bridgmanite (Fe-bridgmanite, silicate perovskite)",
+        "bridgmanite (Mg-Fe silicate perovskite)",
+        "bridgmanite (Mg-bridgmanite)",
+        "bridgmanite (MgPv)",
+        "bridgmanite (MgSiO3 perovskite end-member)",
+        "bridgmanite (MgSiO3 perovskite, Mg-Pv)",
+        "bridgmanite (MgSiO3 perovskite, hypothetical cubic phase)",
+        "bridgmanite (MgSiO3-perovskite)",
+        "bridgmanite Fe end-member (FeSiO3 perovskite)",
+        "perovskite ((Mg,Fe)SiO3 perovskite / bridgmanite)",
+        "perovskite (Pv)",
+        "perovskite (bridgmanite, Fe end-member)",
+        "silicate double perovskite (Fe3+-rich bridgmanite-related)",
+        "Al-bearing MgSiO3 perovskite (bridgmanite)",
+        "(Mg,Fe)SiO3 perovskite",
+        "bridgmanite (Al-bearing)",
+        "Fe0.5Mg0.5Al0.5Si0.5O3 (LiNbO3-type, low-pressure polymorph of Fe,Al-bridgmanite)",
+        "silicate perovskite (Fe,Al-rich bridgmanite analogue)",
+        "silicate double perovskite (Fe3+-rich bridgmanite-related phase)",
+        "FeAlO3 bridgmanite end-member",
+        "Mg-Fe perovskite",
+        "bridgmanite (fictive Fe end-member)",
+        "FeSiO3 perovskite",
+        "orthorhombic perovskite (bridgmanite)",
+        "MgSiO3 perovskite (bridgmanite, end member)"
+      ]
+    },
+    "Post-perovskite": {
+      "aliases": [
+        "post-perovskite",
+        "post-perovskite (ppv)",
+        "post-perovskite (CaIrO3-type MgSiO3)",
+        "post-perovskite (PPv)",
+        "postperovskite",
+        "post-perovskite (CaIrO3 analog)",
+        "post-perovskite (CaIrO3 analogue of MgSiO3 post-perovskite)",
+        "post-perovskite (MgSiO3-postperovskite)",
+        "post-perovskite II (PPv-II)"
+      ]
+    },
+    "Davemaoite": {
+      "aliases": [
+        "CaSiO3 perovskite (CaPv)",
+        "CaSiO3 perovskite",
+        "CaSiO3 perovskite (Ca-pv)",
+        "Ca perovskite (CaPv)",
+        "CaSiO3 perovskite (Ca-Pv)",
+        "davemaoite (CaSiO3 perovskite)",
+        "Ca-perovskite (CaSiO3 perovskite)",
+        "CaSi-perovskite (CaPv)",
+        "CaSiO3 perovskite (Ca-perovskite / Davemaoite)",
+        "CaSiO3 perovskite (CaPv, Ca-perovskite)",
+        "Ca perovskite"
+      ]
+    },
+    "Ferropericlase": {
+      "aliases": [
+        "ferropericlase",
+        "magnesiowüstite (Fe,Mg)O",
+        "ferropericlase / magnesiowustite",
+        "magnesiowüstite",
+        "magnesiowüstite (ferropericlase), low-spin",
+        "magnesiowüstite (ferropericlase)",
+        "magnesiowüstite (iron-rich (Mg,Fe)O)",
+        "magnesiowustite (ferropericlase)",
+        "magnesiowüstite / ferropericlase",
+        "periclase (magnesiowustite)",
+        "ferropericlase (high-spin)",
+        "ferropericlase (low-spin)",
+        "ferropericlase / magnesiowüstite",
+        "magnesiowustite ((Mg,Fe)O)",
+        "magnesiowustite / ferropericlase (Mw)",
+        "magnesiowüstite (Mw)",
+        "magnesiowüstite (ferropericlase), high-spin",
+        "magnesiowüstite / (Mg,Fe)O",
+        "magnesiowüstite (ferropericlase, iron-rich (Mg,Fe)O)",
+        "magnesiowuestite (ferropericlase)"
+      ]
+    },
+    "Periclase": {
+      "aliases": [
+        "periclase",
+        "periclase (MgO)",
+        "magnesiowüstite / periclase",
+        "periclase (ferropericlase Mg end-member)",
+        "periclase (high-pressure B2 polymorph)",
+        "periclase (solid)",
+        "MgO (periclase)"
+      ]
+    },
+    "Wüstite": {
+      "aliases": [
+        "wüstite",
+        "wüstite (Fe1-xO), B1 phase",
+        "wüstite (Fe_xO)",
+        "wustite",
+        "wüstite (FeO)",
+        "ferropericlase / wüstite (Fe end-member)",
+        "magnesiowüstite (Fe end-member, wüstite)",
+        "wüstite (B1-FeO)",
+        "wüstite (FeO, ferropericlase endmember)",
+        "wüstite (B1 FeO)",
+        "wüstite (FeO), AF rB1 (experimental)",
+        "wüstite (B1 FeO), high-spin phase",
+        "wüstite (B1 FeO), low-spin phase",
+        "wüstite (fictive magnesiowüstite end-member)",
+        "wüstite (FeO), AF rhombohedrally distorted B1 (rB1)"
+      ]
+    },
+    "Stishovite": {
+      "aliases": [
+        "stishovite",
+        "stishovite (SiO2)",
+        "stishovite (deep-mantle SiO2)",
+        "stishovite (hydrous Al-bearing silica)",
+        "SiO2 (stishovite)"
+      ]
+    },
+    "Post-stishovite (CaCl₂-type)": {
+      "aliases": [
+        "CaCl2-type SiO2",
+        "SiO2 CaCl2-type phase (post-stishovite)",
+        "post-stishovite (hydrous Al-bearing silica, CaCl2-type)"
+      ]
+    },
+    "Seifertite": {
+      "aliases": [
+        "seifertite"
+      ]
+    },
+    "Akimotoite": {
+      "aliases": [
+        "(Mg,Fe)SiO3 high-pressure phase ('ilmenite-like')",
+        "ilmenite (MgSiO3)",
+        "ilmenite (akimotoite)",
+        "ilmenite",
+        "FeSiO3 high-pressure phase ('ilmenite-like')",
+        "MgSiO3 (ilmenite structure)",
+        "MgSiO3 high-pressure phase ('ilmenite-like')",
+        "akimotoite (MgSiO3-ilmenite)",
+        "(Mg,Fe)SiO3 high-pressure phase",
+        "(Mg,Fe)SiO3 high-pressure phase, MgSiO3 end member",
+        "(Mg,Fe)SiO3 high-pressure phase, FeSiO3 end member",
+        "MgSiO3 ilmenite"
+      ]
+    },
+    "δ-AlOOH": {
+      "aliases": [
+        "δ-(Al,Fe)OOH",
+        "delta-(Al,Fe)OOH",
+        "phase H (pure-Al end-member, delta-AlOOH-type)"
+      ]
+    },
+    "ε-FeOOH": {
+      "aliases": []
+    },
+    "Phase H": {
+      "aliases": [
+        "phase H"
+      ]
+    },
+    "Phase D": {
+      "aliases": [
+        "phase D (Al-bearing)",
+        "Fe-bearing Al-phase D",
+        "Mg-phase D",
+        "Mg-phase D (Fe,Al-bearing)",
+        "Al-bearing Mg-phase D",
+        "phase D ((Fe, Al)-bearing)",
+        "phase D (Mg-endmember)",
+        "phase D",
+        "phase D (high-spin (Fe, Al)-bearing)",
+        "phase D (hydrous, FeAl-bearing)",
+        "phase D (hydrous, FeAl-bearing, low-spin Fe3+)",
+        "phase D (hydrous, FeAl-free)",
+        "Al-phase D (Fe-bearing)",
+        "Mg-phase D (Al-bearing)"
+      ]
+    },
+    "Superhydrous phase B": {
+      "aliases": [
+        "superhydrous phase B (Al-bearing SuB)",
+        "superhydrous phase B (SuB)",
+        "superhydrous B"
+      ]
+    },
+    "Phase Egg": {
+      "aliases": [
+        "phase egg",
+        "phase Egg (experimental)",
+        "phase Egg (hiP)",
+        "phase Egg (loP)",
+        "phase egg (HP, high-pressure structure)",
+        "phase egg (LP, low-pressure structure)",
+        "phase egg (experimental)"
+      ]
+    },
+    "NAL": {
+      "aliases": [
+        "NAL phase (new hexagonal aluminous phase)"
+      ]
+    },
+    "CF": {
+      "aliases": [
+        "CF (calcium-ferrite type)",
+        "calcium-ferrite (CF) type phase",
+        "calcium-ferrite (CF) type NaAlSiO4",
+        "calcium-ferrite (CF) type NaAlSiO4 (Fe-bearing)",
+        "calcium-ferrite (CF) type NaAlSiO4 (Fe-bearing, high-spin)",
+        "calcium-ferrite (CF) type NaAlSiO4 (Fe-bearing, low-spin)",
+        "calcium-ferrite (CaFe2O4)-type MgAl2O4"
+      ]
+    },
+    "Magnesite": {
+      "aliases": [
+        "magnesite"
+      ]
+    },
+    "Corundum": {
+      "aliases": [
+        "corundum"
+      ]
+    },
+    "Rh₂O₃(II)-type Al₂O₃": {
+      "aliases": [
+        "Rh2O3(II)-type Al2O3"
+      ]
+    },
+    "Liebermannite": {
+      "aliases": [
+        "liebermannite"
+      ]
+    },
+    "K-hollandite II": {
+      "aliases": []
+    },
+    "Lime": {
+      "aliases": [
+        "CaO",
+        "lime (CaO, B1 alkaline earth oxide)"
+      ]
+    },
+    "Ferromagnesite": {
+      "aliases": [
+        "ferromagnesite"
+      ]
+    },
+    "Siderite": {
+      "aliases": [
+        "siderite (ferromagnesite end member)"
+      ]
+    },
+    "Ringwoodite": {
+      "aliases": [
+        "ringwoodite"
+      ]
+    },
+    "Srebrodolskite": {
+      "aliases": [
+        "srebrodolskite (oxygen-defective perovskite, brownmillerite-type)",
+        "srebrodolskite / brownmillerite (oxygen-defective perovskite)"
+      ]
+    },
+    "Silicate melt": {
+      "aliases": [
+        "MgSiO3 melt (liquid)"
+      ]
+    }
+  },
+  "not_mapped": [
+    "post-aragonite CaCO3-Pmmn",
+    "majoritic garnet",
+    "3.65 Å phase",
+    "CaFe2O4-type MgAl2O4",
+    "CaO (lime)",
+    "alpha-PbO2-type SiO2",
+    "delta-AlOOH",
+    "hydrous ringwoodite",
+    "6H-type hexagonal perovskite (SrSiO3), theoretical",
+    "CaTi2O4-type MgAl2O4",
+    "Fe-dolomite",
+    "Fe-dolomite-III (high spin)",
+    "Fe-dolomite-III (low spin)",
+    "SiO2 modified-fluorite",
+    "aragonite-structured CaCO3 (CaCO3-Pnma)",
+    "chondrodite",
+    "chondrodite (mantle density model, iron-corrected)",
+    "cubic perovskite (SrSiO3)",
+    "cubic perovskite (SrSiO3), theoretical",
+    "diaspore",
+    "lime (CaO)",
+    "perovskite (CaIrO3 analogue of MgSiO3 perovskite)",
+    "phase A",
+    "phase E",
+    "phase G",
+    "lower mantle (bulk Earth lower mantle, seismic model)",
+    "Earth lower mantle (bulk aggregate)",
+    "lower mantle (bulk aggregate, PREM-based; no specific mineral phase)",
+    "lower mantle aggregate (silicate perovskites MgSiO3 + CaSiO3)",
+    "FeSiO3 liquid",
+    "MgO liquid (periclase melt, reference for (Mg,Fe)O ferropericlase liquid EOS)",
+    "MgSiO3 glass (silicate melt analog, deep-mantle relevant)",
+    "MgSiO3 melt (H.P.P. melt)",
+    "periclase (melt)"
+  ]
+}

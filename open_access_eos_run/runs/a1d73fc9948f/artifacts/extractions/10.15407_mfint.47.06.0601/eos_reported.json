@@ -1,0 +1,76 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.15407_mfint.47.06.0601",
+  "extracted_at": "2026-11-15T06:00:37.656845Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "perovskite (MgSiO3 perovskite / bridgmanite)",
+        "composition": "MgSiO3",
+        "structure": "perovskite",
+        "sample": "Table 1 input data, MgSiO3–MgO system",
+        "eos_model": "multiple (Higher Order Shanker (HOS) EOS; also B–M, Vinet–Rydberg, Shanker, Stacey EOS)",
+        "method": "literature-tabulated input parameters used for EOS evaluation",
+        "K0": 252.0,
+        "K0_name": "K0",
+        "K0_type": "isothermal",
+        "K0_determination": "unknown",
+        "Kp": 4.38,
+        "Kp_name": "K0'",
+        "Kp_determination": "unknown",
+        "origin": "cited",
+        "evidence": "TABLE 1. Values of input data for MgSiO3-MgO System: Perovskite K0 = 252.0, K0' = 4.38, gamma0 = 1.700, alpha0×10^-6 (K^-1) = 22.594. 'taking the input data of K0, K0' and KT'' of earlier work [22]'. 'The input data on K, K0', gamma and gamma0 as used [21, 22] for assessment of EOSs are tabulated in Table 1 with K'inf = 2.41 (for lower mantle).'",
+        "confidence": 0.9,
+        "extra_info": {
+          "K0_unit_note": "Unit not stated in Table 1 header; pressures elsewhere in the paper are in GPa",
+          "gamma0": 1.7,
+          "alpha0_e-6_per_K": 22.594,
+          "Table2_A": 0.588,
+          "Table2_B": 0.745,
+          "K_prime_infinity_(3/5)K0prime": 2.62,
+          "gamma_infinity": 1.147,
+          "lambda_infinity": 1.56,
+          "source_refs": "[21, 22]",
+          "no_V0_reported": true
+        }
+      },
+      {
+        "phase": "post-perovskite (PPv)",
+        "composition": "MgSiO3",
+        "structure": "post-perovskite",
+        "sample": "Table 1 input data, MgSiO3–MgO system",
+        "eos_model": "multiple (Higher Order Shanker (HOS) EOS; also B–M, Vinet–Rydberg, Shanker, Stacey EOS)",
+        "method": "literature-tabulated input parameters used for EOS evaluation",
+        "K0": 253.7,
+        "K0_name": "K0",
+        "K0_type": "isothermal",
+        "K0_determination": "unknown",
+        "Kp": 4.03,
+        "Kp_name": "K0'",
+        "Kp_determination": "unknown",
+        "origin": "cited",
+        "evidence": "TABLE 1. Values of input data for MgSiO3-MgO System: Postperovskite K0 = 253.7, K0' = 4.03, gamma0 = 1.670, alpha0×10^-6 (K^-1) = 22.274. 'taking the input data of K0, K0' and KT'' of earlier work [22]'. 'The input data on K, K0', gamma and gamma0 as used [21, 22] for assessment of EOSs are tabulated in Table 1 with K'inf = 2.41 (for lower mantle).'",
+        "confidence": 0.9,
+        "extra_info": {
+          "K0_unit_note": "Unit not stated in Table 1 header; pressures elsewhere in the paper are in GPa",
+          "gamma0": 1.67,
+          "alpha0_e-6_per_K": 22.274,
+          "Table2_A": 0.598,
+          "Table2_B": 0.872,
+          "K_prime_infinity_(3/5)K0prime": 2.41,
+          "gamma_infinity": 1.042,
+          "lambda_infinity": 1.44,
+          "source_refs": "[21, 22]",
+          "no_V0_reported": true
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

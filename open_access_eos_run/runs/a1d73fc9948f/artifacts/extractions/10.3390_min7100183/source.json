@@ -1,0 +1,24 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.3390_min7100183",
+  "extracted_at": "2026-11-15T06:10:40.512294Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.3390/min7100183",
+    "title": "First Principles Thermodynamics of Minerals at HP–HT Conditions: MgO as a Prototypical Material",
+    "year": 2017,
+    "source_type": "journal",
+    "authors": [
+      "Donato Belmonte"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Minerals"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

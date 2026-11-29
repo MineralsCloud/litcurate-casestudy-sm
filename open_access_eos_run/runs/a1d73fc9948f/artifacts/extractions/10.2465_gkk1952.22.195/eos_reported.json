@@ -1,0 +1,248 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.2465_gkk1952.22.195",
+  "extracted_at": "2026-11-15T06:02:34.120936Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "MgSiO3 perovskite (bridgmanite)",
+        "composition": "MgSiO3",
+        "structure": "perovskite",
+        "eos_model": "unknown",
+        "method": "X-ray diffraction (static compression)",
+        "K0": 247,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "origin": "cited",
+        "evidence": "MgSiO3ペ 247GPa(Kudoh et al.,1987),246.4GPa(Yeganeh-Haeri et al.,1989)で り",
+        "confidence": 0.85,
+        "extra_info": {
+          "source_reference": "Kudoh, Y., Ito, E. and Takeda, H. (1987): Effect of pressure on the crystal structure of perovskite-type MgSiO3. Phys. Chem. Minerals, 14, 350-354."
+        }
+      },
+      {
+        "phase": "MgSiO3 perovskite (bridgmanite)",
+        "composition": "MgSiO3",
+        "structure": "perovskite",
+        "eos_model": "unknown",
+        "method": "Brillouin spectroscopy (elasticity)",
+        "K0": 246.4,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "measured",
+        "origin": "cited",
+        "evidence": "MgSiO3ペ 247GPa(Kudoh et al.,1987),246.4GPa(Yeganeh-Haeri et al.,1989)で り",
+        "confidence": 0.85,
+        "extra_info": {
+          "source_reference": "Yeganeh-Haeri, A., Weidner, D. J. and Ito, E. (1989): Elasticity of MgSiO3 in the perovskite structure. Science, 243, 787-789."
+        }
+      },
+      {
+        "phase": "FeSiO3 perovskite",
+        "composition": "FeSiO3",
+        "structure": "perovskite",
+        "eos_model": "unknown",
+        "method": "thermochemical database / derived",
+        "K0": 287.2,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "origin": "cited",
+        "evidence": "Fe SiO3ペ ら,287.2GPaと で(Fei&Saxena, 1986)",
+        "confidence": 0.8,
+        "extra_info": {
+          "source_reference": "Fei, Y. and Saxena, S. K. (1986): A thermochemical data base for phase equilibria in the system Fe-Mg-Si-O at high pressure and temperature. Phys. Chem. Minerals, 13, 311-324."
+        }
+      },
+      {
+        "phase": "(Mg,Fe)SiO3 perovskite",
+        "composition": "(Mg0.80Fe0.20)SiO3",
+        "structure": "perovskite",
+        "eos_model": "unknown",
+        "method": "interpolated/estimated from endmember values",
+        "K0": 255,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "origin": "unknown",
+        "evidence": "Mgの20%をFeで 合,(Mg0.80Fe0.20) SiO3ペ は255GPa位 る",
+        "confidence": 0.7,
+        "extra_info": {
+          "note": "Approximate value ('255GPa位' = around 255 GPa), apparently estimated by interpolation between MgSiO3 and FeSiO3 perovskite endmembers"
+        }
+      },
+      {
+        "phase": "(Mg,Fe)SiO3 perovskite",
+        "composition": "(Mg0.90Fe0.10)SiO3",
+        "structure": "perovskite",
+        "eos_model": "unknown",
+        "method": "unknown",
+        "K0": 251,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "origin": "unknown",
+        "evidence": "ま た(Mg0.90Fe0.10)SiO3ペ は251GPaと り, MgSiO3ペ る",
+        "confidence": 0.7
+      },
+      {
+        "phase": "CaSiO3 perovskite (CaPv)",
+        "composition": "CaSiO3",
+        "structure": "perovskite",
+        "eos_model": "unknown",
+        "method": "estimated from KVm=constant systematics",
+        "K0": 227,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "origin": "cited",
+        "evidence": "例 ば,Bass(1984)はAnderson&Anderson (1970)のKVm=constantの てCaSiO3 perovskite しK=227GPaの る",
+        "confidence": 0.8,
+        "extra_info": {
+          "note": "Value estimated by Bass (1984) using the Anderson & Anderson (1970) KVm=constant relationship",
+          "source_reference": "Bass, J. D. (1984): Elasticity of single-crystal SmAlO3, GdAlO3 and ScAlO3 perovskites. Phys. Earth Planet. Interiors, 36, 145-156."
+        }
+      },
+      {
+        "phase": "periclase (MgO)",
+        "composition": "MgO",
+        "structure": "NaCl-type (B1)",
+        "eos_model": "unknown",
+        "method": "unknown",
+        "K0": 162,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "origin": "cited",
+        "evidence": "MgOに は,162GPa(Hazen&Jeanloz, 1984),162.8GPa(Sumino et al.,1983),160GPa (Richet et al.,1989)と が",
+        "confidence": 0.85,
+        "extra_info": {
+          "source_reference": "Hazen, R. M. and Jeanloz, R. (1984): Wustite (Fe1-xO): a review of its defect structure and physical properties. Rev. Geophys. Space Phys, 22, 37-46."
+        }
+      },
+      {
+        "phase": "periclase (MgO)",
+        "composition": "MgO",
+        "structure": "NaCl-type (B1)",
+        "eos_model": "unknown",
+        "method": "elasticity (elastic constants measurement)",
+        "K0": 162.8,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "measured",
+        "origin": "cited",
+        "evidence": "MgOに は,162GPa(Hazen&Jeanloz, 1984),162.8GPa(Sumino et al.,1983),160GPa (Richet et al.,1989)と が",
+        "confidence": 0.85,
+        "extra_info": {
+          "source_reference": "Sumino, Y., Anderson, O. L. and Suzuki, I. (1983): Temperature coefficients of elastic constants of single crystal MgO between 80 and 1,300 K. Phys. Chem. Minerals, 9, 38-47."
+        }
+      },
+      {
+        "phase": "periclase (MgO)",
+        "composition": "MgO",
+        "structure": "NaCl-type (B1)",
+        "eos_model": "unknown",
+        "method": "static compression",
+        "K0": 160,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "origin": "cited",
+        "evidence": "MgOに は,162GPa(Hazen&Jeanloz, 1984),162.8GPa(Sumino et al.,1983),160GPa (Richet et al.,1989)と が",
+        "confidence": 0.85,
+        "extra_info": {
+          "source_reference": "Richet, P., Mao, H. K. and Bell, P. M. (1989): Bulk moduli of magnesiowustites from static compression measurements. J. Geophys. Res., 94, 3037-3045."
+        }
+      },
+      {
+        "phase": "wüstite (FeO)",
+        "composition": "Fe0.92O",
+        "structure": "NaCl-type (B1)",
+        "eos_model": "unknown",
+        "method": "elasticity (elastic constants measurement)",
+        "K0": 181.4,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "measured",
+        "origin": "cited",
+        "evidence": "FeOに は,181.4GPa(Fe0.92O, Sumino et al.,1980), 169.0GPa(Fe0.98O, Yagi et al.,1985),154.8GPa (Fe0.943O, Jackson et al.,1990),154.5GPa (FeO, Richet et al.,1989)等 る",
+        "confidence": 0.85,
+        "extra_info": {
+          "source_reference": "Sumino, Y., Kumazawa, M., Nishizawa, O. and Pluschkell, W. (1980): The elastic constants of single crystal Fe1-xO, MnO and CoO, and the elasticity of stoichiometric magnesiowustite. J. Phys. Earth, 28, 475-495."
+        }
+      },
+      {
+        "phase": "wüstite (FeO)",
+        "composition": "Fe0.98O",
+        "structure": "NaCl-type (B1)",
+        "eos_model": "unknown",
+        "method": "static compression (X-ray)",
+        "K0": 169.0,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "origin": "cited",
+        "evidence": "FeOに は,181.4GPa(Fe0.92O, Sumino et al.,1980), 169.0GPa(Fe0.98O, Yagi et al.,1985),154.8GPa (Fe0.943O, Jackson et al.,1990),154.5GPa (FeO, Richet et al.,1989)等 る",
+        "confidence": 0.85,
+        "extra_info": {
+          "source_reference": "Yagi, T., Suzuki, T. and Akimoto, S. (1985): Static compression of wustite (Fe0.98O) to 120 GPa. J. Geophys. Res., 90, 8784-8788."
+        }
+      },
+      {
+        "phase": "wüstite (FeO)",
+        "composition": "Fe0.943O",
+        "structure": "NaCl-type (B1)",
+        "eos_model": "unknown",
+        "method": "elasticity",
+        "K0": 154.8,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "origin": "cited",
+        "evidence": "FeOに は,181.4GPa(Fe0.92O, Sumino et al.,1980), 169.0GPa(Fe0.98O, Yagi et al.,1985),154.8GPa (Fe0.943O, Jackson et al.,1990),154.5GPa (FeO, Richet et al.,1989)等 る",
+        "confidence": 0.85,
+        "extra_info": {
+          "source_reference": "Jackson, I., Khanna, S. K., Revcolevschi, A. and Berthon, J. (1990): Elasticity, shear-mode softening and high-pressure polymorphism of wustite (Fe1-xO). J. Geophys. Res., 95, 21671-21685."
+        }
+      },
+      {
+        "phase": "wüstite (FeO)",
+        "composition": "FeO",
+        "structure": "NaCl-type (B1)",
+        "eos_model": "unknown",
+        "method": "static compression",
+        "K0": 154.5,
+        "K0_unit": "GPa",
+        "K0_name": "bulk modulus",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "origin": "cited",
+        "evidence": "FeOに は,181.4GPa(Fe0.92O, Sumino et al.,1980), 169.0GPa(Fe0.98O, Yagi et al.,1985),154.8GPa (Fe0.943O, Jackson et al.,1990),154.5GPa (FeO, Richet et al.,1989)等 る",
+        "confidence": 0.85,
+        "extra_info": {
+          "source_reference": "Richet, P., Mao, H. K. and Bell, P. M. (1989): Bulk moduli of magnesiowustites from static compression measurements. J. Geophys. Res., 94, 3037-3045."
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.2138_am-2022-8546",
+  "extracted_at": "2026-11-15T06:28:55.335074Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.2138/am-2022-8546",
+    "title": "High-pressure phase transition and equation of state of hydrous Al-bearing silica",
+    "year": 2022,
+    "source_type": "journal",
+    "authors": [
+      "Giacomo Criniti",
+      "Takayuki Ishii",
+      "Alexander Kurnosov",
+      "Konstantin V. Glazyrin",
+      "Tiziana Boffa Ballaran"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "American Mineralogist"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.2465_jmps.97.144",
+  "extracted_at": "2026-11-15T06:23:59.041941Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.2465/jmps.97.144",
+    "title": "B1-B2 transition in CaO and possibility of CaSiO3-perovskite decomposition under high pressure.",
+    "year": 2002,
+    "source_type": "journal",
+    "authors": [
+      "Takamitsu YAMANAKA",
+      "Kouichi Kittaka",
+      "Takaya Nagai"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Journal of Mineralogical and Petrological Sciences"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.1186_s40645-020-00333-3",
+  "extracted_at": "2026-11-15T06:26:01.173720Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "wüstite (B1-FeO)",
+        "composition": "FeO (sample Fe0.92O; EOS parameters for B1-FeO)",
+        "structure": "B1 (NaCl-type)",
+        "sample": "Table 1, B1-FeO (EOS used for pressure determination)",
+        "eos_model": "thermal equation of state (unspecified form; includes Debye temperature, Grüneisen parameter, and q, consistent with Mie-Grüneisen-Debye-type thermal EOS)",
+        "method": "literature-tabulated EOS parameters used with XRD unit-cell volumes for pressure determination",
+        "V0": 12.256,
+        "V0_unit": "cm3/mol",
+        "V0_name": "V0",
+        "V0_basis": "molar",
+        "V0_determination": "measured",
+        "K0": "149.4 (10)",
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "fitted",
+        "Kp": "3.60 (4)",
+        "Kp_name": "K0'",
+        "Kp_determination": "fitted",
+        "T_ref": 300,
+        "T_ref_unit": "K",
+        "origin": "cited",
+        "evidence": "The experimental pressure was determined using the unit cell volume of wüstite determined via XRD and its equation of state (McCammon and Liu 1984; Stixrude and Lithgow-Bertelloni 2007; Fischer et al. 2011). The parameters used for the equation of state of B1-FeO are summarized in Table 1. Table 1: V0 [cm3/mol] 12.256 (a: McCammon and Liu 1984); K0 [GPa] 149.4 (10) (b: Fischer et al. 2011); K0' 3.60 (4) (b); θ0 417 (c: Stixrude and Lithgow-Bertelloni 2007); γ0 1.41 (5) (b); q 0.5 (b).",
+        "confidence": 0.9,
+        "extra_info": {
+          "theta_0": "417 (Stixrude and Lithgow-Bertelloni 2007)",
+          "gamma_0": "1.41 (5) (Fischer et al. 2011)",
+          "q": "0.5 (Fischer et al. 2011)",
+          "V0_source": "McCammon and Liu (1984)",
+          "K0_Kp_source": "Fischer et al. (2011)",
+          "thermal_expansion_relation": "α = α0 (V/V0)^ξ with α0 = 4.22 × 10^-5 K^-1, V0 = 84.75 Å³ (as printed: '84.75 3'), ξ = 6.0 (Seagle et al. 2008)",
+          "context": "Wüstite is the Fe endmember of ferropericlase (Mg,Fe)O, discussed in the context of the lower mantle and ULVZs at the core-mantle boundary; this paper itself reports Birch's law Vp-ρ relations rather than fitting a new EOS."
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

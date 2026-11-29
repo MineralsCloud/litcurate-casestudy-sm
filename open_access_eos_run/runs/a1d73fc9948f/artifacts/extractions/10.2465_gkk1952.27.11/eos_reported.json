@@ -1,0 +1,106 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.2465_gkk1952.27.11",
+  "extracted_at": "2026-11-15T06:26:59.371379Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "orthorhombic perovskite (bridgmanite)",
+        "composition": "(Mg1-x,Fex)SiO3",
+        "structure": "orthorhombic perovskite",
+        "sample": "Table 1, (Mg1-x,Fex)SiO3 OPv",
+        "eos_model": "high-temperature 3rd order Birch-Murnaghan (Mie-Grueneisen)",
+        "method": "in situ high-pressure X-ray diffraction (compiled)",
+        "V0": "24.46+1.03x",
+        "V0_unit": "cm3/mol",
+        "V0_name": "V0",
+        "V0_basis": "molar",
+        "V0_determination": "unknown",
+        "K0": 261,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "Kp": 3.75,
+        "Kp_name": "K0'",
+        "Kp_determination": "unknown",
+        "origin": "cited",
+        "evidence": "Table 1: Equation of state parameters of (Mg1-x,Fex)SiO3 orthorhombic perovskite... Parameters for high-temperature 3rd order Birch-Murnaghan equation of state: K0 [GPa] 261; K0' 3.75; V0 [cm3/mol] 24.46+1.03x. Modified from Yagi and Funamori (1996) and Wang et al. (1996).",
+        "confidence": 0.95,
+        "extra_info": {
+          "theta_D0_K": 1030,
+          "gamma0": 1.37,
+          "q": 0.6,
+          "source_citation": "Yagi and Funamori (1996)"
+        }
+      },
+      {
+        "phase": "CaSiO3 perovskite (CaPv)",
+        "composition": "CaSiO3",
+        "structure": "cubic perovskite",
+        "sample": "Table 1, CaSiO3 CPv",
+        "eos_model": "high-temperature 3rd order Birch-Murnaghan (Mie-Grueneisen)",
+        "method": "in situ high-pressure X-ray diffraction (compiled)",
+        "V0": 27.45,
+        "V0_unit": "cm3/mol",
+        "V0_name": "V0",
+        "V0_basis": "molar",
+        "V0_determination": "unknown",
+        "K0": 232,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "Kp": 4.8,
+        "Kp_name": "K0'",
+        "Kp_determination": "unknown",
+        "origin": "cited",
+        "evidence": "Table 1: Equation of state parameters of ... CaSiO3 cubic perovskite ... Parameters for high-temperature 3rd order Birch-Murnaghan equation of state: K0 [GPa] 232; K0' 4.8; V0 [cm3/mol] 27.45. Modified from Yagi and Funamori (1996) and Wang et al. (1996).",
+        "confidence": 0.95,
+        "extra_info": {
+          "theta_D0_K": 1100,
+          "gamma0": 1.7,
+          "q": 1,
+          "source_citation": "Wang et al. (1996)"
+        }
+      },
+      {
+        "phase": "magnesiowuestite (ferropericlase)",
+        "composition": "(Mg1-y,Fey)O",
+        "structure": "rocksalt (B1)",
+        "sample": "Table 1, (Mg1-y,Fey)O Mw",
+        "eos_model": "high-temperature 3rd order Birch-Murnaghan (Mie-Grueneisen)",
+        "method": "in situ high-pressure X-ray diffraction (compiled)",
+        "V0": "11.25+1.00y",
+        "V0_unit": "cm3/mol",
+        "V0_name": "V0",
+        "V0_basis": "molar",
+        "V0_determination": "unknown",
+        "K0": 157,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "unknown",
+        "Kp": 4,
+        "Kp_name": "K0'",
+        "Kp_determination": "unknown",
+        "origin": "cited",
+        "evidence": "Table 1: Equation of state parameters of ... (Mg1-y,Fey)O magnesiowuestite ... Parameters for high-temperature 3rd order Birch-Murnaghan equation of state: K0 [GPa] 157; K0' 4; V0 [cm3/mol] 11.25+1.00y. Modified from Yagi and Funamori (1996) and Wang et al. (1996).",
+        "confidence": 0.95,
+        "extra_info": {
+          "theta_D0_K": 500,
+          "gamma0": 1.5,
+          "q": 1.1,
+          "related_citation": "Fei et al. (1992): P-V-T equation of state of magnesiowuestite (Mg0.6Fe0.4)O"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1029_2005gl022802",
+  "extracted_at": "2026-11-15T06:24:37.521629Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1029/2005gl022802",
+    "title": "The spin state of iron in minerals of Earth's lower mantle",
+    "year": 2005,
+    "source_type": "journal",
+    "authors": [
+      "W. Sturhahn",
+      "Jennifer M. Jackson",
+      "Jung‐Fu Lin"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Geophysical Research Letters"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

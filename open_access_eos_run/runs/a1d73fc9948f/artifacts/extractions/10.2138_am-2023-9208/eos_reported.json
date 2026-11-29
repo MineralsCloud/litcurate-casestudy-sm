@@ -1,0 +1,15 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.2138_am-2023-9208",
+  "extracted_at": "2026-11-15T06:24:12.258739Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": []
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

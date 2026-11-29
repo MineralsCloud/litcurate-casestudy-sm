@@ -1,0 +1,27 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1103_physrevb.103.054401",
+  "extracted_at": "2026-11-15T06:34:45.918042Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1103/physrevb.103.054401",
+    "title": "Anomalous thermal properties and spin crossover of ferromagnesite (Mg,Fe) CO3",
+    "year": 2021,
+    "source_type": "journal",
+    "authors": [
+      "Han Hsu",
+      "Christian P. Crisostomo",
+      "Wenzhong Wang",
+      "Zhongqing Wu"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Physical review. B./Physical review. B"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

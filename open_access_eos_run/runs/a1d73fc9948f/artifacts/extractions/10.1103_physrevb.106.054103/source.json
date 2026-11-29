@@ -1,0 +1,25 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1103_physrevb.106.054103",
+  "extracted_at": "2026-11-15T06:32:57.164282Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1103/physrevb.106.054103",
+    "title": "Anharmonic thermodynamic properties and phase boundary across the postperovskite transition in MgSi O 3",
+    "year": 2022,
+    "source_type": "journal",
+    "authors": [
+      "Zhen Zhang",
+      "Renata M. M. Wentzcovitch"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Physical review. B./Physical review. B"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

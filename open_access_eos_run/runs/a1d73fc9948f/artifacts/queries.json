@@ -1,0 +1,118 @@
+{
+  "queries": [
+    {
+      "id": "q1",
+      "query": "Birch-Murnaghan equation of state bridgmanite zero-pressure volume bulk modulus pressure derivative",
+      "rationale": "Directly targets producer studies fitting BM EOS to bridgmanite P-V data, naming the most common EOS model and the three primary target parameters V0, K0, K0'."
+    },
+    {
+      "id": "q2",
+      "query": "MgSiO3 perovskite static compression equation of state V0 K0 K0 prime",
+      "rationale": "Targets experimental static compression studies on MgSiO3 perovskite (bridgmanite) reporting fitted EOS parameters with common alias notation."
+    },
+    {
+      "id": "q3",
+      "query": "ferropericlase MgO FeO equation of state bulk modulus pressure derivative high pressure",
+      "rationale": "Producer query for (Mg,Fe)O and end-member MgO/FeO static EOS fits, capturing ferropericlase and periclase parameter tables."
+    },
+    {
+      "id": "q4",
+      "query": "post-perovskite MgSiO3 equation of state zero-pressure volume compressibility high pressure",
+      "rationale": "Targets producer studies reporting static EOS parameters for the post-perovskite phase, a key lower-mantle phase in the retrieval objective."
+    },
+    {
+      "id": "q5",
+      "query": "CaSiO3 perovskite isothermal bulk modulus K0 pressure derivative equation of state",
+      "rationale": "Producer query specifically for CaSiO3 perovskite EOS parameters, naming K0 and pressure derivative as target records."
+    },
+    {
+      "id": "q6",
+      "query": "Vinet equation of state lower mantle mineral P-V data static compression parameters",
+      "rationale": "Targets papers using the Vinet EOS formulation for lower-mantle phase compression, capturing studies that may not use BM terminology but report same V0, K0, K0' records."
+    },
+    {
+      "id": "q7",
+      "query": "ab initio first-principles equation of state MgSiO3 bridgmanite bulk modulus volume",
+      "rationale": "Targets theoretical/computational producer studies deriving static EOS parameters for bridgmanite via DFT or similar methods."
+    },
+    {
+      "id": "q8",
+      "query": "periclase MgO third-order Birch-Murnaghan fit volume bulk modulus",
+      "rationale": "Targets producer studies on the MgO end-member (periclase) reporting BM EOS fits, a well-studied reference material with many tabulated V0, K0, K0' values."
+    },
+    {
+      "id": "q9",
+      "query": "iron-bearing bridgmanite Fe substitution equation of state parameters high pressure X-ray diffraction",
+      "rationale": "Producer query for (Mg,Fe)SiO3 perovskite compositional series EOS fits from XRD compression experiments, targeting iron effect on V0 and K0."
+    },
+    {
+      "id": "q10",
+      "query": "stishovite high-pressure equation of state bulk modulus pressure derivative lower mantle",
+      "rationale": "Targets stishovite EOS parameter studies in a lower-mantle context, as specified in the research goal for closely related deep-mantle phases."
+    },
+    {
+      "id": "q11",
+      "query": "lower mantle mineral physics compilation review equation of state parameters table",
+      "rationale": "Broad producer-consumer boundary query targeting review and compilation papers that tabulate V0, K0, K0' values for multiple lower-mantle phases, as specified in the retrieval objective."
+    },
+    {
+      "id": "q12",
+      "query": "diamond anvil cell compression P-V measurements perovskite ferropericlase EOS fitting",
+      "rationale": "Broad experimental method query capturing DAC studies on lower-mantle phases that reduce P-V data to EOS parameters, without requiring specific parameter names in the abstract."
+    },
+    {
+      "id": "q13",
+      "query": "density functional theory static equation of state post-perovskite calcium silicate perovskite elastic properties",
+      "rationale": "Targets first-principles static EOS studies on CaSiO3 perovskite and post-perovskite, including computed volume and bulk modulus."
+    },
+    {
+      "id": "q14",
+      "query": "magnesiowustite high pressure compression bulk modulus compressibility synchrotron",
+      "rationale": "Targets experimental compression studies on magnesiowüstite (alias for ferropericlase) reporting compressibility and bulk modulus parameters from synchrotron diffraction."
+    },
+    {
+      "id": "q15",
+      "query": "isothermal equation of state parameters fit reference volume zero pressure MgSiO3 FeSiO3 perovskite",
+      "rationale": "Producer query using isothermal EOS terminology and reference volume language across the MgSiO3-FeSiO3 perovskite solid solution relevant to lower mantle."
+    },
+    {
+      "id": "q16",
+      "query": "high pressure volume compression lower mantle silicate oxide synchrotron X-ray diffraction unit cell",
+      "rationale": "Broad-recall query capturing experimental high-pressure studies measuring unit cell volumes of lower-mantle silicates and oxides, which commonly yield EOS parameters."
+    },
+    {
+      "id": "q17",
+      "query": "equation of state thermodynamic properties lower mantle phases Murnaghan bulk modulus",
+      "rationale": "Broad query using Murnaghan EOS name alongside thermodynamic properties language to capture studies using this alternative formulation for lower-mantle phase parameters."
+    },
+    {
+      "id": "q18",
+      "query": "spin transition ferropericlase iron bearing MgO equation of state volume change bulk modulus",
+      "rationale": "Targets producer studies on spin crossover in ferropericlase that report EOS parameters and volume changes across the transition, frequently tabulating V0, K0, K0'."
+    },
+    {
+      "id": "q19",
+      "query": "first principles molecular dynamics static compression bridgmanite post-perovskite volume bulk modulus pressure",
+      "rationale": "Broad computational method query for theoretical studies deriving static or quasi-static EOS parameters for key lower-mantle phases without restricting to one phase."
+    },
+    {
+      "id": "q20",
+      "query": "compression data EOS parameter table lower mantle mineral zero pressure bulk modulus K prime review modeling",
+      "rationale": "Broad-recall query targeting papers (reviews, modeling studies, parameter compilations) that tabulate or quote K0 and K' values for lower-mantle minerals even without primary experimental data."
+    }
+  ],
+  "portfolio_validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "portfolio mix: targeted=14 (70%), broad_recall=6 (30%), consumer=0 (0%)"
+    ],
+    "structural_valid": true,
+    "metrics": {
+      "targeted_producer": 14,
+      "broad_recall": 6,
+      "downstream_consumer": 0
+    }
+  },
+  "regenerated": false
+}

@@ -1,0 +1,43 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.4131_jshpreview.7.72",
+  "extracted_at": "2026-11-15T06:11:41.769824Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "stishovite",
+        "composition": "SiO2",
+        "structure": "stishovite (rutile-type SiO2)",
+        "sample": "high-pressure phase derived from Hugoniot data of quartz",
+        "eos_model": "Birch-Murnaghan",
+        "method": "shock compression (Hugoniot data) reduced to isothermal compression curve via Mie-Gruneisen equation and Debye model, then B-M fitting",
+        "K0": 349,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 6.0,
+        "Kp_name": "K0'",
+        "Kp_determination": "fitted",
+        "T_ref": "room temperature",
+        "origin": "this_study",
+        "evidence": "The bulk moduli (K0) and the pressure derivative (K0') of stishovite were estimated to be 349 GPa and 6.0 (K0\"=-0.02 GPa-1), respectively. ... The elastic moduli and the pressure derivatives can be estimated by fitting the Birch-Murnaghan (B-M) equation to the isothermal compression curve.",
+        "confidence": 0.85,
+        "extra_info": {
+          "K0_double_prime": "-0.02 GPa-1",
+          "Gruneisen_parameter_quartz": 0.703,
+          "Gruneisen_parameter_stishovite": 1.46,
+          "delta_E0_quartz_stishovite": "821 KJ/kg",
+          "note": "Isothermal compression curve of high-pressure phase was situated in lower density region than ultrasonic and Brillouin scattering results; above 80-100 GPa it deviated toward lower density than static X-ray data (room temperature). No V0 reported."
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

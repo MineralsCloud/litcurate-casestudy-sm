@@ -1,0 +1,25 @@
+{
+  "schema_name": "source",
+  "schema_version": "Source",
+  "schema_format": "json_schema",
+  "paper_id": "10.1103_physrevlett.101.185502",
+  "extracted_at": "2026-11-15T06:21:19.709559Z",
+  "model": "papers_meta",
+  "payload": {
+    "doi": "10.1103/physrevlett.101.185502",
+    "title": "Quantum Monte Carlo Calculations of Structural Properties of FeO Under Pressure",
+    "year": 2008,
+    "source_type": "journal",
+    "authors": [
+      "Jindřich Kolorenč",
+      "Luboš Mitáš"
+    ],
+    "evidence_text": "Filled from OpenAlex / papers parquet metadata (no LLM).",
+    "confidence": 1.0,
+    "journal": "Physical Review Letters"
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

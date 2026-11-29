@@ -1,0 +1,68 @@
+{
+  "schema_name": "eos_reported",
+  "schema_version": "2.1",
+  "schema_format": "declarative_yaml",
+  "paper_id": "10.1038_srep17188",
+  "extracted_at": "2026-11-15T06:21:58.513939Z",
+  "model": "claude-fable-5",
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "ferropericlase",
+        "composition": "(Mg0.92,Fe0.08)O",
+        "structure": "cubic (rocksalt), high-spin state",
+        "sample": "single-crystal (100) platelet synthesized by Fe-Mg inter-diffusion",
+        "eos_model": "not explicitly stated for P-V fit (third-order Eulerian finite-strain used for elastic moduli)",
+        "method": "synchrotron single-crystal X-ray diffraction in diamond anvil cell up to 91 GPa (Ne medium, Au pressure calibrant)",
+        "K0": "152.5 (2.4)",
+        "K0_name": "K_T0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": "4.1 (0.2)",
+        "Kp_name": "K_T0'",
+        "Kp_determination": "fitted",
+        "T_ref": "room temperature",
+        "P_ref": "ambient",
+        "origin": "this_study",
+        "evidence": "The derived isothermal bulk modulus at ambient conditions (K_T0) and its pressure derivative (K_T0') are: K_T0 = 152.5 (2.4) and K_T0' = 4.1 (0.2) for the HS state, and K_T0 = 161.6 (7.1) with a fixed K_T0' of 4 for the LS state, consistent with previous studies (Fig. S3).",
+        "confidence": 0.93,
+        "extra_info": {
+          "unit_note": "Units for K_T0 not explicitly stated in the sentence; GPa implied by context but not copied",
+          "ambient_unit_cell_parameter": "a = 4.1996 (4) Å",
+          "spin_transition_pressure_range": "40-60 GPa at 300 K",
+          "density_increase_across_transition": "1.2% (0.1%)",
+          "max_pressure_XRD": "91 GPa"
+        }
+      },
+      {
+        "phase": "ferropericlase",
+        "composition": "(Mg0.92,Fe0.08)O",
+        "structure": "cubic (rocksalt), low-spin state",
+        "sample": "single-crystal (100) platelet synthesized by Fe-Mg inter-diffusion",
+        "eos_model": "not explicitly stated for P-V fit (third-order Eulerian finite-strain used for elastic moduli)",
+        "method": "synchrotron single-crystal X-ray diffraction in diamond anvil cell up to 91 GPa (Ne medium, Au pressure calibrant)",
+        "K0": "161.6 (7.1)",
+        "K0_name": "K_T0",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": 4,
+        "Kp_name": "K_T0'",
+        "Kp_determination": "fixed",
+        "T_ref": "room temperature",
+        "P_ref": "ambient",
+        "origin": "this_study",
+        "evidence": "The derived isothermal bulk modulus at ambient conditions (K_T0) and its pressure derivative (K_T0') are: K_T0 = 152.5 (2.4) and K_T0' = 4.1 (0.2) for the HS state, and K_T0 = 161.6 (7.1) with a fixed K_T0' of 4 for the LS state, consistent with previous studies (Fig. S3).",
+        "confidence": 0.93,
+        "extra_info": {
+          "unit_note": "Units for K_T0 not explicitly stated in the sentence; GPa implied by context but not copied",
+          "note": "K_T0 for LS state is an extrapolated ambient-condition value from fitting the LS branch of the P-V data; K' fixed at 4",
+          "spin_transition_pressure_range": "40-60 GPa at 300 K"
+        }
+      }
+    ]
+  },
+  "validation": {
+    "valid": true,
+    "errors": []
+  }
+}

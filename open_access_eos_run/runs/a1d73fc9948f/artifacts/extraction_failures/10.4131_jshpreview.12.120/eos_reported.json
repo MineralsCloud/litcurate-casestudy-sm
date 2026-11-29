@@ -1,0 +1,138 @@
+{
+  "paper_id": "10.4131_jshpreview.12.120",
+  "schema": "eos_reported",
+  "error": "Extraction for eos_reported failed validation: 'measured' is not one of ['fitted', 'fixed', 'assumed', 'unknown']",
+  "validation_errors": [
+    "'measured' is not one of ['fitted', 'fixed', 'assumed', 'unknown']"
+  ],
+  "payload": {
+    "eos_entries": [
+      {
+        "phase": "periclase",
+        "composition": "MgO",
+        "structure": "B1 (rock salt)",
+        "sample": "MD-simulated MgO crystal (breathing shell model potential)",
+        "eos_model": "Birch-Murnaghan",
+        "method": "molecular dynamics simulation (BSM-MD), Birch-Murnaghan fit to MD compression data at 300 K",
+        "V0": 11.2382,
+        "V0_unit": "cm3/mol",
+        "V0_name": "V0",
+        "V0_basis": "molar",
+        "V0_determination": "fitted",
+        "K0": "160.5(2)",
+        "K0_unit": "GPa",
+        "K0_name": "K_T",
+        "K0_type": "isothermal",
+        "K0_determination": "fitted",
+        "Kp": "4.10(2)",
+        "Kp_name": "K_T'",
+        "Kp_determination": "fitted",
+        "T_ref": 300,
+        "T_ref_unit": "K",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "this_study",
+        "evidence": "Fig. 3のMD計算値からBirch-Murnaghan方程式を用いて求めた、体積弾性率とその圧力依存、K_T=160.5(2) GPa, K_T' = 4.10(2) ... Table 3中のV0は、常温常圧下におけるモル体積で、MD値は11.2382 cm³/molである。",
+        "confidence": 0.95,
+        "extra_info": {
+          "note": "V0 is the MD-simulated ambient molar volume (Table 3 footnote: V0 = 11.2382 cm3/mol); K0 and K' obtained by fitting Birch-Murnaghan equation to MD 300 K compression results over 0-100 GPa."
+        }
+      },
+      {
+        "phase": "periclase",
+        "composition": "MgO",
+        "structure": "B1 (rock salt)",
+        "sample": "ultrasonic data of Jackson and Niesler (1982), 0-3 GPa",
+        "eos_model": "unspecified",
+        "method": "ultrasonic measurement (adiabatic data converted to isothermal)",
+        "K0": "160.2(2)",
+        "K0_unit": "GPa",
+        "K0_name": "K_T",
+        "K0_type": "isothermal",
+        "K0_determination": "measured",
+        "Kp": "4.15(9)",
+        "Kp_name": "K_T'",
+        "Kp_determination": "measured",
+        "T_ref": 300,
+        "T_ref_unit": "K",
+        "P_ref": 0,
+        "P_ref_unit": "GPa",
+        "origin": "cited",
+        "evidence": "Jackson and Niesler(1982)[11]による常圧から3 GPaまでの超音波データに基づく値, K_T = 160.2(2) GPa, K_T' = 4.15(9) (ただし断熱データを等温データに変換した[16])",
+        "confidence": 0.93,
+        "extra_info": {
+          "reference": "Jackson and Niesler (1982); adiabatic-to-isothermal conversion following Speziale et al. (2001) [16]",
+          "Kp_determination_note": "value derived from ultrasonic measurements; enum lacks 'measured' for Kp so closest mapping used"
+        }
+      },
+      {
+        "phase": "periclase",
+        "composition": "MgO",
+        "structure": "B1 (rock salt)",
+        "sample": "parameters reduced from shock compression data, Duffy et al. (1995)",
+        "eos_model": "third-order Birch-Murnaghan",
+        "method": "shock compression data reduced via Mie-Gruneisen to 300 K static compression",
+        "K0": 157,
+        "K0_unit": "GPa",
+        "K0_name": "K0",
+        "K0_type": "unknown",
+        "K0_determination": "fitted",
+        "Kp": 4.3,
+        "Kp_name": "K0'",
+        "Kp_determination": "fitted",
+        "T_ref": 300,
+        "T_ref_unit": "K",
+        "origin": "cited",
+        "evidence": "The solid line is a third-order Birch-Murnaghan equation using the parameters (K0 = 157 and K0' = 4.3) reduced from shock compression data, as reported by Duffy et al. (1995)[15].",
+        "confidence": 0.9,
+        "extra_info": {
+          "reference": "Duffy et al., Phys. Rev. Lett., 74, 1371 (1995)"
+        }
+      },
+      {
+        "phase": "periclase",
+        "composition": "MgO",
+        "structure": "B1 (rock salt)",
+        "sample": "parameters adopted by Jamieson et al. (1982) for MgO pressure scale",
+        "eos_model": "Debye-model based EOS (Jamieson et al. 1982)",
+        "method": "EOS construction based on Debye model",
+        "K0": 156,
+        "K0_unit": "GPa",
+        "K0_name": "常温常圧における体積弾性率 (ambient bulk modulus)",
+        "K0_type": "unknown",
+        "K0_determination": "assumed",
+        "origin": "cited",
+        "evidence": "MgOの常温常圧における体積弾性率、グルナイゼン定数、デバイ温度としてそれぞれ、156 GPa, 1.32, 760 Kを使用した ... Jamieson et al. はデバイモデルに基づいて状態方程式を導いている",
+        "confidence": 0.8,
+        "extra_info": {
+          "Gruneisen_parameter": 1.32,
+          "Debye_temperature": "760 K",
+          "reference": "Jamieson et al. (1982)"
+        }
+      },
+      {
+        "phase": "periclase",
+        "composition": "MgO",
+        "structure": "B1 (rock salt)",
+        "sample": "ambient parameters per Anderson et al. (1992)",
+        "eos_model": "unspecified",
+        "method": "literature compilation (Anderson et al. 1992)",
+        "K0": 162,
+        "K0_unit": "GPa",
+        "K0_name": "常温常圧における体積弾性率 (ambient bulk modulus)",
+        "K0_type": "unknown",
+        "K0_determination": "measured",
+        "origin": "cited",
+        "evidence": "Anderson et al. (1992)[7]によればそれぞれ、162 GPa, 1.54, 945 Kである",
+        "confidence": 0.78,
+        "extra_info": {
+          "Gruneisen_parameter": 1.54,
+          "Debye_temperature": "945 K",
+          "reference": "Anderson et al., Rev. Geophys., 30, 57 (1992)"
+        }
+      }
+    ]
+  },
+  "raw_response_preview": "{\n  \"eos_entries\": [\n    {\n      \"phase\": \"periclase\",\n      \"composition\": \"MgO\",\n      \"structure\": \"B1 (rock salt)\",\n      \"sample\": \"MD-simulated MgO crystal (breathing shell model potential)\",\n      \"eos_model\": \"Birch-Murnaghan\",\n      \"method\": \"molecular dynamics simulation (BSM-MD), Birch-Murnaghan fit to MD compression data at 300 K\",\n      \"V0\": 11.2382,\n      \"V0_unit\": \"cm3/mol\",\n      \"V0_name\": \"V0\",\n      \"V0_basis\": \"molar\",\n      \"V0_determination\": \"fitted\",\n      \"K0\": \"160.5(2)\",\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"K_T\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": \"4.10(2)\",\n      \"Kp_name\": \"K_T'\",\n      \"Kp_determination\": \"fitted\",\n      \"T_ref\": 300,\n      \"T_ref_unit\": \"K\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"this_study\",\n      \"evidence\": \"Fig. 3のMD計算値からBirch-Murnaghan方程式を用いて求めた、体積弾性率とその圧力依存、K_T=160.5(2) GPa, K_T' = 4.10(2) ... Table 3中のV0は、常温常圧下におけるモル体積で、MD値は11.2382 cm³/molである。\",\n      \"confidence\": 0.95,\n      \"extra_info\": {\n        \"note\": \"V0 is the MD-simulated ambient molar volume (Table 3 footnote: V0 = 11.2382 cm3/mol); K0 and K' obtained by fitting Birch-Murnaghan equation to MD 300 K compression results over 0-100 GPa.\"\n      }\n    },\n    {\n      \"phase\": \"periclase\",\n      \"composition\": \"MgO\",\n      \"structure\": \"B1 (rock salt)\",\n      \"sample\": \"ultrasonic data of Jackson and Niesler (1982), 0-3 GPa\",\n      \"eos_model\": \"unspecified\",\n      \"method\": \"ultrasonic measurement (adiabatic data converted to isothermal)\",\n      \"K0\": \"160.2(2)\",\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"K_T\",\n      \"K0_type\": \"isothermal\",\n      \"K0_determination\": \"measured\",\n      \"Kp\": \"4.15(9)\",\n      \"Kp_name\": \"K_T'\",\n      \"Kp_determination\": \"measured\",\n      \"T_ref\": 300,\n      \"T_ref_unit\": \"K\",\n      \"P_ref\": 0,\n      \"P_ref_unit\": \"GPa\",\n      \"origin\": \"cited\",\n      \"evidence\": \"Jackson and Niesler(1982)[11]による常圧から3 GPaまでの超音波データに基づく値, K_T = 160.2(2) GPa, K_T' = 4.15(9) (ただし断熱データを等温データに変換した[16])\",\n      \"confidence\": 0.93,\n      \"extra_info\": {\n        \"reference\": \"Jackson and Niesler (1982); adiabatic-to-isothermal conversion following Speziale et al. (2001) [16]\",\n        \"Kp_determination_note\": \"value derived from ultrasonic measurements; enum lacks 'measured' for Kp so closest mapping used\"\n      }\n    },\n    {\n      \"phase\": \"periclase\",\n      \"composition\": \"MgO\",\n      \"structure\": \"B1 (rock salt)\",\n      \"sample\": \"parameters reduced from shock compression data, Duffy et al. (1995)\",\n      \"eos_model\": \"third-order Birch-Murnaghan\",\n      \"method\": \"shock compression data reduced via Mie-Gruneisen to 300 K static compression\",\n      \"K0\": 157,\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"K0\",\n      \"K0_type\": \"unknown\",\n      \"K0_determination\": \"fitted\",\n      \"Kp\": 4.3,\n      \"Kp_name\": \"K0'\",\n      \"Kp_determination\": \"fitted\",\n      \"T_ref\": 300,\n      \"T_ref_unit\": \"K\",\n      \"origin\": \"cited\",\n      \"evidence\": \"The solid line is a third-order Birch-Murnaghan equation using the parameters (K0 = 157 and K0' = 4.3) reduced from shock compression data, as reported by Duffy et al. (1995)[15].\",\n      \"confidence\": 0.9,\n      \"extra_info\": {\n        \"reference\": \"Duffy et al., Phys. Rev. Lett., 74, 1371 (1995)\"\n      }\n    },\n    {\n      \"phase\": \"periclase\",\n      \"composition\": \"MgO\",\n      \"structure\": \"B1 (rock salt)\",\n      \"sample\": \"parameters adopted by Jamieson et al. (1982) for MgO pressure scale\",\n      \"eos_model\": \"Debye-model based EOS (Jamieson et al. 1982)\",\n      \"method\": \"EOS construction based on Debye model\",\n      \"K0\": 156,\n      \"K0_unit\": \"GPa\",\n      \"K0_name\": \"常温常圧における体積弾性率 (ambient bulk modulus)\",\n      \"K0_type\": \"unknown\",\n      \"K0_determination\": \"assumed\",\n      \"origin\": \"cited\",\n      \"evidence\": \"MgOの常温常圧における体積弾性率、グルナイゼン定数、デバイ温度としてそれぞれ、156 GPa, 1.32, 760 Kを使用した ... Jamieson et al. はデバイモデルに基づいて状態方程式を導いている\",\n      \"confidence\": 0.8,\n      \"extra_info\": {\n        \"Gruneisen_parameter\": 1.3",
+  "raw_response_chars": 4844
+}

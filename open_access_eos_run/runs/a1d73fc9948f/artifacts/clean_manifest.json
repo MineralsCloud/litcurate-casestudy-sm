@@ -1,0 +1,1716 @@
+{
+  "cleaned": [
+    {
+      "paper_id": "10.1088_0256-307x_23_8_101",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1088_0256-307x_23_8_101.md",
+      "source_chars": 20613,
+      "cleaned_chars": 18494,
+      "strip_fraction": 0.1028,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.113",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.7.113.md",
+      "source_chars": 9686,
+      "cleaned_chars": 8682,
+      "strip_fraction": 0.1037,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_2000jb900457",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_2000jb900457.md",
+      "source_chars": 55982,
+      "cleaned_chars": 40609,
+      "strip_fraction": 0.2746,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4294_jpe1952.38.19",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4294_jpe1952.38.19.md",
+      "source_chars": 102242,
+      "cleaned_chars": 87750,
+      "strip_fraction": 0.1417,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2183_pjab.76.103",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2183_pjab.76.103.md",
+      "source_chars": 23300,
+      "cleaned_chars": 20547,
+      "strip_fraction": 0.1182,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.5940_jcrsj.35.190",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.5940_jcrsj.35.190.md",
+      "source_chars": 16458,
+      "cleaned_chars": 16458,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1007_s00339-013-7577-7",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1007_s00339-013-7577-7.md",
+      "source_chars": 33676,
+      "cleaned_chars": 33676,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_95gl01086",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_95gl01086.md",
+      "source_chars": 17024,
+      "cleaned_chars": 14038,
+      "strip_fraction": 0.1754,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.02.004",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1016_j.pepi.2018.02.004.md",
+      "source_chars": 103181,
+      "cleaned_chars": 80332,
+      "strip_fraction": 0.2214,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1088_0953-8984_17_11_006",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1088_0953-8984_17_11_006.md",
+      "source_chars": 14829,
+      "cleaned_chars": 13326,
+      "strip_fraction": 0.1014,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3390_e15104300",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3390_e15104300.md",
+      "source_chars": 25435,
+      "cleaned_chars": 20942,
+      "strip_fraction": 0.1766,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.2001.00437.x",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1046_j.1365-246x.2001.00437.x.md",
+      "source_chars": 69793,
+      "cleaned_chars": 62086,
+      "strip_fraction": 0.1104,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_minerj.17.290",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_minerj.17.290.md",
+      "source_chars": 43491,
+      "cleaned_chars": 39852,
+      "strip_fraction": 0.0837,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1088_0953-8984_15_10_313",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1088_0953-8984_15_10_313.md",
+      "source_chars": 238849,
+      "cleaned_chars": 233481,
+      "strip_fraction": 0.0225,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.15407_mfint.47.06.0601",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.15407_mfint.47.06.0601.md",
+      "source_chars": 37571,
+      "cleaned_chars": 33125,
+      "strip_fraction": 0.1183,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_gkk1952.21.69",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_gkk1952.21.69.md",
+      "source_chars": 24592,
+      "cleaned_chars": 24592,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_jmps.99.72",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_jmps.99.72.md",
+      "source_chars": 21191,
+      "cleaned_chars": 16442,
+      "strip_fraction": 0.2241,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.12.120",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.12.120.md",
+      "source_chars": 14740,
+      "cleaned_chars": 14740,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.90.140102",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.90.140102.md",
+      "source_chars": 18205,
+      "cleaned_chars": 18205,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1093_gji_ggv223",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1093_gji_ggv223.md",
+      "source_chars": 54632,
+      "cleaned_chars": 43467,
+      "strip_fraction": 0.2044,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_gkk1952.22.195",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_gkk1952.22.195.md",
+      "source_chars": 9872,
+      "cleaned_chars": 9872,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_97gl53196",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_97gl53196.md",
+      "source_chars": 22352,
+      "cleaned_chars": 18827,
+      "strip_fraction": 0.1577,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.20.262",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.20.262.md",
+      "source_chars": 14476,
+      "cleaned_chars": 14476,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_jmps.97.13",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_jmps.97.13.md",
+      "source_chars": 27128,
+      "cleaned_chars": 20762,
+      "strip_fraction": 0.2347,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1002_2015gl064400",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1002_2015gl064400.md",
+      "source_chars": 41704,
+      "cleaned_chars": 39710,
+      "strip_fraction": 0.0478,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.1975.tb06463.x",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1111_j.1365-246x.1975.tb06463.x.md",
+      "source_chars": 52641,
+      "cleaned_chars": 47147,
+      "strip_fraction": 0.1044,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3389_fchem.2023.1258389",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3389_fchem.2023.1258389.md",
+      "source_chars": 43272,
+      "cleaned_chars": 30058,
+      "strip_fraction": 0.3054,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1063_1.3662491",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1063_1.3662491.md",
+      "source_chars": 28003,
+      "cleaned_chars": 23473,
+      "strip_fraction": 0.1618,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_gkk.180109",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_gkk.180109.md",
+      "source_chars": 20603,
+      "cleaned_chars": 20603,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_srep22652",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_srep22652.md",
+      "source_chars": 42115,
+      "cleaned_chars": 34512,
+      "strip_fraction": 0.1805,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3390_min7100183",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3390_min7100183.md",
+      "source_chars": 129120,
+      "cleaned_chars": 87056,
+      "strip_fraction": 0.3258,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.109.094101",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.109.094101.md",
+      "source_chars": 37619,
+      "cleaned_chars": 25526,
+      "strip_fraction": 0.3215,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.12693_aphyspola.140.131",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.12693_aphyspola.140.131.md",
+      "source_chars": 30477,
+      "cleaned_chars": 26475,
+      "strip_fraction": 0.1313,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_3vgz-fnth",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_3vgz-fnth.md",
+      "source_chars": 51077,
+      "cleaned_chars": 51077,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3390_cryst14100837",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3390_cryst14100837.md",
+      "source_chars": 55785,
+      "cleaned_chars": 44453,
+      "strip_fraction": 0.2031,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.21.272",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.21.272.md",
+      "source_chars": 12151,
+      "cleaned_chars": 12151,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.72",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.7.72.md",
+      "source_chars": 8956,
+      "cleaned_chars": 7409,
+      "strip_fraction": 0.1727,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_2018gl077764",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_2018gl077764.md",
+      "source_chars": 49771,
+      "cleaned_chars": 41784,
+      "strip_fraction": 0.1605,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1007_s00269-022-01217-2",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1007_s00269-022-01217-2.md",
+      "source_chars": 80819,
+      "cleaned_chars": 76290,
+      "strip_fraction": 0.056,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2009.04142.x",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1111_j.1365-246x.2009.04142.x.md",
+      "source_chars": 109848,
+      "cleaned_chars": 84416,
+      "strip_fraction": 0.2315,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.2000.00253.x",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1046_j.1365-246x.2000.00253.x.md",
+      "source_chars": 42194,
+      "cleaned_chars": 38741,
+      "strip_fraction": 0.0818,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.107.224109",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.107.224109.md",
+      "source_chars": 97925,
+      "cleaned_chars": 96059,
+      "strip_fraction": 0.0191,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.5194_ejm-37-773-2025",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.5194_ejm-37-773-2025.md",
+      "source_chars": 63161,
+      "cleaned_chars": 48255,
+      "strip_fraction": 0.236,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1002_2016gl069332",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1002_2016gl069332.md",
+      "source_chars": 58424,
+      "cleaned_chars": 37269,
+      "strip_fraction": 0.3621,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_s41598-017-05523-6",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_s41598-017-05523-6.md",
+      "source_chars": 47641,
+      "cleaned_chars": 37328,
+      "strip_fraction": 0.2165,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3390_min11030322",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3390_min11030322.md",
+      "source_chars": 76351,
+      "cleaned_chars": 52462,
+      "strip_fraction": 0.3129,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1007_s00269-022-01189-3",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1007_s00269-022-01189-3.md",
+      "source_chars": 40592,
+      "cleaned_chars": 31118,
+      "strip_fraction": 0.2334,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2005.02642.x",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1111_j.1365-246x.2005.02642.x.md",
+      "source_chars": 100914,
+      "cleaned_chars": 77261,
+      "strip_fraction": 0.2344,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1046_j.1365-246x.1998.00560.x",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1046_j.1365-246x.1998.00560.x.md",
+      "source_chars": 126614,
+      "cleaned_chars": 113960,
+      "strip_fraction": 0.0999,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevlett.106.118501",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevlett.106.118501.md",
+      "source_chars": 22000,
+      "cleaned_chars": 22000,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physreve.103.013203",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physreve.103.013203.md",
+      "source_chars": 76996,
+      "cleaned_chars": 43813,
+      "strip_fraction": 0.431,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1093_gji_ggab394",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1093_gji_ggab394.md",
+      "source_chars": 195742,
+      "cleaned_chars": 124684,
+      "strip_fraction": 0.363,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.17485_ijst_v16i12.2507",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.17485_ijst_v16i12.2507.md",
+      "source_chars": 33575,
+      "cleaned_chars": 26790,
+      "strip_fraction": 0.2021,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2004.02549.x",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1111_j.1365-246x.2004.02549.x.md",
+      "source_chars": 110248,
+      "cleaned_chars": 89721,
+      "strip_fraction": 0.1862,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1002_2014gl062888",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1002_2014gl062888.md",
+      "source_chars": 47423,
+      "cleaned_chars": 32363,
+      "strip_fraction": 0.3176,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.101.024107",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.101.024107.md",
+      "source_chars": 73193,
+      "cleaned_chars": 56804,
+      "strip_fraction": 0.2239,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.63.224115",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.63.224115.md",
+      "source_chars": 79819,
+      "cleaned_chars": 79355,
+      "strip_fraction": 0.0058,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2007.03454.x",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1111_j.1365-246x.2007.03454.x.md",
+      "source_chars": 110779,
+      "cleaned_chars": 91024,
+      "strip_fraction": 0.1783,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.103.104108",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.103.104108.md",
+      "source_chars": 38539,
+      "cleaned_chars": 33665,
+      "strip_fraction": 0.1265,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1063_1.5126624",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1063_1.5126624.md",
+      "source_chars": 63262,
+      "cleaned_chars": 44071,
+      "strip_fraction": 0.3034,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_jmps.101.95",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_jmps.101.95.md",
+      "source_chars": 69613,
+      "cleaned_chars": 52784,
+      "strip_fraction": 0.2418,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1098_rsta.2022.0331",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1098_rsta.2022.0331.md",
+      "source_chars": 36923,
+      "cleaned_chars": 36923,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_jmps.060316",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_jmps.060316.md",
+      "source_chars": 17046,
+      "cleaned_chars": 13881,
+      "strip_fraction": 0.1857,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.064101",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.99.064101.md",
+      "source_chars": 54616,
+      "cleaned_chars": 54616,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.3.264",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.3.264.md",
+      "source_chars": 1577,
+      "cleaned_chars": 1577,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.21.221",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.21.221.md",
+      "source_chars": 19801,
+      "cleaned_chars": 19801,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1295_koron.52.97",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1295_koron.52.97.md",
+      "source_chars": 173426,
+      "cleaned_chars": 173426,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.14.173",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.14.173.md",
+      "source_chars": 22986,
+      "cleaned_chars": 22986,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevlett.101.185502",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevlett.101.185502.md",
+      "source_chars": 22876,
+      "cleaned_chars": 22876,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.12693_aphyspola.115.709",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.12693_aphyspola.115.709.md",
+      "source_chars": 20918,
+      "cleaned_chars": 19205,
+      "strip_fraction": 0.0819,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_srep17188",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_srep17188.md",
+      "source_chars": 45166,
+      "cleaned_chars": 37819,
+      "strip_fraction": 0.1627,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_2019gl085476",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_2019gl085476.md",
+      "source_chars": 72725,
+      "cleaned_chars": 52757,
+      "strip_fraction": 0.2746,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1111_j.1365-246x.2009.04338.x",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1111_j.1365-246x.2009.04338.x.md",
+      "source_chars": 86164,
+      "cleaned_chars": 78571,
+      "strip_fraction": 0.0881,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_2019gl085889",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_2019gl085889.md",
+      "source_chars": 44969,
+      "cleaned_chars": 34730,
+      "strip_fraction": 0.2277,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.5940_jcrsj.43.84",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.5940_jcrsj.43.84.md",
+      "source_chars": 17077,
+      "cleaned_chars": 17077,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4294_jpe1952.43.457",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4294_jpe1952.43.457.md",
+      "source_chars": 63202,
+      "cleaned_chars": 42809,
+      "strip_fraction": 0.3227,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1093_gji_ggac180",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1093_gji_ggac180.md",
+      "source_chars": 71043,
+      "cleaned_chars": 59848,
+      "strip_fraction": 0.1576,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_jmps.97.144",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_jmps.97.144.md",
+      "source_chars": 41437,
+      "cleaned_chars": 36010,
+      "strip_fraction": 0.131,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4236_jmp.2012.312238",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4236_jmp.2012.312238.md",
+      "source_chars": 16613,
+      "cleaned_chars": 14641,
+      "strip_fraction": 0.1187,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevmaterials.5.113602",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevmaterials.5.113602.md",
+      "source_chars": 43116,
+      "cleaned_chars": 28614,
+      "strip_fraction": 0.3363,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1093_gji_ggad295",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1093_gji_ggad295.md",
+      "source_chars": 47280,
+      "cleaned_chars": 38479,
+      "strip_fraction": 0.1861,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.119",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.7.119.md",
+      "source_chars": 7695,
+      "cleaned_chars": 6733,
+      "strip_fraction": 0.125,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_s41467-021-21170-y",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_s41467-021-21170-y.md",
+      "source_chars": 71748,
+      "cleaned_chars": 61688,
+      "strip_fraction": 0.1402,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.1.177",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.1.177.md",
+      "source_chars": 6990,
+      "cleaned_chars": 6990,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_jmps.061103",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_jmps.061103.md",
+      "source_chars": 29300,
+      "cleaned_chars": 22838,
+      "strip_fraction": 0.2205,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1002_2014jb011397",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1002_2014jb011397.md",
+      "source_chars": 74840,
+      "cleaned_chars": 58794,
+      "strip_fraction": 0.2144,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.23.103",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.23.103.md",
+      "source_chars": 22576,
+      "cleaned_chars": 22576,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1360_csb1999-44-15-1662",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1360_csb1999-44-15-1662.md",
+      "source_chars": 9792,
+      "cleaned_chars": 9792,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.48175_ijarsct-7118",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.48175_ijarsct-7118.md",
+      "source_chars": 19816,
+      "cleaned_chars": 18496,
+      "strip_fraction": 0.0666,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_srep34771",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_srep34771.md",
+      "source_chars": 53100,
+      "cleaned_chars": 39213,
+      "strip_fraction": 0.2615,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.102.184309",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.102.184309.md",
+      "source_chars": 50917,
+      "cleaned_chars": 42439,
+      "strip_fraction": 0.1665,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_srep37896",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_srep37896.md",
+      "source_chars": 33195,
+      "cleaned_chars": 25405,
+      "strip_fraction": 0.2347,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1093_nsr_nwaa270",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1093_nsr_nwaa270.md",
+      "source_chars": 11463,
+      "cleaned_chars": 9537,
+      "strip_fraction": 0.168,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2138_am-2021-7685ccby",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2138_am-2021-7685ccby.md",
+      "source_chars": 107643,
+      "cleaned_chars": 95734,
+      "strip_fraction": 0.1106,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1186_s40645-016-0089-2",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1186_s40645-016-0089-2.md",
+      "source_chars": 36424,
+      "cleaned_chars": 26963,
+      "strip_fraction": 0.2597,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3390_min12080922",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3390_min12080922.md",
+      "source_chars": 87460,
+      "cleaned_chars": 72591,
+      "strip_fraction": 0.17,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1007_s00269-016-0869-7",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1007_s00269-016-0869-7.md",
+      "source_chars": 24896,
+      "cleaned_chars": 20615,
+      "strip_fraction": 0.172,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevlett.104.208501",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevlett.104.208501.md",
+      "source_chars": 22890,
+      "cleaned_chars": 22890,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2138_am-2023-9208",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2138_am-2023-9208.md",
+      "source_chars": 47439,
+      "cleaned_chars": 30772,
+      "strip_fraction": 0.3513,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.7498_aps.73.20240477",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.7498_aps.73.20240477.md",
+      "source_chars": 35668,
+      "cleaned_chars": 35668,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.82.134101",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.82.134101.md",
+      "source_chars": 59364,
+      "cleaned_chars": 59364,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.5185_amlett.2013.fdm.02",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.5185_amlett.2013.fdm.02.md",
+      "source_chars": 19812,
+      "cleaned_chars": 17836,
+      "strip_fraction": 0.0997,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_2005gl022802",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_2005gl022802.md",
+      "source_chars": 24516,
+      "cleaned_chars": 19204,
+      "strip_fraction": 0.2167,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.12.112",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.12.112.md",
+      "source_chars": 13475,
+      "cleaned_chars": 13475,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.7.166",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.7.166.md",
+      "source_chars": 14115,
+      "cleaned_chars": 12290,
+      "strip_fraction": 0.1293,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2963_jjtp.5.269",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2963_jjtp.5.269.md",
+      "source_chars": 13232,
+      "cleaned_chars": 13232,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.14.265",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.14.265.md",
+      "source_chars": 25713,
+      "cleaned_chars": 25713,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.72.014114",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.72.014114.md",
+      "source_chars": 36029,
+      "cleaned_chars": 32454,
+      "strip_fraction": 0.0992,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.30.140",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.30.140.md",
+      "source_chars": 33692,
+      "cleaned_chars": 33692,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_gkk.150104",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_gkk.150104.md",
+      "source_chars": 44956,
+      "cleaned_chars": 44956,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1360_n072015-00363",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1360_n072015-00363.md",
+      "source_chars": 95331,
+      "cleaned_chars": 95331,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_srep15534",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_srep15534.md",
+      "source_chars": 36713,
+      "cleaned_chars": 27711,
+      "strip_fraction": 0.2452,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_s41598-021-91180-9",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_s41598-021-91180-9.md",
+      "source_chars": 55674,
+      "cleaned_chars": 40973,
+      "strip_fraction": 0.2641,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_2006gl025736",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_2006gl025736.md",
+      "source_chars": 21958,
+      "cleaned_chars": 14725,
+      "strip_fraction": 0.3294,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1063_5.0017555",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1063_5.0017555.md",
+      "source_chars": 83901,
+      "cleaned_chars": 83181,
+      "strip_fraction": 0.0086,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3390_ceramics7030078",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3390_ceramics7030078.md",
+      "source_chars": 63679,
+      "cleaned_chars": 48563,
+      "strip_fraction": 0.2374,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3390_ma14051258",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3390_ma14051258.md",
+      "source_chars": 54246,
+      "cleaned_chars": 43230,
+      "strip_fraction": 0.2031,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.91.020101",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.91.020101.md",
+      "source_chars": 57445,
+      "cleaned_chars": 57445,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3390_min9090562",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3390_min9090562.md",
+      "source_chars": 42705,
+      "cleaned_chars": 35051,
+      "strip_fraction": 0.1792,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1016_j.epsl.2021.116973",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1016_j.epsl.2021.116973.md",
+      "source_chars": 70277,
+      "cleaned_chars": 58977,
+      "strip_fraction": 0.1608,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1186_s40645-020-00333-3",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1186_s40645-020-00333-3.md",
+      "source_chars": 33345,
+      "cleaned_chars": 24089,
+      "strip_fraction": 0.2776,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_srep33337",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_srep33337.md",
+      "source_chars": 47309,
+      "cleaned_chars": 34624,
+      "strip_fraction": 0.2681,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1007_s00269-015-0762-9",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1007_s00269-015-0762-9.md",
+      "source_chars": 52877,
+      "cleaned_chars": 46372,
+      "strip_fraction": 0.123,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1088_2516-1075_ac522b",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1088_2516-1075_ac522b.md",
+      "source_chars": 33528,
+      "cleaned_chars": 26484,
+      "strip_fraction": 0.2101,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_s41598-020-63202-5",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_s41598-020-63202-5.md",
+      "source_chars": 49499,
+      "cleaned_chars": 37002,
+      "strip_fraction": 0.2525,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.26565_2312-4334-2023-2-23",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.26565_2312-4334-2023-2-23.md",
+      "source_chars": 28749,
+      "cleaned_chars": 20826,
+      "strip_fraction": 0.2756,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_jmps.230422",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_jmps.230422.md",
+      "source_chars": 56128,
+      "cleaned_chars": 54908,
+      "strip_fraction": 0.0217,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.61326_actanatsci.v5i1.1",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.61326_actanatsci.v5i1.1.md",
+      "source_chars": 32550,
+      "cleaned_chars": 29604,
+      "strip_fraction": 0.0905,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1016_j.crte.2018.06.012",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1016_j.crte.2018.06.012.md",
+      "source_chars": 86469,
+      "cleaned_chars": 64632,
+      "strip_fraction": 0.2525,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevlett.129.025701",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevlett.129.025701.md",
+      "source_chars": 33188,
+      "cleaned_chars": 33188,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_jmps.150417",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_jmps.150417.md",
+      "source_chars": 54778,
+      "cleaned_chars": 33749,
+      "strip_fraction": 0.3839,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3390_min9100614",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3390_min9100614.md",
+      "source_chars": 53229,
+      "cleaned_chars": 39135,
+      "strip_fraction": 0.2648,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_gkk1952.23.105",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_gkk1952.23.105.md",
+      "source_chars": 10034,
+      "cleaned_chars": 10034,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.12693_aphyspola.91.659",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.12693_aphyspola.91.659.md",
+      "source_chars": 25904,
+      "cleaned_chars": 22558,
+      "strip_fraction": 0.1292,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.5026_jgeography.109.6_859",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.5026_jgeography.109.6_859.md",
+      "source_chars": 9352,
+      "cleaned_chars": 9352,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1063_1.3380848",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1063_1.3380848.md",
+      "source_chars": 45933,
+      "cleaned_chars": 41843,
+      "strip_fraction": 0.089,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1126_science.1198429",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1126_science.1198429.md",
+      "source_chars": 17148,
+      "cleaned_chars": 14080,
+      "strip_fraction": 0.1789,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_s41467-018-07265-z",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_s41467-018-07265-z.md",
+      "source_chars": 58636,
+      "cleaned_chars": 48202,
+      "strip_fraction": 0.1779,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_gkk.190107",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_gkk.190107.md",
+      "source_chars": 36819,
+      "cleaned_chars": 36819,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1007_s00269-019-01024-2",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1007_s00269-019-01024-2.md",
+      "source_chars": 55560,
+      "cleaned_chars": 53138,
+      "strip_fraction": 0.0436,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_srep18347",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_srep18347.md",
+      "source_chars": 42313,
+      "cleaned_chars": 35411,
+      "strip_fraction": 0.1631,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_ncomms15735",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_ncomms15735.md",
+      "source_chars": 39042,
+      "cleaned_chars": 31157,
+      "strip_fraction": 0.202,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.98.054102",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.98.054102.md",
+      "source_chars": 38248,
+      "cleaned_chars": 31104,
+      "strip_fraction": 0.1868,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.3.19",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.3.19.md",
+      "source_chars": 9025,
+      "cleaned_chars": 9025,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3390_cryst13081258",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3390_cryst13081258.md",
+      "source_chars": 66674,
+      "cleaned_chars": 56001,
+      "strip_fraction": 0.1601,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_gkk1952.26.15",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_gkk1952.26.15.md",
+      "source_chars": 16365,
+      "cleaned_chars": 16365,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1063_1.4926887",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1063_1.4926887.md",
+      "source_chars": 52510,
+      "cleaned_chars": 45748,
+      "strip_fraction": 0.1288,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3724_j.issn.1007-2802.20240130",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3724_j.issn.1007-2802.20240130.md",
+      "source_chars": 41484,
+      "cleaned_chars": 41484,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2465_gkk1952.27.11",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2465_gkk1952.27.11.md",
+      "source_chars": 13536,
+      "cleaned_chars": 13536,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1295_koron.59.101",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1295_koron.59.101.md",
+      "source_chars": 6992,
+      "cleaned_chars": 6992,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4294_zisin1948.44.supplement_183",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4294_zisin1948.44.supplement_183.md",
+      "source_chars": 80569,
+      "cleaned_chars": 80569,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.5194_nhess-12-1841-2012",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.5194_nhess-12-1841-2012.md",
+      "source_chars": 19088,
+      "cleaned_chars": 13626,
+      "strip_fraction": 0.2861,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.18.351",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.18.351.md",
+      "source_chars": 16646,
+      "cleaned_chars": 16646,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.92.085142",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.92.085142.md",
+      "source_chars": 31323,
+      "cleaned_chars": 20994,
+      "strip_fraction": 0.3298,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3390_min9120762",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3390_min9120762.md",
+      "source_chars": 54182,
+      "cleaned_chars": 41348,
+      "strip_fraction": 0.2369,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2138_am-2022-8546",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2138_am-2022-8546.md",
+      "source_chars": 75273,
+      "cleaned_chars": 55719,
+      "strip_fraction": 0.2598,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2138_am-2022-8559",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2138_am-2022-8559.md",
+      "source_chars": 72489,
+      "cleaned_chars": 57802,
+      "strip_fraction": 0.2026,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.094113",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.99.094113.md",
+      "source_chars": 54262,
+      "cleaned_chars": 54262,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_s43246-025-00792-5",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_s43246-025-00792-5.md",
+      "source_chars": 58762,
+      "cleaned_chars": 46592,
+      "strip_fraction": 0.2071,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4131_jshpreview.30.102",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4131_jshpreview.30.102.md",
+      "source_chars": 20858,
+      "cleaned_chars": 20858,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_s41467-021-22185-1",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_s41467-021-22185-1.md",
+      "source_chars": 66243,
+      "cleaned_chars": 53877,
+      "strip_fraction": 0.1867,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1295_koron.58.56",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1295_koron.58.56.md",
+      "source_chars": 6520,
+      "cleaned_chars": 6520,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_2017jb015349",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_2017jb015349.md",
+      "source_chars": 44775,
+      "cleaned_chars": 31708,
+      "strip_fraction": 0.2918,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1002_2017gl076536",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1002_2017gl076536.md",
+      "source_chars": 33581,
+      "cleaned_chars": 22371,
+      "strip_fraction": 0.3338,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.102.104112",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.102.104112.md",
+      "source_chars": 31633,
+      "cleaned_chars": 25915,
+      "strip_fraction": 0.1808,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_2020jb020337",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_2020jb020337.md",
+      "source_chars": 105610,
+      "cleaned_chars": 78137,
+      "strip_fraction": 0.2601,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.107.184112",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.107.184112.md",
+      "source_chars": 26301,
+      "cleaned_chars": 19104,
+      "strip_fraction": 0.2736,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2138_am-2019-6913",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2138_am-2019-6913.md",
+      "source_chars": 82560,
+      "cleaned_chars": 63030,
+      "strip_fraction": 0.2366,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_s41467-021-26115-z",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_s41467-021-26115-z.md",
+      "source_chars": 58352,
+      "cleaned_chars": 44245,
+      "strip_fraction": 0.2418,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.99.184103",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.99.184103.md",
+      "source_chars": 29683,
+      "cleaned_chars": 29683,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.84.134417",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.84.134417.md",
+      "source_chars": 28059,
+      "cleaned_chars": 22922,
+      "strip_fraction": 0.1831,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2138_am-2020-7309",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2138_am-2020-7309.md",
+      "source_chars": 77729,
+      "cleaned_chars": 76345,
+      "strip_fraction": 0.0178,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4401_ag-8397",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4401_ag-8397.md",
+      "source_chars": 42440,
+      "cleaned_chars": 35351,
+      "strip_fraction": 0.167,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1140_epjp_s13360-022-03211-7",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1140_epjp_s13360-022-03211-7.md",
+      "source_chars": 52452,
+      "cleaned_chars": 45589,
+      "strip_fraction": 0.1308,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.106.054103",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.106.054103.md",
+      "source_chars": 35305,
+      "cleaned_chars": 26497,
+      "strip_fraction": 0.2495,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1360_n072017-00111",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1360_n072017-00111.md",
+      "source_chars": 87612,
+      "cleaned_chars": 87612,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_s41467-022-30100-5",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_s41467-022-30100-5.md",
+      "source_chars": 51249,
+      "cleaned_chars": 50777,
+      "strip_fraction": 0.0092,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.2183_pjab.68.161",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.2183_pjab.68.161.md",
+      "source_chars": 18494,
+      "cleaned_chars": 17265,
+      "strip_fraction": 0.0665,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.4401_ag-5107",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.4401_ag-5107.md",
+      "source_chars": 6602,
+      "cleaned_chars": 6029,
+      "strip_fraction": 0.0868,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1002_2017gl073294",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1002_2017gl073294.md",
+      "source_chars": 46829,
+      "cleaned_chars": 37364,
+      "strip_fraction": 0.2021,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.90.195205",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.90.195205.md",
+      "source_chars": 52424,
+      "cleaned_chars": 52424,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1093_gji_ggu045",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1093_gji_ggu045.md",
+      "source_chars": 65061,
+      "cleaned_chars": 40595,
+      "strip_fraction": 0.376,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.3390_min9110650",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.3390_min9110650.md",
+      "source_chars": 38864,
+      "cleaned_chars": 26592,
+      "strip_fraction": 0.3158,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.103.054401",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.103.054401.md",
+      "source_chars": 54328,
+      "cleaned_chars": 54328,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1103_physrevb.84.245129",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1103_physrevb.84.245129.md",
+      "source_chars": 54880,
+      "cleaned_chars": 54880,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1029_2020jb020783",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1029_2020jb020783.md",
+      "source_chars": 94226,
+      "cleaned_chars": 94226,
+      "strip_fraction": 0.0,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1016_j.pepi.2018.12.005",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1016_j.pepi.2018.12.005.md",
+      "source_chars": 77888,
+      "cleaned_chars": 77861,
+      "strip_fraction": 0.0003,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1002_2015jb012123",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1002_2015jb012123.md",
+      "source_chars": 114022,
+      "cleaned_chars": 99829,
+      "strip_fraction": 0.1245,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_s41561-025-01725-0",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_s41561-025-01725-0.md",
+      "source_chars": 47129,
+      "cleaned_chars": 34648,
+      "strip_fraction": 0.2648,
+      "heavy_strip": false
+    },
+    {
+      "paper_id": "10.1038_s41598-021-00403-6",
+      "status": "success",
+      "path": "artifacts/markdown_clean/10.1038_s41598-021-00403-6.md",
+      "source_chars": 63820,
+      "cleaned_chars": 50699,
+      "strip_fraction": 0.2056,
+      "heavy_strip": false
+    }
+  ],
+  "heavy_strip_fraction": 0.5,
+  "heavy_strip_count": 0
+}
