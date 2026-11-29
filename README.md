@@ -38,7 +38,7 @@ The full open-access export is `artifacts/output/database.json` (266 entries fro
 
 `viscosity_silicate_melt_run/post_processing/scripts/build_table.py` writes oxide weight percent, pressure in GPa, temperature in °C, and log viscosity.
 
-`database.xlsx` is the archive, 7,643 rows from 301 papers. `databaseClosed.xlsx` keeps analyses whose oxides sum to about 100 wt%. `databaseModel.xlsx` is the subset with pressure, temperature, and viscosity filled in (3,618 rows, 135 papers). The README in that folder explains each cut.
+`database.xlsx` is the archive, 7,643 rows from 301 papers. `databaseClosed.xlsx` keeps analyses whose oxides sum to about 100 wt%. `databaseModel.xlsx` is the subset with pressure, temperature, and viscosity filled in (3,662 rows, 134 papers). The README in that folder explains each cut.
 
 ## Run the open-access pipeline
 

@@ -863,7 +863,7 @@ def _pressure_gpa(value, unit, notes: list[str]) -> float | None:
     if _is_limit(value):
         notes.append("pressure was given as a limit and was left blank")
         return None
-    number = _number(value)
+    number = _number(value, grouped=True)
     if number is None:
         return None
     if number < 0:
@@ -898,7 +898,7 @@ def _temperature_c(value, unit, notes: list[str]) -> float | None:
     if _is_limit(value):
         notes.append("temperature was given as a limit and was left blank")
         return None
-    number = _number(value)
+    number = _number(value, grouped=True)
     if number is None:
         return None
     key = str(unit or "").replace("℃", "C").replace("С", "C").replace("с", "C")
@@ -929,7 +929,7 @@ def _log10_pa_s(value, unit, scale, notes: list[str]) -> float | None:
         notes.append("viscosity was not a single power of ten and was left blank")
         return None
     if number is None:
-        number = _number(value)
+        number = _number(value, grouped=True)
     if number is None or number <= 0 and scale == "linear":
         if number is not None and number <= 0:
             notes.append("the linear viscosity was not positive and was left blank")
@@ -1021,7 +1021,15 @@ def _unused_value_note(label, value) -> str:
     return f"the printed {name} entry {reason}"
 
 
-def _number(value) -> float | None:
+def _number(value, grouped: bool = False) -> float | None:
+    """Read the leading number of a printed value.
+
+    A comma followed by one or two digits, or any comma after a lone zero,
+    is a decimal comma. With grouped=True, thousands separators are removed
+    first; this is used for temperature, pressure, and viscosity, where a
+    paper may print 1 790 or 1,400. Oxide amounts are read without it, so a
+    decimal comma with three digits is never taken for a thousands group.
+    """
     if isinstance(value, bool) or value is None:
         return None
     if isinstance(value, (int, float)):
@@ -1031,12 +1039,34 @@ def _number(value) -> float | None:
     text = str(value).strip().replace("−", "-").replace("–", "-").replace("—", "-")
     if text.startswith("(") and text.endswith(")"):
         text = text[1:-1].strip()
-    if re.fullmatch(r"[<>]?\s*[+-]?\d+,\d{1,2}", text):
+    if re.fullmatch(r"[<>]?\s*[+-]?(?:\d+,\d{1,2}|0,\d+)", text):
         text = text.replace(",", ".")
+    elif grouped:
+        text = _without_thousands_separators(text)
     match = re.match(r"^[<>]?\s*([+-]?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?)", text)
     if not match:
         return None
     return float(match.group(1))
+
+
+# One to three digits, then groups of exactly three digits that all use the
+# same separator: a space (1 790), a comma (1,400), or a period when a decimal
+# comma follows (3.090,30).
+_THOUSANDS = re.compile(
+    r"^([<>]?\s*[+-]?)([1-9]\d{0,2})"
+    r"((?:[ \u00a0\u2009\u202f]\d{3})+|(?:,\d{3})+|(?:\.\d{3})+(?=,\d))(?!\d)"
+)
+
+
+def _without_thousands_separators(text: str) -> str:
+    match = _THOUSANDS.match(text)
+    if not match:
+        return text
+    lead, head, groups = match.groups()
+    rest = text[match.end():]
+    if groups.startswith("."):
+        rest = "." + rest[1:]
+    return lead + head + re.sub(r"\D", "", groups) + rest
 
 
 def _power_of_ten(value) -> float | None:
