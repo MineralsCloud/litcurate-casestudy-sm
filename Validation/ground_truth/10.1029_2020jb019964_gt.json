@@ -1,0 +1,52 @@
+[
+  {
+    "phase": "bridgmanite (Fe3+-Al3+ bearing)",
+    "composition": "(Mg0.5Fe3+0.5)(Al0.5Si0.5)O3 (FA50)",
+    "eos_model": "second-order Birch-Murnaghan",
+    "V0": 172.1,
+    "K0": 229,
+    "Kp": 4,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "bridgmanite (Fe3+-Al3+ bearing)",
+    "composition": "(Mg0.5Fe3+0.5)(Al0.5Si0.5)O3 (FA50)",
+    "eos_model": "second-order Birch-Murnaghan",
+    "V0": 172.0,
+    "K0": 230,
+    "Kp": 4,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "bridgmanite (Fe3+-Al3+ bearing)",
+    "composition": "(Mg0.5Fe3+0.5)(Al0.5Si0.5)O3 (FA50)",
+    "eos_model": "second-order Birch-Murnaghan",
+    "V0": 170.7,
+    "K0": 240,
+    "Kp": 4,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "bridgmanite (Fe3+-Al3+ bearing)",
+    "composition": "(Mg0.5Fe3+0.5)(Al0.5Si0.5)O3 (FA50), Fe3+ at A site, high-spin",
+    "eos_model": "energy-volume fitting",
+    "V0": 176.5,
+    "K0": 212,
+    "Kp": 3.97,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "bridgmanite (Fe-Al bearing, FA10)",
+    "composition": "FA10 Fe-Al bridgmanite (no numeric formula given in this paper)",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": null,
+    "Kp": 3.44,
+    "used_in_validation": true,
+    "origin": "cited"
+  }
+]

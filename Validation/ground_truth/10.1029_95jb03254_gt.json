@@ -1,0 +1,112 @@
+[
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 45.58,
+    "K0": 232,
+    "Kp": 4.8,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "thermal pressure EOS (Anderson/Mie-Gruneisen, equation 3a)",
+    "V0": 45.6,
+    "K0": 233,
+    "Kp": 4.8,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "thermal pressure EOS (Anderson/Mie-Gruneisen, equation 3a)",
+    "V0": 45.61,
+    "K0": 229,
+    "Kp": 4.8,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "thermal pressure EOS (Anderson/Mie-Gruneisen, equation 3a)",
+    "V0": 45.58,
+    "K0": 233,
+    "Kp": 4.8,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 45.37,
+    "K0": 281,
+    "Kp": 4.0,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 45.3,
+    "K0": 282,
+    "Kp": 4.0,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 45.47,
+    "K0": 268,
+    "Kp": 4.3,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 45.71,
+    "K0": 244,
+    "Kp": 4.8,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 275,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 325,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 24.46,
+    "K0": 261,
+    "Kp": 4,
+    "used_in_validation": true,
+    "origin": "cited"
+  }
+]

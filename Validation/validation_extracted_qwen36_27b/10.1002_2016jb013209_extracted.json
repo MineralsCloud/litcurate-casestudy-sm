@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "phase D",
+    "composition": "Mg0.89Fe0.11Al0.37Si1.55H2.65O6",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "85.711(7)",
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "phase D",
+    "composition": "Mg1.14Si1.73H2.81O6",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "85.201(8)",
+    "K0": null,
+    "Kp": null
+  }
+]

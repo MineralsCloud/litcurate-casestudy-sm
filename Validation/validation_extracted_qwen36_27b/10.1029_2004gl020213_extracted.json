@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "silicate perovskite",
+    "composition": "MgSiO3 with 5 mol% Al2O3",
+    "eos_model": "Birch-Murnaghan (3rd order)",
+    "V0": "163.23(1)",
+    "K0": "251.5(27)",
+    "Kp": "4.0(3)"
+  }
+]

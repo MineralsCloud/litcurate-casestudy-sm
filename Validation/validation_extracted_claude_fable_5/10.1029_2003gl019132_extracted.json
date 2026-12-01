@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "bridgmanite (MgSiO3 perovskite)",
+    "composition": "(Mg0.92, Fe0.08)SiO3",
+    "eos_model": "third-order Birch-Murnaghan (Eulerian finite strain)",
+    "V0": null,
+    "K0": "260.1(9)",
+    "Kp": "4.18(4)",
+    "origin": "this_study"
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3rd-order Birch-Murnaghan (3BM) + MGD",
+    "V0": 158.0,
+    "K0": 292,
+    "Kp": 3.74,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Vinet + MGD",
+    "V0": 156.5,
+    "K0": 324,
+    "Kp": 3.3,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "AP2 + MGD",
+    "V0": 155.9,
+    "K0": 336,
+    "Kp": 3.13,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "AP2 + MGD",
+    "V0": 163.45,
+    "K0": 228,
+    "Kp": 4.18,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Keane + MGD",
+    "V0": 157.16,
+    "K0": 310,
+    "Kp": 3.47,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Keane + MGD",
+    "V0": 157.16,
+    "K0": 310,
+    "Kp": 3.47,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Keane + MGD",
+    "V0": 164.26,
+    "K0": 203,
+    "Kp": 5.35,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Keane + MGD",
+    "V0": 164.22,
+    "K0": 205.4,
+    "Kp": 5.069,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Vinet",
+    "V0": 162.86,
+    "K0": 231.93,
+    "Kp": 4.43,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Vinet",
+    "V0": 167.64,
+    "K0": 199.96,
+    "Kp": 4.541,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3rd-order Birch-Murnaghan (3BM) / Vinet + MGD",
+    "V0": 163.81,
+    "K0": 222,
+    "Kp": 4.2,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": 167.67,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3rd-order Birch-Murnaghan (3BM)",
+    "V0": 162.86,
+    "K0": 237,
+    "Kp": 4.0,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3rd-order Birch-Murnaghan (3BM)",
+    "V0": 162.86,
+    "K0": 248,
+    "Kp": 4.0,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3rd-order Birch-Murnaghan (3BM) + MGD",
+    "V0": 162.2,
+    "K0": 231.2,
+    "Kp": 4.0,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3rd-order Birch-Murnaghan (3BM)",
+    "V0": 163.4,
+    "K0": 200,
+    "Kp": 4.23,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3rd-order Birch-Murnaghan (3BM) + MGD",
+    "V0": 162.2,
+    "K0": 225,
+    "Kp": 4.21,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3rd-order Birch-Murnaghan (3BM)",
+    "V0": 161.01,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Vinet",
+    "V0": 165.64,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "this_study"
+  }
+]

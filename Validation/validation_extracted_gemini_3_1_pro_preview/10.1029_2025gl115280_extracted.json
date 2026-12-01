@@ -1,0 +1,42 @@
+[
+  {
+    "phase": "davemaoite",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.16,
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "bridgmanite",
+    "composition": "Mg0.62(2)Fe0.37(3)Al0.34(2)Si0.66(2)Ca0.004(2)O3",
+    "eos_model": "unknown",
+    "V0": 25.49,
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "davemaoite",
+    "composition": null,
+    "eos_model": "unknown",
+    "V0": 45.58,
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "davemaoite",
+    "composition": null,
+    "eos_model": "unknown",
+    "V0": 45.28,
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "davemaoite",
+    "composition": "(Ca0.43(1)K0.20(1)Na0.06Fe0.11(1)Al0.08Mg0.06Cr0.04(2))(Si1.0(2)Al0.00(1))O3",
+    "eos_model": "unknown",
+    "V0": 45.88,
+    "K0": null,
+    "Kp": null
+  }
+]

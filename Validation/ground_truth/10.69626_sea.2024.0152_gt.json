@@ -1,0 +1,12 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15,
+    "used_in_validation": true,
+    "origin": "unknown"
+  }
+]

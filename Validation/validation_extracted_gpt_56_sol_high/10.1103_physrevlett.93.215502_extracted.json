@@ -1,0 +1,26 @@
+[
+  {
+    "phase": "wüstite",
+    "composition": "Fe0.94O",
+    "eos_model": "A + B * P (GPa)",
+    "V0": null,
+    "K0": "153 ± 1",
+    "Kp": "6.1 ± 0.4"
+  },
+  {
+    "phase": "wüstite",
+    "composition": "Fe0.94O",
+    "eos_model": "A + B * P (GPa)",
+    "V0": null,
+    "K0": "165 ± 1",
+    "Kp": "3.7 ± 0.3"
+  },
+  {
+    "phase": "wüstite",
+    "composition": "FeO",
+    "eos_model": "Birch Murnagham's equation of state",
+    "V0": null,
+    "K0": "154.8(2)",
+    "Kp": "5.06(6)"
+  }
+]

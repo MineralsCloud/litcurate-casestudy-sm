@@ -1,0 +1,306 @@
+[
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ relationship, eqs. (1)–(4)",
+    "V0": null,
+    "K0": "214.27 ± 1.32",
+    "Kp": 3.8
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ relationship, eqs. (1)–(4)",
+    "V0": null,
+    "K0": "210.06 ± 1.05",
+    "Kp": 4.0
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ relationship, eqs. (1)–(4)",
+    "V0": null,
+    "K0": "206.06 ± 0.86",
+    "Kp": 4.2
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ relationship, eqs. (1)–(4)",
+    "V0": null,
+    "K0": "202.25 ± 0.75",
+    "Kp": 4.4
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ relationship, eqs. (1)–(4)",
+    "V0": null,
+    "K0": "198.62 ± 0.74",
+    "Kp": 4.6
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 228.24,
+    "Kp": "3.8110"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 229.86,
+    "Kp": "3.9707"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 232.24,
+    "Kp": "4.0880"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 235.37,
+    "Kp": "4.1436"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 239.37,
+    "Kp": "4.1060"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 230.64,
+    "Kp": "3.8120"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 233.25,
+    "Kp": "3.9660"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 236.69,
+    "Kp": "4.0711"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 240.97,
+    "Kp": "4.1069"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 246.25,
+    "Kp": "4.0336"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 234.29,
+    "Kp": "3.8143"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 238.38,
+    "Kp": "3.9589"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 243.41,
+    "Kp": "4.0472"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 249.39,
+    "Kp": "4.0546"
+  },
+  {
+    "phase": "lower mantle mineral aggregate",
+    "composition": "mixture of (Mg,Fe)SiO3 perovskite, (Mg,Fe)O magnesiowüstite and CaSiO3 perovskite",
+    "eos_model": "reciprocal K′ EOS with thermodynamic extrapolation to 290 K",
+    "V0": null,
+    "K0": 256.62,
+    "Kp": "3.9283"
+  },
+  {
+    "phase": "bridgmanite / Mg–Fe perovskite",
+    "composition": "(Mg,Fe)SiO3; Fe/(Fe+Mg) = f",
+    "eos_model": "not specified; mineral-property input for Voigt–Reuss composite matching",
+    "V0": null,
+    "K0": 264,
+    "Kp": "3.8–4.0"
+  },
+  {
+    "phase": "magnesiowüstite",
+    "composition": "(Mg,Fe)O; Fe/(Fe+Mg) = 2f",
+    "eos_model": "not specified; mineral-property input for Voigt–Reuss composite matching",
+    "V0": null,
+    "K0": "162.5",
+    "Kp": "4.13"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified; mineral-property input for Voigt–Reuss composite matching",
+    "V0": null,
+    "K0": "220–280",
+    "Kp": "4.0–4.7"
+  },
+  {
+    "phase": "bridgmanite / Mg perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "reciprocal lower-mantle K′ EOS combined with Voigt–Reuss mineral-composite matching",
+    "V0": null,
+    "K0": null,
+    "Kp": "3.8"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.58(7)",
+    "K0": "325(10)",
+    "Kp": "4.0"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.58(7)",
+    "K0": "288(13)",
+    "Kp": "4.0"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.60(10)",
+    "K0": "275(12)",
+    "Kp": "4.0"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.37(8)",
+    "K0": "281(4)",
+    "Kp": "4.0"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.83(7)",
+    "K0": "280(23)",
+    "Kp": "4.0"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.58(4)",
+    "K0": "232(8)",
+    "Kp": "4.8(3)"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.58",
+    "K0": "212",
+    "Kp": null
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.58",
+    "K0": "236(2)",
+    "Kp": "3.9(2)"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.06",
+    "K0": "256",
+    "Kp": "4.72"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "44.96",
+    "K0": "301",
+    "Kp": "4.0"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "46.15",
+    "K0": "254",
+    "Kp": "4.4"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.04",
+    "K0": "238",
+    "Kp": "4.18"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.62",
+    "K0": "227",
+    "Kp": "4.29"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.35",
+    "K0": "241",
+    "Kp": "4.14"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "lower mantle (bulk aggregate)",
+    "composition": "Earth's lower mantle - no mineralogical composition given",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 206.09,
+    "Kp": 4.2,
+    "used_in_validation": false
+  }
+]

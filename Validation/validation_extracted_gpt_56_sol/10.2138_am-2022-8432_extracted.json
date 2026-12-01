@@ -1,0 +1,122 @@
+[
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "Na0.93Al1.02Si1.00O4",
+    "eos_model": "third-order Birch-Murnaghan equation of state",
+    "V0": "241.6(1)",
+    "K0": "220(4)",
+    "Kp": "2.6(3)"
+  },
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "Na0.88Al0.99Fe0.13Si0.94O4",
+    "eos_model": "third-order Birch-Murnaghan equation of state",
+    "V0": "244.2(2)",
+    "K0": "211(6)",
+    "Kp": "2.6(3)"
+  },
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "Na0.93Al1.02Si1.00O4",
+    "eos_model": "third-order Birch-Murnaghan equation of state",
+    "V0": "241.5(1)",
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "Na0.88Al0.99Fe0.13Si0.94O4",
+    "eos_model": "third-order Birch-Murnaghan equation of state",
+    "V0": "244.0(2)",
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "calcium-ferrite phase",
+    "composition": "Fe-free CF",
+    "eos_model": "equation of state; order not specified in the provided text",
+    "V0": null,
+    "K0": "201(9)",
+    "Kp": "4"
+  },
+  {
+    "phase": "calcium-ferrite phase",
+    "composition": "Fe-bearing CF, high-spin state",
+    "eos_model": "equation of state; order not specified in the provided text",
+    "V0": null,
+    "K0": "208(3)",
+    "Kp": "4"
+  },
+  {
+    "phase": "calcium-ferrite phase",
+    "composition": "Fe-bearing CF, low-spin state",
+    "eos_model": "equation of state; order not specified in the provided text",
+    "V0": null,
+    "K0": "202(7)",
+    "Kp": "4"
+  },
+  {
+    "phase": "calcium-ferrite phase",
+    "composition": "not specified in the provided text",
+    "eos_model": "equation of state; model not specified in the provided text",
+    "V0": null,
+    "K0": "185(5)",
+    "Kp": null
+  },
+  {
+    "phase": "calcium-ferrite phase",
+    "composition": "not specified in the provided text",
+    "eos_model": "equation of state; model not specified in the provided text",
+    "V0": null,
+    "K0": "214(14)",
+    "Kp": "3.6(5)"
+  },
+  {
+    "phase": "calcium-ferrite phase",
+    "composition": "not specified in the provided text",
+    "eos_model": "equation of state; model not specified in the provided text",
+    "V0": null,
+    "K0": "220(1)",
+    "Kp": "4.1(1)"
+  },
+  {
+    "phase": "calcium-ferrite type MgAl2O4",
+    "composition": "MgAl2O4 in MORB composition",
+    "eos_model": "equation of state; model not specified in the provided text",
+    "V0": null,
+    "K0": "184–243",
+    "Kp": null
+  },
+  {
+    "phase": "calcium-ferrite type MgAl2O4",
+    "composition": "MgAl2O4",
+    "eos_model": "thermal equation of state",
+    "V0": null,
+    "K0": "205(6)",
+    "Kp": null
+  },
+  {
+    "phase": "NaO8 polyhedron in calcium-ferrite type NaAlSiO4",
+    "composition": "NaO8 polyhedron in Fe-free Na0.93Al1.02Si1.00O4",
+    "eos_model": "equation-of-state fit with K0′ fixed at 4; model order not otherwise specified",
+    "V0": null,
+    "K0": "127",
+    "Kp": "4"
+  },
+  {
+    "phase": "(Al,Si)O6 octahedron in calcium-ferrite type NaAlSiO4",
+    "composition": "(Al,Si)O6 octahedra in Fe-free Na0.93Al1.02Si1.00O4",
+    "eos_model": "equation-of-state fit with K0′ fixed at 4; model order not otherwise specified",
+    "V0": null,
+    "K0": "~304",
+    "Kp": "4"
+  },
+  {
+    "phase": "SiO6 octahedron in stishovite",
+    "composition": "SiO2",
+    "eos_model": "polyhedral compressibility/EOS; model not specified in the provided text",
+    "V0": null,
+    "K0": "303-346",
+    "Kp": null
+  }
+]

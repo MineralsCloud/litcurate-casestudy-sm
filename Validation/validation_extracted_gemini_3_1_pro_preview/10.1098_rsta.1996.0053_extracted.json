@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "perovskite",
+    "composition": "(Mg1-x,Fex)SiO3",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 24.46,
+    "K0": 261,
+    "Kp": 3.75
+  },
+  {
+    "phase": "magnesiowüstite",
+    "composition": "(Mg1-y,Fey)O",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 11.25,
+    "K0": 157,
+    "Kp": 4
+  }
+]

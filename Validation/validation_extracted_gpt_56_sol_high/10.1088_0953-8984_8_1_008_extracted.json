@@ -1,0 +1,66 @@
+[
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "Murnaghan (equation (1))",
+    "V0": 123.747,
+    "K0": 157,
+    "Kp": 4.37
+  },
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "Birch (equation (2))",
+    "V0": 123.747,
+    "K0": 157,
+    "Kp": 4.37
+  },
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "Parsafar–Mason (equation (3))",
+    "V0": 123.747,
+    "K0": 157,
+    "Kp": 4.37
+  },
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "Kumari–Dass (equation (4))",
+    "V0": 123.747,
+    "K0": 157,
+    "Kp": 4.37
+  },
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "Dodson (equation (5))",
+    "V0": 123.747,
+    "K0": 157,
+    "Kp": 4.37
+  },
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "Vinet (equation (6))",
+    "V0": 123.747,
+    "K0": 157,
+    "Kp": 4.37
+  },
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "Hama–Suito QSM-modified Vinet EOS (equation (20))",
+    "V0": 123.747,
+    "K0": 157,
+    "Kp": 4.37
+  },
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3",
+    "eos_model": "Vinet (equation (6)) with the static-lattice pressure used in the Debye thermal model",
+    "V0": 40.25,
+    "K0": 272,
+    "Kp": 3.8
+  }
+]

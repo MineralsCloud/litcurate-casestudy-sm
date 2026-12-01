@@ -1,0 +1,31 @@
+[
+  {
+    "phase": "bridgmanite / MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 252.0,
+    "Kp": 4.38,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 253.7,
+    "Kp": 4.03,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "akimotoite (MgSiO3 ilmenite)",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 215.3,
+    "Kp": 4.91,
+    "used_in_validation": false
+  }
+]

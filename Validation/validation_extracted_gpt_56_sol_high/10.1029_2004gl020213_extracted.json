@@ -1,0 +1,50 @@
+[
+  {
+    "phase": "aluminous MgSiO3 perovskite",
+    "composition": "MgSiO3 perovskite containing 5 mol% Al2O3",
+    "eos_model": "2nd order Birch-Murnaghan equation of state",
+    "V0": "163.23(1)",
+    "K0": "251.5(13)",
+    "Kp": "4"
+  },
+  {
+    "phase": "aluminous MgSiO3 perovskite",
+    "composition": "MgSiO3 perovskite containing 5 mol% Al2O3",
+    "eos_model": "3rd order Birch-Murnaghan equation",
+    "V0": "163.23(1)",
+    "K0": "251.5(27)",
+    "Kp": "4.0(3)"
+  },
+  {
+    "phase": "aluminous MgSiO3 perovskite",
+    "composition": "MgSiO3 perovskite containing 5 mol% Al2O3",
+    "eos_model": "equation-of-state fit recalculated with the ruby pressure scale throughout; order not specified",
+    "V0": null,
+    "K0": "259(4)",
+    "Kp": null
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3 magnesian end-member",
+    "eos_model": "static-compression equation of state with K'_0 fixed; model not specified in the supplied text",
+    "V0": null,
+    "K0": "253(9)",
+    "Kp": "4"
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3 magnesian end-member",
+    "eos_model": "static-compression equation of state with K'_0 adjusted; model not specified in the supplied text",
+    "V0": null,
+    "K0": "259",
+    "Kp": "3.7"
+  },
+  {
+    "phase": "aluminous MgSiO3 perovskite",
+    "composition": "MgSiO3 perovskite containing 5 mol% Al2O3",
+    "eos_model": "not specified; ambient unit-cell volume",
+    "V0": "163.26(1)",
+    "K0": null,
+    "Kp": null
+  }
+]

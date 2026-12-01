@@ -1,0 +1,112 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 74.698,
+    "K0": 164,
+    "Kp": 4.05,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 74.73,
+    "K0": 163,
+    "Kp": 4.08,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 74.69,
+    "K0": 164.6,
+    "Kp": 4.03,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 74.687,
+    "K0": 159.6,
+    "Kp": 3.74,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 74.697,
+    "K0": 159.5,
+    "Kp": 3.74,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 74.695,
+    "K0": 160.2,
+    "Kp": 3.709,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 74.698,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": null,
+    "K0": 160.2,
+    "Kp": 3.99,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 74.53,
+    "K0": 170,
+    "Kp": 3.59,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": null,
+    "K0": 165,
+    "Kp": 3.74,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Birch-Murnaghan (primary scale)",
+    "V0": null,
+    "K0": 160.2,
+    "Kp": 4.03,
+    "used_in_validation": true,
+    "origin": "cited"
+  }
+]

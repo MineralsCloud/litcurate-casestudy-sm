@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "ε-FeOOH",
+    "composition": "FeOOH",
+    "eos_model": "Birch-Murnaghan 3rd order",
+    "V0": "57.43(7)",
+    "K0": "188(4)",
+    "Kp": "5.19(12)"
+  },
+  {
+    "phase": "ε-FeOOH",
+    "composition": "FeOOH",
+    "eos_model": "Birch-Murnaghan 3rd order",
+    "V0": "58.62(5)",
+    "K0": "223(2)",
+    "Kp": "4.07(3)"
+  }
+]

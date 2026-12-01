@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 24.44,
+    "K0": 261,
+    "Kp": 4.0
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 11.25,
+    "K0": 160,
+    "Kp": 4.1
+  }
+]

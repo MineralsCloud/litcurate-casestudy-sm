@@ -1,0 +1,72 @@
+[
+  {
+    "phase": "Al-bearing MgSiO3 perovskite (Al.05-pv, bridgmanite)",
+    "composition": "MgSiO3 perovskite with 5 mol% Al2O3",
+    "eos_model": "2nd order Birch-Murnaghan",
+    "V0": 163.23,
+    "K0": 251.5,
+    "Kp": 4,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "Al-bearing MgSiO3 perovskite (Al.05-pv, bridgmanite)",
+    "composition": "MgSiO3 perovskite with 5 mol% Al2O3",
+    "eos_model": "3rd order Birch-Murnaghan",
+    "V0": 163.23,
+    "K0": 251.5,
+    "Kp": 4.0,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "Al-bearing MgSiO3 perovskite (Al.05-pv, bridgmanite)",
+    "composition": "MgSiO3 perovskite with 5 mol% Al2O3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 253.6,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "Al-bearing MgSiO3 perovskite (Al.05-pv, bridgmanite)",
+    "composition": "MgSiO3 perovskite with 5 mol% Al2O3",
+    "eos_model": "unknown",
+    "V0": 163.26,
+    "K0": 252,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "MgSiO3 perovskite (Mg-pv, bridgmanite)",
+    "composition": "MgSiO3 (Al-free end-member)",
+    "eos_model": "Birch-Murnaghan",
+    "V0": null,
+    "K0": 253,
+    "Kp": 4,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "MgSiO3 perovskite (Mg-pv, bridgmanite)",
+    "composition": "MgSiO3 (Al-free end-member)",
+    "eos_model": "Birch-Murnaghan",
+    "V0": null,
+    "K0": 259,
+    "Kp": 3.7,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "MgSiO3 perovskite (Mg-pv, bridgmanite)",
+    "composition": "MgSiO3 (Al-free end-member)",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 253,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "this_study"
+  }
+]

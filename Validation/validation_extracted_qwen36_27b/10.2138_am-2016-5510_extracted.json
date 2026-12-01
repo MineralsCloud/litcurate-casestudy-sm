@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "ferropericlase / (Mg,Fe)O",
+    "composition": "(Mg0.49Fe0.48)O",
+    "eos_model": "Birch-Murnaghan spin crossover EOS",
+    "V0": "77.29(0)",
+    "K0": "160(2)",
+    "Kp": "4.12(14)"
+  },
+  {
+    "phase": "ferropericlase / (Mg,Fe)O",
+    "composition": "(Mg0.49Fe0.48)O",
+    "eos_model": "Birch-Murnaghan spin crossover EOS",
+    "V0": "73.64(94)",
+    "K0": "173(13)",
+    "Kp": "4"
+  }
+]

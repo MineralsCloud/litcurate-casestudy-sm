@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "ferropericlase",
+    "composition": "MgO",
+    "eos_model": "third order Birch-Murnaghan",
+    "V0": "30.0",
+    "K0": "16.6",
+    "Kp": "6.14"
+  }
+]

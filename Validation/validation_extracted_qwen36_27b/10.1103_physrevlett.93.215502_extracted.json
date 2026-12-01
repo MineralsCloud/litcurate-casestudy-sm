@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "FeO (wüstite)",
+    "composition": "Fe0.94O",
+    "eos_model": "Birch-Murnaghan",
+    "V0": null,
+    "K0": "154.8(2)",
+    "Kp": "5.06(6)"
+  }
+]

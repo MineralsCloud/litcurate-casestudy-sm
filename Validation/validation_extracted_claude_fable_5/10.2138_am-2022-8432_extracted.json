@@ -1,0 +1,74 @@
+[
+  {
+    "phase": "calcium-ferrite (CF) type NaAlSiO4",
+    "composition": "Na0.93Al1.02Si1.00O4 (Fe-free)",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "241.6(1)",
+    "K0": "220(4)",
+    "Kp": "2.6(3)"
+  },
+  {
+    "phase": "calcium-ferrite (CF) type NaAlSiO4 (Fe-bearing)",
+    "composition": "Na0.88Al0.99Fe0.13Si0.94O4 (90% of Fe is Fe3+)",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "244.2(2)",
+    "K0": "211(6)",
+    "Kp": "2.6(3)"
+  },
+  {
+    "phase": "calcium-ferrite (CF) type NaAlSiO4",
+    "composition": "CF-phase (Fe-free), Wu et al. (2017)",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "201(9)",
+    "Kp": 4
+  },
+  {
+    "phase": "calcium-ferrite (CF) type NaAlSiO4 (Fe-bearing, high-spin)",
+    "composition": "Fe-bearing CF phase, high-spin state",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "208(3)",
+    "Kp": 4
+  },
+  {
+    "phase": "calcium-ferrite (CF) type NaAlSiO4 (Fe-bearing, low-spin)",
+    "composition": "Fe-bearing CF phase, low-spin state",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "202(7)",
+    "Kp": 4
+  },
+  {
+    "phase": "calcium-ferrite (CF) type phase",
+    "composition": "CF phase (Guignot and Andrault 2004)",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "185(5)",
+    "Kp": null
+  },
+  {
+    "phase": "calcium-ferrite (CF) type phase",
+    "composition": "CF phase (Imada et al. 2012)",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "214(14)",
+    "Kp": "3.6(5)"
+  },
+  {
+    "phase": "calcium-ferrite (CF) type phase",
+    "composition": "CF phase (Dubrovinsky et al. 2002)",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "220(1)",
+    "Kp": "4.1(1)"
+  },
+  {
+    "phase": "calcium-ferrite (CaFe2O4)-type MgAl2O4",
+    "composition": "MgAl2O4",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "205(6)",
+    "Kp": null
+  }
+]

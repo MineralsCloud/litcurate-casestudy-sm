@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "(Mg,Fe)SiO3 perovskite",
+    "composition": "(Mg0.92, Fe0.08)SiO3",
+    "eos_model": "third-order Birch-Murnaghan finite strain equation of state",
+    "V0": null,
+    "K0": "260.1(9)",
+    "Kp": "4.18(4)"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.83,Fe0.17)O",
+    "eos_model": "third-order Birch-Murnaghan + Mie-Grüneisen-Debye",
+    "V0": 75.849,
+    "K0": 160,
+    "Kp": 4.08,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.75,Fe0.25)O",
+    "eos_model": "third-order Birch-Murnaghan + Mie-Grüneisen-Debye",
+    "V0": 76.372,
+    "K0": 160,
+    "Kp": 4.22,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.83,Fe0.17)O",
+    "eos_model": "unknown",
+    "V0": 75.855,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.75,Fe0.25)O",
+    "eos_model": "unknown",
+    "V0": 76.368,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.64,Fe0.36)O",
+    "eos_model": "high-temperature Birch-Murnaghan + Mie-Grüneisen-Debye",
+    "V0": 77.369,
+    "K0": 159,
+    "Kp": 3.8,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.64,Fe0.36)O",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 77.369,
+    "K0": 160,
+    "Kp": 4.35,
+    "used_in_validation": true,
+    "origin": "this_study"
+  }
+]

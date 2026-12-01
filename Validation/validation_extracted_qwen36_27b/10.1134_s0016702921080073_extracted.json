@@ -1,0 +1,122 @@
+[
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "44.702",
+    "K0": "244",
+    "Kp": "4.2"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "46.828",
+    "K0": "212",
+    "Kp": "4.2"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "45.56",
+    "K0": "237",
+    "Kp": "3.99"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "46.9",
+    "K0": "219",
+    "Kp": "4.08"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "45.90(2)",
+    "K0": "228(2)",
+    "Kp": "4.3(1)"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "45.35",
+    "K0": "241",
+    "Kp": "4.14"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "45.62",
+    "K0": "227",
+    "Kp": "4.29"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "55.74",
+    "K0": "263",
+    "Kp": "4.13"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "45.58",
+    "K0": "242",
+    "Kp": "4.18"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "45.38",
+    "K0": "248(8)",
+    "Kp": "4"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "45.58(4)",
+    "K0": "236(4)",
+    "Kp": "3.9(2)"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "45.58(4)",
+    "K0": "232(8)",
+    "Kp": "4.8(3)"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "45.37(8)",
+    "K0": "281(4)",
+    "Kp": "4"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "45.58(7)",
+    "K0": "352(10)",
+    "Kp": "4"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": "45.58",
+    "K0": "223",
+    "Kp": "4"
+  }
+]

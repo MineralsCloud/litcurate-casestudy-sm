@@ -1,0 +1,50 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "third-order equation of state for n = 1.5 (present model)",
+    "V0": null,
+    "K0": 161.6,
+    "Kp": 4.13
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "third-order Birch–Murnaghan EOS (n = 2)",
+    "V0": null,
+    "K0": 161.6,
+    "Kp": 4.13
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "third-power Eulerian EOS of third-order (n = 3)",
+    "V0": null,
+    "K0": 161.6,
+    "Kp": 4.13
+  },
+  {
+    "phase": "calcium oxide",
+    "composition": "CaO",
+    "eos_model": "third-order equation of state for n = 1.5 (present model)",
+    "V0": null,
+    "K0": 110.6,
+    "Kp": 4.05
+  },
+  {
+    "phase": "calcium oxide",
+    "composition": "CaO",
+    "eos_model": "third-order Birch–Murnaghan EOS (n = 2)",
+    "V0": null,
+    "K0": 110.6,
+    "Kp": 4.05
+  },
+  {
+    "phase": "calcium oxide",
+    "composition": "CaO",
+    "eos_model": "third-power Eulerian EOS of third-order (n = 3)",
+    "V0": null,
+    "K0": 110.6,
+    "Kp": 4.05
+  }
+]

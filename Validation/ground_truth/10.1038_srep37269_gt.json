@@ -1,0 +1,12 @@
+[
+  {
+    "phase": "MgO liquid (molten periclase)",
+    "composition": "MgO, pure liquid",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 30.0,
+    "K0": 16.6,
+    "Kp": 6.14,
+    "used_in_validation": true,
+    "origin": "this_study"
+  }
+]

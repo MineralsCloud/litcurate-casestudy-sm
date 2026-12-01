@@ -1,0 +1,92 @@
+[
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3 (x = 0)",
+    "eos_model": "unknown",
+    "V0": 159.6,
+    "K0": 264.3,
+    "Kp": 3.94,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "(Mg,Fe)SiO3 perovskite (Fe-bearing bridgmanite)",
+    "composition": "(Mg0.75,Fe0.25)SiO3 (x = 0.25)",
+    "eos_model": "unknown",
+    "V0": 160.5,
+    "K0": 270.0,
+    "Kp": 3.96,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3 (x = 0)",
+    "eos_model": "third-order Eulerian finite strain",
+    "V0": null,
+    "K0": 263,
+    "Kp": 4.06,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "(Mg,Fe)SiO3 perovskite (Fe-bearing bridgmanite)",
+    "composition": "(Mg0.75,Fe0.25)SiO3 (x = 0.25)",
+    "eos_model": "third-order Eulerian finite strain",
+    "V0": null,
+    "K0": 268,
+    "Kp": 4.1,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3 (x = 0)",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 259,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3 (x = 0)",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 258,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3 (x = 0)",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 231,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3 (x = 0)",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 264,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3 (Mg endmember, x = 0)",
+    "eos_model": "unknown",
+    "V0": 24.46,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  }
+]

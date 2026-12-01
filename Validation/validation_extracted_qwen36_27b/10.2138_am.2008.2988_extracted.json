@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "74.698(7) Å3",
+    "K0": "164.1(9) GPa",
+    "Kp": "4.05(4)"
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "74.687(6) Å3",
+    "K0": "159.6(6) GPa",
+    "Kp": "3.74(3)"
+  }
+]

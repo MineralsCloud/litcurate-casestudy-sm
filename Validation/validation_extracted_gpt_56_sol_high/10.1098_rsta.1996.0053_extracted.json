@@ -1,0 +1,66 @@
+[
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "(Mg1−x,Fex)SiO3",
+    "eos_model": "Mie–Grüneisen equation of state with a room-temperature third-order Birch–Murnaghan compression curve",
+    "V0": "24.46 + 1.03x",
+    "K0": 261,
+    "Kp": 4
+  },
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "(Mg1−x,Fex)SiO3",
+    "eos_model": "Mie–Grüneisen equation of state with a room-temperature third-order Birch–Murnaghan compression curve",
+    "V0": "24.46 + 1.03x",
+    "K0": 261,
+    "Kp": 4
+  },
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "(Mg1−x,Fex)SiO3",
+    "eos_model": "Mie–Grüneisen equation of state with a room-temperature third-order Birch–Murnaghan compression curve",
+    "V0": "24.46 + 1.03x",
+    "K0": 261,
+    "Kp": 3.75
+  },
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "(Mg1−x,Fex)SiO3",
+    "eos_model": "Mie–Grüneisen equation of state with a room-temperature third-order Birch–Murnaghan compression curve",
+    "V0": "24.46 + 1.03x",
+    "K0": 261,
+    "Kp": 3.75
+  },
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "(Mg1−x,Fex)SiO3",
+    "eos_model": "Birch–Murnaghan equation of state (B-MEOS)",
+    "V0": "24.46 + 1.03x",
+    "K0": 261,
+    "Kp": 4
+  },
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "(Mg1−x,Fex)SiO3",
+    "eos_model": "Birch–Murnaghan equation of state (B-MEOS)",
+    "V0": "24.46 + 1.03x",
+    "K0": 261,
+    "Kp": 3.75
+  },
+  {
+    "phase": "bridgmanite / MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "not stated",
+    "V0": null,
+    "K0": 261,
+    "Kp": null
+  },
+  {
+    "phase": "magnesiowüstite",
+    "composition": "(Mg1−y,Fey)O",
+    "eos_model": "Mie–Grüneisen equation of state with a room-temperature third-order Birch–Murnaghan compression curve",
+    "V0": "11.25 + 1.00y",
+    "K0": 157,
+    "Kp": 4
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "phase": "chondrodite",
+    "composition": "2Mg2SiO4.Mg(OH,F)2 as measured; TABLE 4 lists the modelled composition as 2(Mg0.9,Fe0.1)SiO4.Mg(OH)2",
+    "eos_model": "third-order Eulerian finite-strain (Birch-Murnaghan)",
+    "V0": 109.18,
+    "K0": 136.2,
+    "Kp": 3.7,
+    "used_in_validation": true,
+    "origin": "this_study"
+  }
+]

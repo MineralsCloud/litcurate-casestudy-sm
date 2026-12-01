@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "45.58(4)",
+    "K0": "232(8)",
+    "Kp": "4.8(3)"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "MgSiO3 ilmenite",
+    "composition": "MgSiO3",
+    "eos_model": "fourth-order finite strain equation",
+    "V0": 43.61,
+    "K0": 210,
+    "Kp": 4.57
+  }
+]

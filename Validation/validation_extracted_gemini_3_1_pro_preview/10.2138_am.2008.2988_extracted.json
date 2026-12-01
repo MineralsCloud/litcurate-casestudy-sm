@@ -1,0 +1,106 @@
+[
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "74.698(7)",
+    "K0": "164(1)",
+    "Kp": "4.05(4)"
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "74.697(6)",
+    "K0": "159.6(6)",
+    "Kp": "3.74(3)"
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "unknown",
+    "V0": "74.698(3)",
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "74.698(7)",
+    "K0": "164.1(9)",
+    "Kp": "4.05(4)"
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "74.73(8)",
+    "K0": "163(2)",
+    "Kp": "4.08(7)"
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "74.69(4)",
+    "K0": "164.6(7)",
+    "Kp": "4.03"
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "74.687(6)",
+    "K0": "159.6(6)",
+    "Kp": "3.74(3)"
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "74.697(7)",
+    "K0": "159.5(6)",
+    "Kp": "3.74(3)"
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "74.695(6)",
+    "K0": "160.2",
+    "Kp": "3.709(8)"
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": null,
+    "K0": "160.2",
+    "Kp": "3.99(1)"
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "74.53(2)",
+    "K0": "170(1)",
+    "Kp": "3.59"
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": null,
+    "K0": "165(1)",
+    "Kp": "3.74(7)"
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "primary EoS",
+    "V0": null,
+    "K0": "160.2",
+    "Kp": "4.03"
+  }
+]

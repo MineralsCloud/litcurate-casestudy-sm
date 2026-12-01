@@ -1,0 +1,42 @@
+[
+  {
+    "phase": "bridgmanite",
+    "composition": "FA50 / (Mg0.5Fe3+0.5)(Al0.5Si0.5)O3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "172.0(7)",
+    "K0": "230(6)",
+    "Kp": "4"
+  },
+  {
+    "phase": "bridgmanite",
+    "composition": "FA50 / (Mg0.5Fe3+0.5)(Al0.5Si0.5)O3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "172.1(4)",
+    "K0": "229(4)",
+    "Kp": "4"
+  },
+  {
+    "phase": "bridgmanite",
+    "composition": "FA50 / (Mg0.5Fe3+0.5)(Al0.5Si0.5)O3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "170.7(3)",
+    "K0": "240(3)",
+    "Kp": "4"
+  },
+  {
+    "phase": "bridgmanite",
+    "composition": "FA50 / (Mg0.5Fe3+0.5)(Al0.5Si0.5)O3",
+    "eos_model": "energy-volume fitting",
+    "V0": "176.5(5)",
+    "K0": "212(12)",
+    "Kp": "3.97(33)"
+  },
+  {
+    "phase": "bridgmanite",
+    "composition": "FA10",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": null,
+    "Kp": "3.44(3)"
+  }
+]

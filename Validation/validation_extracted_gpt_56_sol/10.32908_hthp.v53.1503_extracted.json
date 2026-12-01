@@ -1,0 +1,34 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Generalized Rydberg-Vinet equation of state",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Stacey reciprocal K-primed equation of state",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15
+  },
+  {
+    "phase": "Earth lower mantle",
+    "composition": "bulk Earth lower mantle",
+    "eos_model": "Generalized Rydberg-Vinet equation of state",
+    "V0": null,
+    "K0": 206.09,
+    "Kp": 4.2
+  },
+  {
+    "phase": "Earth lower mantle",
+    "composition": "bulk Earth lower mantle",
+    "eos_model": "Stacey reciprocal K-primed equation of state",
+    "V0": null,
+    "K0": 206.09,
+    "Kp": 4.2
+  }
+]

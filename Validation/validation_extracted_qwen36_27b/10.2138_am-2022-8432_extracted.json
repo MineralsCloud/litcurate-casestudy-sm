@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "calcium-ferrite type NaAlSiO4 (CF-NaAlSiO4)",
+    "composition": "Na0.93Al1.02Si1.00O4",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "241.6(1)",
+    "K0": "220(4)",
+    "Kp": "2.6(3)"
+  },
+  {
+    "phase": "calcium-ferrite type NaAlSiO4 (CF-NaAlSiO4)",
+    "composition": "Na0.88Al0.99Fe0.13Si0.94O4",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "244.2(2)",
+    "K0": "211(6)",
+    "Kp": "2.6(3)"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.92,Fe0.08)O",
+    "eos_model": "third-order Eulerian finite strain",
+    "V0": null,
+    "K0": 152.5,
+    "Kp": 4.1,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.92,Fe0.08)O",
+    "eos_model": "third-order Eulerian finite strain",
+    "V0": null,
+    "K0": 161.6,
+    "Kp": 4,
+    "used_in_validation": true,
+    "origin": "this_study"
+  }
+]

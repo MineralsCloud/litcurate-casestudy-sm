@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "new isothermal equation of state (Eq. 14b/14c) based on the volume dependence of the Anderson-Grüneisen parameter",
+    "V0": null,
+    "K0": 173,
+    "Kp": null
+  }
+]

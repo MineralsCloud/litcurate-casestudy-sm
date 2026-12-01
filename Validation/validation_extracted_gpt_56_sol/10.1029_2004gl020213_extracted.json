@@ -1,0 +1,34 @@
+[
+  {
+    "phase": "aluminous MgSiO3 perovskite",
+    "composition": "MgSiO3 perovskite containing 5 mol% Al2O3",
+    "eos_model": "2nd order Birch-Murnaghan equation of state",
+    "V0": "163.23(1)",
+    "K0": "251.5(13)",
+    "Kp": "4"
+  },
+  {
+    "phase": "aluminous MgSiO3 perovskite",
+    "composition": "MgSiO3 perovskite containing 5 mol% Al2O3",
+    "eos_model": "3rd order Birch-Murnaghan equation of state",
+    "V0": "163.23(1)",
+    "K0": "251.5(27)",
+    "Kp": "4.0(3)"
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown static compression EOS",
+    "V0": null,
+    "K0": "253(9)",
+    "Kp": "4"
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown static compression EOS",
+    "V0": null,
+    "K0": "259",
+    "Kp": "3.7"
+  }
+]

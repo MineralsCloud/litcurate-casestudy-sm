@@ -1,0 +1,50 @@
+[
+  {
+    "phase": "Forsterite",
+    "composition": "MgSiO3-MgO system",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 127.4,
+    "Kp": 4.3
+  },
+  {
+    "phase": "Wadsleyite",
+    "composition": "MgSiO3-MgO system",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 169.0,
+    "Kp": 4.14
+  },
+  {
+    "phase": "Ringwoodite",
+    "composition": "MgSiO3-MgO system",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 187.4,
+    "Kp": 3.98
+  },
+  {
+    "phase": "Perovskite",
+    "composition": "MgSiO3-MgO system",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 252.0,
+    "Kp": 4.38
+  },
+  {
+    "phase": "Akimotoite",
+    "composition": "MgSiO3-MgO system",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 215.3,
+    "Kp": 4.91
+  },
+  {
+    "phase": "Postperovskite",
+    "composition": "MgSiO3-MgO system",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 253.7,
+    "Kp": 4.03
+  }
+]

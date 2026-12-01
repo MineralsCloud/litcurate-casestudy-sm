@@ -1,0 +1,42 @@
+[
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.941Fe0.058□0.001)O",
+    "eos_model": "third-order finite-strain equation of state [Davies and Dziewonski, 1975]",
+    "V0": null,
+    "K0": "163 ± 3",
+    "Kp": "3.9 ± 0.2"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.941Fe0.058□0.001)O",
+    "eos_model": "third-order finite-strain equation of state [Davies and Dziewonski, 1975]",
+    "V0": null,
+    "K0": "163 ± 3",
+    "Kp": "3.80 ± 0.25"
+  },
+  {
+    "phase": "(Mg,Fe)O",
+    "composition": "(Mg0.725Fe0.268□0.007)O",
+    "eos_model": "not reported in this paper",
+    "V0": null,
+    "K0": null,
+    "Kp": "≅ 5.5 ± 0.2"
+  },
+  {
+    "phase": "(Mg,Fe)O",
+    "composition": "(Mg0.423Fe0.541□0.036)O",
+    "eos_model": "not reported in this paper",
+    "V0": null,
+    "K0": null,
+    "Kp": "≅ 5.5 ± 0.2"
+  },
+  {
+    "phase": "(Mg,Fe)O",
+    "composition": "(Mg0.211Fe0.762□0.027)O",
+    "eos_model": "not reported in this paper",
+    "V0": null,
+    "K0": null,
+    "Kp": "≅ 5.5 ± 0.2"
+  }
+]

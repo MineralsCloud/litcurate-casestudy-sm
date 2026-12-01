@@ -1,0 +1,154 @@
+[
+  {
+    "phase": "Mg-Fe perovskite (bridgmanite)",
+    "composition": "(Mg,Fe)SiO3 with small Al2O3 admixture; atomic ratio Fe/(Fe+Mg) = f",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 264,
+    "Kp": "3.8-4.0",
+    "origin": "cited"
+  },
+  {
+    "phase": "magnesiowustite (ferropericlase)",
+    "composition": "(Mg,Fe)O; atomic ratio Fe/(Fe+Mg) = 2f",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 162.5,
+    "Kp": 4.13,
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "220-280",
+    "Kp": "4.0-4.7"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": "45.58(7)",
+    "K0": "325(10)",
+    "Kp": 4.0,
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": "45.58(7)",
+    "K0": "288(13)",
+    "Kp": 4.0,
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": "45.60(10)",
+    "K0": "275(12)",
+    "Kp": 4.0,
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": "45.37(8)",
+    "K0": "281(4)",
+    "Kp": 4.0,
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": "45.83(7)",
+    "K0": "280(23)",
+    "Kp": 4.0,
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": "45.58(4)",
+    "K0": "232(8)",
+    "Kp": "4.8(3)",
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.58,
+    "K0": 212,
+    "Kp": null,
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.58,
+    "K0": "236(2)",
+    "Kp": "3.9(2)",
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.06,
+    "K0": 256,
+    "Kp": 4.72,
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 44.96,
+    "K0": 301,
+    "Kp": 4.0,
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 46.15,
+    "K0": 254,
+    "Kp": 4.4,
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.04,
+    "K0": 238,
+    "Kp": 4.18,
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.62,
+    "K0": 227,
+    "Kp": 4.29,
+    "origin": "cited"
+  },
+  {
+    "phase": "Ca perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.35,
+    "K0": 241,
+    "Kp": 4.14,
+    "origin": "cited"
+  }
+]

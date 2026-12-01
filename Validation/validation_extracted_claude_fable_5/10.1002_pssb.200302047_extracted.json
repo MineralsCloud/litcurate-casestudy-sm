@@ -1,0 +1,20 @@
+[
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "Shanker thermal-pressure isobaric EOS (Eqs. 14-16)",
+    "V0": null,
+    "K0": 141,
+    "Kp": 4.15,
+    "origin": "cited"
+  },
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "Shanker thermal-pressure isobaric EOS (Eqs. 15 and 17)",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15,
+    "origin": "cited"
+  }
+]

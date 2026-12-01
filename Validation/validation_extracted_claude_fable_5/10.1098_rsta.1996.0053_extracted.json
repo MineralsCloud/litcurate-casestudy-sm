@@ -1,0 +1,29 @@
+[
+  {
+    "phase": "bridgmanite (MgSiO3 perovskite)",
+    "composition": "(Mg1-x,Fex)SiO3 (fit performed on pure MgSiO3 P-V-T data)",
+    "eos_model": "room-temperature third-order Birch-Murnaghan + Mie-Grüneisen thermal pressure",
+    "V0": "24.46 + 1.03x",
+    "K0": 261,
+    "Kp": 3.75,
+    "origin": "this_study"
+  },
+  {
+    "phase": "bridgmanite (MgSiO3 perovskite)",
+    "composition": "MgSiO3 (pure)",
+    "eos_model": "room-temperature third-order Birch-Murnaghan + Mie-Grüneisen thermal pressure",
+    "V0": null,
+    "K0": 261,
+    "Kp": 4,
+    "origin": "this_study"
+  },
+  {
+    "phase": "magnesiowüstite (ferropericlase)",
+    "composition": "(Mg1-y,Fey)O; parameters determined for (Mg0.6Fe0.4)O",
+    "eos_model": "room-temperature third-order Birch-Murnaghan + Mie-Grüneisen thermal pressure",
+    "V0": "11.25 + 1.00y",
+    "K0": 157,
+    "Kp": 4,
+    "origin": "cited"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": null,
+    "K0": 256,
+    "Kp": 3.8,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": null,
+    "K0": 253,
+    "Kp": 4.1,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": null,
+    "K0": 253,
+    "Kp": 3.9,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 253,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 250,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "MgSiO3 perovskite (bridgmanite)",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": null,
+    "Kp": 3.7,
+    "used_in_validation": true,
+    "origin": "cited"
+  }
+]

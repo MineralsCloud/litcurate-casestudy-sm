@@ -1,0 +1,32 @@
+[
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.94Fe0.06)O",
+    "eos_model": "third-order finite strain",
+    "V0": null,
+    "K0": 163,
+    "Kp": 3.9,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.94Fe0.06)O",
+    "eos_model": "third-order finite strain",
+    "V0": null,
+    "K0": null,
+    "Kp": 3.8,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase / magnesiowuestite",
+    "composition": "(Mg0.725Fe0.268□0.007)O, (Mg0.423Fe0.541□0.036)O and (Mg0.211Fe0.762□0.027)O - one K'_T0 quoted for all three",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": null,
+    "Kp": 5.5,
+    "used_in_validation": true,
+    "origin": "cited"
+  }
+]

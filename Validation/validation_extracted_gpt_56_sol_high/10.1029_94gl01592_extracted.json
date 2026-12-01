@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "chondrodite",
+    "composition": "2Mg2SiO4·Mg(OH,F)2",
+    "eos_model": "third-order Eulerian finite-strain equation of state (Birch-Murnaghan equation)",
+    "V0": "110.88 (+0.01)",
+    "K0": "136.2 (±8.8)",
+    "Kp": "3.7 (±0.4)"
+  },
+  {
+    "phase": "chondrodite",
+    "composition": "2(Mg0.9,Fe0.1)2SiO4·Mg(OH)2",
+    "eos_model": "Eulerian finite-strain equation with thermal-pressure correction (Equation 1)",
+    "V0": "109.18",
+    "K0": "136.2",
+    "Kp": "3.7"
+  }
+]

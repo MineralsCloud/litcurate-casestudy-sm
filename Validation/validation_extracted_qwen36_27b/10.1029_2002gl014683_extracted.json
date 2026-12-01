@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "bridgmanite / MgSiO3 perovskite",
+    "composition": "MgSiO3 (x=0)",
+    "eos_model": "third-order Eulerian strain",
+    "V0": 159.6,
+    "K0": 264.3,
+    "Kp": 3.94
+  },
+  {
+    "phase": "bridgmanite / (Mg,Fe)SiO3 perovskite",
+    "composition": "(Mg0.75,Fe0.25)SiO3 (x=0.25)",
+    "eos_model": "third-order Eulerian strain",
+    "V0": 160.5,
+    "K0": 270.0,
+    "Kp": 3.96
+  }
+]

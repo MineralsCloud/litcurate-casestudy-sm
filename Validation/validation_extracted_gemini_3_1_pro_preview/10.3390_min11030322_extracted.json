@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "CaSiO3-perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Kunc equation (k=5) / Holzapfel (HO2)",
+    "V0": 27.403,
+    "K0": 239,
+    "Kp": 4.13
+  }
+]

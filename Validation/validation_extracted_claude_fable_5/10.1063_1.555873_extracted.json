@@ -1,0 +1,19 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Birch-Murnaghan",
+    "V0": null,
+    "K0": 162,
+    "Kp": null,
+    "origin": "this_study"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Birch-Murnaghan",
+    "V0": null,
+    "K0": 163.9,
+    "Kp": null
+  }
+]

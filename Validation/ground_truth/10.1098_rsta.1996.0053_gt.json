@@ -1,0 +1,32 @@
+[
+  {
+    "phase": "bridgmanite / MgSiO3 perovskite",
+    "composition": "(Mg1-x,Fex)SiO3 perovskite",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": null,
+    "K0": 261,
+    "Kp": 3.75,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "bridgmanite / MgSiO3 perovskite",
+    "composition": "(Mg1-x,Fex)SiO3 perovskite",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": null,
+    "K0": 261,
+    "Kp": 4,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase / magnesiowüstite",
+    "composition": "(Mg1-y,Fey)O, y unspecified",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": null,
+    "K0": 157,
+    "Kp": 4,
+    "used_in_validation": true,
+    "origin": "cited"
+  }
+]

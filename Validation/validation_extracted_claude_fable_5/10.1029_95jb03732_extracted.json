@@ -1,0 +1,37 @@
+[
+  {
+    "phase": "bridgmanite (MgSiO3 perovskite)",
+    "composition": "MgSiO3",
+    "eos_model": "third-order Birch-Murnaghan (high-temperature)",
+    "V0": 162.32,
+    "K0": 261,
+    "Kp": 4,
+    "origin": "this_study"
+  },
+  {
+    "phase": "bridgmanite (MgSiO3 perovskite)",
+    "composition": "MgSiO3",
+    "eos_model": "third-order Birch-Murnaghan (high-temperature)",
+    "V0": 162.19,
+    "K0": 261,
+    "Kp": 4,
+    "origin": "this_study"
+  },
+  {
+    "phase": "bridgmanite ((Mg,Fe)SiO3 perovskite)",
+    "composition": "(Mg0.9Fe0.1)SiO3 (Mao et al. sample at elevated T; K0/K' determination reported over 0-28 GPa)",
+    "eos_model": "equation of state fitted to quasi-hydrostatic compression data (0-28 GPa, neon medium)",
+    "V0": null,
+    "K0": 261,
+    "Kp": 4,
+    "origin": "cited"
+  },
+  {
+    "phase": "bridgmanite (MgSiO3 perovskite)",
+    "composition": "MgSiO3",
+    "eos_model": "not specified (consensus of X-ray compression and Brillouin scattering studies)",
+    "V0": null,
+    "K0": 260,
+    "Kp": 4
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "phase": "davemaoite",
+    "composition": "Ca0.98(3)Al0.03(0)Si0.99(2)Mg0.005(4)O3; nearly pure CaSiO3",
+    "eos_model": "none; ambient-pressure volume measurement",
+    "V0": "45.16(10)",
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "davemaoite",
+    "composition": "CaSiO3",
+    "eos_model": "equation of state; model not specified in provided text",
+    "V0": "45.58(4)",
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "davemaoite",
+    "composition": "(Ca0.43(1)K0.20(1)Na0.06Fe0.11(1)Al0.08Mg0.06Cr0.04(2))(Si1.0(2)Al0.00(1))O3",
+    "eos_model": "equation of state; model not specified in provided text",
+    "V0": "45.88",
+    "K0": null,
+    "Kp": null
+  }
+]

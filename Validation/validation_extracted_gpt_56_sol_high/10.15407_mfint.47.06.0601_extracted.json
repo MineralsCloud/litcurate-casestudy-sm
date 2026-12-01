@@ -1,0 +1,82 @@
+[
+  {
+    "phase": "Perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "B–M EOS",
+    "V0": null,
+    "K0": 252.0,
+    "Kp": 4.38
+  },
+  {
+    "phase": "Perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "VINET (Rydberg) EOS",
+    "V0": null,
+    "K0": 252.0,
+    "Kp": 4.38
+  },
+  {
+    "phase": "Perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "SHANKER EOS",
+    "V0": null,
+    "K0": 252.0,
+    "Kp": 4.38
+  },
+  {
+    "phase": "Perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Higher Order Shanker (HOS) EOS",
+    "V0": null,
+    "K0": 252.0,
+    "Kp": 4.38
+  },
+  {
+    "phase": "Perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Stacey EOS (reciprocal K-primed equation)",
+    "V0": null,
+    "K0": 252.0,
+    "Kp": 4.38
+  },
+  {
+    "phase": "Postperovskite",
+    "composition": "MgSiO3",
+    "eos_model": "B–M EOS",
+    "V0": null,
+    "K0": 253.7,
+    "Kp": 4.03
+  },
+  {
+    "phase": "Postperovskite",
+    "composition": "MgSiO3",
+    "eos_model": "VINET (Rydberg) EOS",
+    "V0": null,
+    "K0": 253.7,
+    "Kp": 4.03
+  },
+  {
+    "phase": "Postperovskite",
+    "composition": "MgSiO3",
+    "eos_model": "SHANKER EOS",
+    "V0": null,
+    "K0": 253.7,
+    "Kp": 4.03
+  },
+  {
+    "phase": "Postperovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Higher Order Shanker (HOS) EOS",
+    "V0": null,
+    "K0": 253.7,
+    "Kp": 4.03
+  },
+  {
+    "phase": "Postperovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Stacey EOS (reciprocal K-primed equation)",
+    "V0": null,
+    "K0": 253.7,
+    "Kp": 4.03
+  }
+]

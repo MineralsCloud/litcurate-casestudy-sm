@@ -1,0 +1,74 @@
+[
+  {
+    "phase": "NAL",
+    "composition": "NaMg2Al5SiO12",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 35.8,
+    "K0": 217.7,
+    "Kp": 4.08
+  },
+  {
+    "phase": "NAL",
+    "composition": "NAL (exp)",
+    "eos_model": "third-order Birch-Murnaghan (as tabulated in Table 1)",
+    "V0": 36.932,
+    "K0": 189,
+    "Kp": "4 (fixed)"
+  },
+  {
+    "phase": "NAL",
+    "composition": "NAL (exp)",
+    "eos_model": "third-order Birch-Murnaghan (as tabulated in Table 1)",
+    "V0": 36.69,
+    "K0": "176(2)",
+    "Kp": "4.9(3)"
+  },
+  {
+    "phase": "NAL",
+    "composition": "NAL (exp)",
+    "eos_model": "third-order Birch-Murnaghan (as tabulated in Table 1)",
+    "V0": 37.05,
+    "K0": "214(2)",
+    "Kp": "3.0(1)"
+  },
+  {
+    "phase": "NAL",
+    "composition": "NAL (exp)",
+    "eos_model": "third-order Birch-Murnaghan (as tabulated in Table 1)",
+    "V0": 37.7,
+    "K0": "184(16)",
+    "Kp": "4 (fixed)"
+  },
+  {
+    "phase": "CF (calcium-ferrite type)",
+    "composition": "NaMg2Al5SiO12",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 35.2,
+    "K0": "213.2",
+    "Kp": 4.12
+  },
+  {
+    "phase": "CF (calcium-ferrite type)",
+    "composition": "Na3Al3Si3O12",
+    "eos_model": "third-order Birch-Murnaghan (as tabulated in Table 1)",
+    "V0": 35.3,
+    "K0": 196.5,
+    "Kp": 4.5
+  },
+  {
+    "phase": "CF (calcium-ferrite type)",
+    "composition": "CF (exp)",
+    "eos_model": "third-order Birch-Murnaghan (as tabulated in Table 1)",
+    "V0": 36.3,
+    "K0": "200(3)",
+    "Kp": "4 (fixed)"
+  },
+  {
+    "phase": "CF (calcium-ferrite type)",
+    "composition": "CF (exp)",
+    "eos_model": "third-order Birch-Murnaghan (as tabulated in Table 1)",
+    "V0": 36.1,
+    "K0": "241(3)",
+    "Kp": "4 (fixed)"
+  }
+]

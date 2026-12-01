@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Vinet P-V EOS with Mie-Grüneisen-Debye thermal model and excess anharmonic contribution",
+    "V0": "74.71#",
+    "K0": "160.3#",
+    "Kp": "4.182(19)#"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Vinet P-V-T EOS",
+    "V0": null,
+    "K0": null,
+    "Kp": "4.367(13)"
+  }
+]

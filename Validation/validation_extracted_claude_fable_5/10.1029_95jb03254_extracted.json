@@ -1,0 +1,108 @@
+[
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan (third-order, room-temperature isothermal fit)",
+    "V0": "45.58(4)",
+    "K0": "232(8)",
+    "Kp": "4.8(3)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "45.71(12)",
+    "K0": "244(12)",
+    "Kp": "4.8(3)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "45.3(5)",
+    "K0": "282(8)",
+    "Kp": "4.0(2)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "45.47(6)",
+    "K0": "268(8)",
+    "Kp": "4.3(2)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 45.37,
+    "K0": "281(4)",
+    "Kp": 4.0,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown (previous DAC compression study)",
+    "V0": null,
+    "K0": "275(15)",
+    "Kp": null,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown (previous DAC compression study)",
+    "V0": null,
+    "K0": "325(20)",
+    "Kp": null,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "thermal pressure equation of state (Birch-Murnaghan static term + thermal pressure, Anderson formalism)",
+    "V0": "45.60(5)",
+    "K0": "233(7)",
+    "Kp": 4.8
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "thermal pressure equation of state (Birch-Murnaghan static term + thermal pressure, Anderson formalism)",
+    "V0": "45.61(2)",
+    "K0": "229(4)",
+    "Kp": 4.8,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "thermal pressure equation of state (Birch-Murnaghan static term + thermal pressure, Anderson formalism)",
+    "V0": "45.58(4)",
+    "K0": "233(9)",
+    "Kp": 4.8,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "thermal Birch-Murnaghan / Mie-Grüneisen extrapolation to lower mantle",
+    "V0": 27.45,
+    "K0": 232,
+    "Kp": 4.8
+  },
+  {
+    "phase": "bridgmanite / MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "thermal Birch-Murnaghan / Mie-Grüneisen (parameters tabulated for lower mantle comparison)",
+    "V0": 24.46,
+    "K0": 261,
+    "Kp": 4,
+    "origin": "cited"
+  }
+]

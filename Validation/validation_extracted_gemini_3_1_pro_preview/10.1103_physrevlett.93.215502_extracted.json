@@ -1,0 +1,26 @@
+[
+  {
+    "phase": "FeO",
+    "composition": "FeO",
+    "eos_model": "Birch-Murnaghan",
+    "V0": null,
+    "K0": "154.8(2)",
+    "Kp": "5.06(6)"
+  },
+  {
+    "phase": "wüstite",
+    "composition": "Fe0.94O",
+    "eos_model": "linear fit",
+    "V0": null,
+    "K0": "153 \\pm 1",
+    "Kp": "6.1 \\pm 0.4"
+  },
+  {
+    "phase": "wüstite",
+    "composition": "Fe0.94O",
+    "eos_model": "linear fit",
+    "V0": null,
+    "K0": "165 \\pm 1",
+    "Kp": "3.7 \\pm 0.3"
+  }
+]

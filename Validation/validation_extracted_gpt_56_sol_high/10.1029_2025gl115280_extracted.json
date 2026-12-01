@@ -1,0 +1,42 @@
+[
+  {
+    "phase": "davemaoite (CaSiO3 perovskite)",
+    "composition": "Ca 0.98(3), Al 0.03(0), Si 0.99(2), Mg 0.005(4), based on Oxygen = 3; nearly pure CaSiO3",
+    "eos_model": "none (direct ambient-pressure diffraction measurement)",
+    "V0": "45.16(10)",
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "bridgmanite",
+    "composition": "Mg 0.62(2), Fe 0.37(3), Al 0.34(2), Si 0.66(2), Ca 0.004(2), based on Oxygen = 3",
+    "eos_model": "none (direct ambient-pressure diffraction measurement)",
+    "V0": "25.49",
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "davemaoite (CaSiO3 perovskite)",
+    "composition": "CaSiO3",
+    "eos_model": "equation of state (model not specified)",
+    "V0": "45.58(4)",
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "davemaoite (CaSiO3 perovskite)",
+    "composition": "CaSiO3",
+    "eos_model": "low-pressure decompression extrapolation (model not specified)",
+    "V0": "45.28",
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "davemaoite (CaSiO3 perovskite)",
+    "composition": "(Ca0.43(1)K0.20(1)Na0.06Fe0.11(1)Al0.08Mg0.06Cr0.04(2))(Si1.0(2)Al0.00(1))O3",
+    "eos_model": "equation of state (model not specified)",
+    "V0": "45.88",
+    "K0": null,
+    "Kp": null
+  }
+]

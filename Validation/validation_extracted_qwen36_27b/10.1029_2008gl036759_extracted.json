@@ -1,0 +1,34 @@
+[
+  {
+    "phase": "Mg-perovskite",
+    "composition": "(Mg,Fe)SiO3-bearing (KLB-1)",
+    "eos_model": "high-temperature Birch-Murnaghan",
+    "V0": "164.00 (fixed)",
+    "K0": "245 (1)",
+    "Kp": "4 (fixed)"
+  },
+  {
+    "phase": "Ca-perovskite",
+    "composition": "CaSiO3-bearing (KLB-1)",
+    "eos_model": "high-temperature Birch-Murnaghan",
+    "V0": "45.60 (fixed)",
+    "K0": "244 (1)",
+    "Kp": "4 (fixed)"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg,Fe)O-bearing (KLB-1)",
+    "eos_model": "high-temperature Birch-Murnaghan",
+    "V0": "76.44 (2)",
+    "K0": "158 (fixed)",
+    "Kp": "4 (fixed)"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg,Fe)O-bearing (KLB-1)",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "74.04 (2)",
+    "K0": "170 (fixed)",
+    "Kp": "4 (fixed)"
+  }
+]

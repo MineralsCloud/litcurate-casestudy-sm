@@ -1,0 +1,146 @@
+[
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.490(3)Fe0.483(2)Ti0.027(5))O (Fp48, 48 mol% FeO)",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "77.29(0)",
+    "K0": "160(2)",
+    "Kp": "4.12(14)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.490(3)Fe0.483(2)Ti0.027(5))O (Fp48, 48 mol% FeO)",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "73.64(94)",
+    "K0": "173(13)",
+    "Kp": 4,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.90Fe0.10)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "75.55(4)",
+    "K0": "159(2)",
+    "Kp": "3.96(14)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.90Fe0.10)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "74.59(91)",
+    "K0": "159(12)",
+    "Kp": 4,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.83Fe0.17)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "75.94(10)",
+    "K0": "160(2)",
+    "Kp": "4.04(16)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.83Fe0.17)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "72.29(41)",
+    "K0": "190(6)",
+    "Kp": 4,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.75Fe0.25)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "76.34(0)",
+    "K0": "160(1)",
+    "Kp": "4.28(6)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.75Fe0.25)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "73.74(19)",
+    "K0": "174(2)",
+    "Kp": 4,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.65Fe0.35)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "77.10(12)",
+    "K0": "162(3)",
+    "Kp": "3.99(15)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.65Fe0.35)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "73.77(69)",
+    "K0": "171(9)",
+    "Kp": 4,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.61Fe0.39)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "77.49(3)",
+    "K0": "161(3)",
+    "Kp": "4.25(24)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.61Fe0.39)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "74.83(38)",
+    "K0": "162(4)",
+    "Kp": 4,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.61Fe0.39)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "77.41(7)",
+    "K0": "160(1)",
+    "Kp": "4.07(5)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.61Fe0.39)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "73.56(19)",
+    "K0": "170(2)",
+    "Kp": 4,
+    "origin": "this_study"
+  },
+  {
+    "phase": "magnesiowüstite",
+    "composition": "(Mg0.40Fe0.60)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "77.90(4)",
+    "K0": "159(2)",
+    "Kp": "3.82(14)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "magnesiowüstite",
+    "composition": "(Mg0.40Fe0.60)O",
+    "eos_model": "third-order Birch-Murnaghan spin crossover EOS (MINUTI)",
+    "V0": "73.83(84)",
+    "K0": "169(9)",
+    "Kp": 4,
+    "origin": "this_study"
+  }
+]

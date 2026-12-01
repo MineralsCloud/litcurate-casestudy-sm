@@ -1,0 +1,19 @@
+[
+  {
+    "phase": "chondrodite",
+    "composition": "2Mg2SiO4·Mg(OH,F)2 (microprobe: Mg3.86Fe0.14(SiO4)·Mg0.00Ti0.05F1.38(OH)0.52O0.1, H assumed from stoichiometry)",
+    "eos_model": "third-order Birch-Murnaghan (Eulerian finite strain, f-F formalism)",
+    "V0": "110.88 (+0.01)",
+    "K0": "136.2 (±8.8)",
+    "Kp": "3.7 (±0.4)"
+  },
+  {
+    "phase": "chondrodite (mantle density model, iron-corrected)",
+    "composition": "2(Mg0.9,Fe0.1)SiO4·Mg(OH)2",
+    "eos_model": "Birch-Murnaghan finite-strain thermal EOS (Ita and Stixrude, 1992 formulation)",
+    "V0": 109.18,
+    "K0": 136.2,
+    "Kp": 3.7,
+    "origin": "this_study"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": 44.702,
+    "K0": 244,
+    "Kp": 4.2,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "Vinet",
+    "V0": 46.828,
+    "K0": 212,
+    "Kp": 4.2,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.56,
+    "K0": 237,
+    "Kp": 3.99,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 46.9,
+    "K0": 219,
+    "Kp": 4.08,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": "45.90(2)",
+    "K0": "228(2)",
+    "Kp": "4.3(1)",
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.35,
+    "K0": 241,
+    "Kp": 4.14,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.62,
+    "K0": 227,
+    "Kp": 4.29,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 55.74,
+    "K0": 263,
+    "Kp": 4.13,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.58,
+    "K0": 242,
+    "Kp": 4.18,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.38,
+    "K0": "248(8)",
+    "Kp": 4,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": "45.58(4)",
+    "K0": "236(4)",
+    "Kp": "3.9(2)",
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": "45.58(4)",
+    "K0": "232(8)",
+    "Kp": "4.8(3)",
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": "45.37(8)",
+    "K0": "281(4)",
+    "Kp": 4,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": "45.58(7)",
+    "K0": "352(10)",
+    "Kp": 4,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.58,
+    "K0": 223,
+    "Kp": 4,
+    "origin": "cited"
+  }
+]

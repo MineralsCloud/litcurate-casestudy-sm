@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "Kunc equation (k = 5, Holzapfel HO2 form) with Helmholtz free energy thermodynamic model",
+    "V0": 27.403,
+    "K0": 239,
+    "Kp": 4.13,
+    "origin": "this_study"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "Kumari-Dass logarithmic EOS",
+    "V0": null,
+    "K0": 1487.08,
+    "Kp": 5.519
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "Kumari-Dass logarithmic EOS",
+    "V0": null,
+    "K0": 1691.8,
+    "Kp": 3.95
+  }
+]

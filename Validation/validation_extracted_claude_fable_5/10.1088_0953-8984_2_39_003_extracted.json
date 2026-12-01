@@ -1,0 +1,20 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Kumari-Dass equation of state (equation (2), based on constant ratio of second to first pressure derivative of isothermal bulk modulus)",
+    "V0": null,
+    "K0": 1487.08,
+    "Kp": 5.519,
+    "origin": "this_study"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "unknown (literature comparison values tabulated alongside present-work fit)",
+    "V0": null,
+    "K0": 1691.8,
+    "Kp": 3.95,
+    "origin": "cited"
+  }
+]

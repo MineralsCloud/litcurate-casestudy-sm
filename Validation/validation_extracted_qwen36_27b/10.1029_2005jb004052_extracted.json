@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.94Fe0.06)O",
+    "eos_model": "third-order finite-strain equation of state",
+    "V0": null,
+    "K0": "163 ± 3",
+    "Kp": "3.9 ± 0.2"
+  }
+]

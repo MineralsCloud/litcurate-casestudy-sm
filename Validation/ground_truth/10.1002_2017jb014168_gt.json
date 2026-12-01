@@ -1,0 +1,42 @@
+[
+  {
+    "phase": "ε-FeOOH",
+    "composition": "FeOOH",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 10.18,
+    "K0": 205.0,
+    "Kp": 1.09,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ε-FeOOH",
+    "composition": "FeOOH",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 10.06,
+    "K0": 196.0,
+    "Kp": 4.79,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ε-FeOOH",
+    "composition": "FeOOH",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 57.43,
+    "K0": 188.0,
+    "Kp": 5.19,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ε-FeOOH",
+    "composition": "FeOOH",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 58.62,
+    "K0": 223.0,
+    "Kp": 4.07,
+    "used_in_validation": true,
+    "origin": "this_study"
+  }
+]

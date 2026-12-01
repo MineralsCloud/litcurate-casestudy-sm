@@ -1,0 +1,66 @@
+[
+  {
+    "phase": "aluminous MgSiO3 perovskite",
+    "composition": "MgSiO3 + 5 mol% Al2O3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "163.234(8)",
+    "K0": "251.5(13)",
+    "Kp": "4"
+  },
+  {
+    "phase": "aluminous MgSiO3 perovskite",
+    "composition": "MgSiO3 + 5 mol% Al2O3",
+    "eos_model": "3rd order Birch-Murnaghan",
+    "V0": "163.23(1)",
+    "K0": "251.5(27)",
+    "Kp": "4.0(3)"
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "253(9)",
+    "Kp": "4"
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "259",
+    "Kp": "3.7"
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "253(3)",
+    "Kp": null
+  },
+  {
+    "phase": "aluminous MgSiO3 perovskite",
+    "composition": "MgSiO3 + 5 mol% Al2O3",
+    "eos_model": "unknown",
+    "V0": "163.26(1)",
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "aluminous MgSiO3 perovskite",
+    "composition": "MgSiO3 + 5 mol% Al2O3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "252(5)",
+    "Kp": null
+  },
+  {
+    "phase": "aluminous MgSiO3 perovskite",
+    "composition": "MgSiO3 + 5 mol% Al2O3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "253.6(13)",
+    "Kp": null
+  }
+]

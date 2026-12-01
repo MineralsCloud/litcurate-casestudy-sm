@@ -1,0 +1,22 @@
+[
+  {
+    "phase": "bridgmanite / MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": 40.25,
+    "K0": 272,
+    "Kp": 3.8,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "periclase / MgO",
+    "composition": "MgO",
+    "eos_model": "unknown",
+    "V0": 123.747,
+    "K0": 157,
+    "Kp": 4.37,
+    "used_in_validation": true,
+    "origin": "this_study"
+  }
+]

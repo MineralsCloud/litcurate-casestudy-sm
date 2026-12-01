@@ -1,0 +1,20 @@
+[
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "third-order Eulerian finite strain EOS (n-th power edge length; evaluated for n = 1.5, plus Birch-Murnaghan n = 2 and third-power Eulerian n = 3)",
+    "V0": null,
+    "K0": 161.6,
+    "Kp": 4.13,
+    "origin": "cited"
+  },
+  {
+    "phase": "lime (CaO)",
+    "composition": "CaO",
+    "eos_model": "third-order Eulerian finite strain EOS (n-th power edge length; evaluated for n = 1.5, plus Birch-Murnaghan n = 2 and third-power Eulerian n = 3)",
+    "V0": null,
+    "K0": 110.6,
+    "Kp": 4.05,
+    "origin": "cited"
+  }
+]

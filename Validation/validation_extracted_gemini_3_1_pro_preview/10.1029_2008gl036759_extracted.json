@@ -1,0 +1,34 @@
+[
+  {
+    "phase": "Mg-perovskite",
+    "composition": "Fe- and Al-bearing (KLB-1 peridotite derived)",
+    "eos_model": "high-temperature Birch-Murnaghan",
+    "V0": 164.0,
+    "K0": 245,
+    "Kp": 4
+  },
+  {
+    "phase": "Ca-perovskite",
+    "composition": "KLB-1 peridotite derived",
+    "eos_model": "high-temperature Birch-Murnaghan",
+    "V0": 45.6,
+    "K0": 244,
+    "Kp": 4
+  },
+  {
+    "phase": "ferropericlase (high-spin)",
+    "composition": "(Mg0.80, Fe0.20)O (KLB-1 peridotite derived)",
+    "eos_model": "high-temperature Birch-Murnaghan",
+    "V0": 76.44,
+    "K0": 158,
+    "Kp": 4
+  },
+  {
+    "phase": "ferropericlase (low-spin)",
+    "composition": "(Mg0.80, Fe0.20)O (KLB-1 peridotite derived)",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 74.04,
+    "K0": 170,
+    "Kp": 4
+  }
+]

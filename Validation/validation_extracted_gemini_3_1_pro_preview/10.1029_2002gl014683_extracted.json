@@ -1,0 +1,74 @@
+[
+  {
+    "phase": "(Mg,Fe)SiO3-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "equation of state",
+    "V0": 159.6,
+    "K0": 264.3,
+    "Kp": 3.94
+  },
+  {
+    "phase": "(Mg,Fe)SiO3-perovskite",
+    "composition": "(Mg0.75,Fe0.25)SiO3",
+    "eos_model": "equation of state",
+    "V0": 160.5,
+    "K0": 270.0,
+    "Kp": 3.96
+  },
+  {
+    "phase": "(Mg1-x, Fex)SiO3-Perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "third order eulerian strain / Voigt-Reuss-Hill average",
+    "V0": null,
+    "K0": 263,
+    "Kp": 4.06
+  },
+  {
+    "phase": "(Mg1-x, Fex)SiO3-Perovskite",
+    "composition": "(Mg0.75,Fe0.25)SiO3",
+    "eos_model": "third order eulerian strain / Voigt-Reuss-Hill average",
+    "V0": null,
+    "K0": 268,
+    "Kp": 4.1
+  },
+  {
+    "phase": "(Mg1-x, Fex)SiO3-Perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 259,
+    "Kp": null
+  },
+  {
+    "phase": "(Mg1-x, Fex)SiO3-Perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 258,
+    "Kp": null
+  },
+  {
+    "phase": "(Mg1-x, Fex)SiO3-Perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 231,
+    "Kp": null
+  },
+  {
+    "phase": "(Mg1-x, Fex)SiO3-Perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 264,
+    "Kp": null
+  },
+  {
+    "phase": "(Mg1-x, Fex)SiO3-Perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": 24.46,
+    "K0": null,
+    "Kp": null
+  }
+]

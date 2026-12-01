@@ -1,0 +1,20 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "multiple (Murnaghan, Birch, Parsafar-Mason, Kumari-Dass, Dodson, Vinet; parameters shared across EOS comparisons)",
+    "V0": 123.747,
+    "K0": 157,
+    "Kp": 4.37,
+    "origin": "this_study"
+  },
+  {
+    "phase": "bridgmanite (MgSiO3 perovskite)",
+    "composition": "MgSiO3",
+    "eos_model": "Vinet (with finite-temperature Debye-model extension, equation (21))",
+    "V0": 40.25,
+    "K0": 272,
+    "Kp": 3.8,
+    "origin": "cited"
+  }
+]

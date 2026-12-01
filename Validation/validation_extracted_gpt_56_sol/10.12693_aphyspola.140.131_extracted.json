@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "new third-order Eulerian finite-strain EOS (n = 1.5); also used as input for Birch–Murnaghan EOS (n = 2) and third-power Eulerian EOS (n = 3)",
+    "V0": null,
+    "K0": "161.6",
+    "Kp": "4.13"
+  }
+]

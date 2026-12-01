@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "isobaric EOS models, Eqs. (2)–(7), (16), and (17)",
+    "V0": null,
+    "K0": "141",
+    "Kp": "4.15"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "isobaric EOS, Eq. (17)",
+    "V0": null,
+    "K0": "162",
+    "Kp": "4.15"
+  }
+]

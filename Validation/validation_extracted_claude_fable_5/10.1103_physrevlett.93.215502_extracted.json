@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "wüstite (FeO)",
+    "composition": "FeO (Fe1-xO wüstite; this study's sample Fe0.94O)",
+    "eos_model": "Birch-Murnaghan",
+    "V0": null,
+    "K0": "154.8(2)",
+    "Kp": "5.06(6)",
+    "origin": "cited"
+  }
+]

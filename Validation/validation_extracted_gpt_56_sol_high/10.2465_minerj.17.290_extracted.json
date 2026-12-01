@@ -1,0 +1,50 @@
+[
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "47.34",
+    "K0": "0.247",
+    "Kp": "5.09"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "55.74",
+    "K0": "0.274",
+    "Kp": "3.85"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.81",
+    "K0": "0.347",
+    "Kp": "5.3"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": "45.58",
+    "K0": "0.325",
+    "Kp": "4"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "not specified",
+    "V0": null,
+    "K0": "0.245",
+    "Kp": null
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "not specified",
+    "V0": null,
+    "K0": "0.261",
+    "Kp": null
+  }
+]

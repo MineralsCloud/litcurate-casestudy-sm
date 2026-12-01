@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Kumari-Dass equation of state (equation 2)",
+    "V0": null,
+    "K0": "1487.08",
+    "Kp": "5.519"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "not specified",
+    "V0": null,
+    "K0": "1691.80",
+    "Kp": "3.95"
+  }
+]

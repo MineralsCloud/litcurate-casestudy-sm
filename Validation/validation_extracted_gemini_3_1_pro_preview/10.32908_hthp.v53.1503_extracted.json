@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "Stacey RKP-EOS / Generalized Rydberg-Vinet",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "davemaoite / CaSiO3 perovskite",
+    "composition": "Ca0.98Al0.03Si0.99Mg0.005O3 (nearly pure CaSiO3)",
+    "eos_model": "ambient_only",
+    "V0": "45.16(10)",
+    "K0": null,
+    "Kp": null
+  }
+]

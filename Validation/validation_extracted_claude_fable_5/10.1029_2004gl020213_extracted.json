@@ -1,0 +1,54 @@
+[
+  {
+    "phase": "bridgmanite (aluminous MgSiO3 perovskite)",
+    "composition": "MgSiO3 + 5 mol% Al2O3 (Al.05-pv)",
+    "eos_model": "2nd order Birch-Murnaghan",
+    "V0": "163.23(1)",
+    "K0": "251.5(13)",
+    "Kp": 4,
+    "origin": "this_study"
+  },
+  {
+    "phase": "bridgmanite (aluminous MgSiO3 perovskite)",
+    "composition": "MgSiO3 + 5 mol% Al2O3 (Al.05-pv)",
+    "eos_model": "3rd order Birch-Murnaghan",
+    "V0": "163.23(1)",
+    "K0": "251.5(27)",
+    "Kp": "4.0(3)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "bridgmanite (aluminous MgSiO3 perovskite)",
+    "composition": "MgSiO3 + 5 mol% Al2O3 (Al.05-pv)",
+    "eos_model": "Birch-Murnaghan (alternative fit, ruby pressure scale)",
+    "V0": null,
+    "K0": "259(4)",
+    "Kp": null
+  },
+  {
+    "phase": "MgSiO3 perovskite (Mg-pv end-member)",
+    "composition": "MgSiO3",
+    "eos_model": "Birch-Murnaghan (static compression fit, K'0 fixed to 4)",
+    "V0": null,
+    "K0": "253(9)",
+    "Kp": 4,
+    "origin": "cited"
+  },
+  {
+    "phase": "MgSiO3 perovskite (Mg-pv end-member)",
+    "composition": "MgSiO3",
+    "eos_model": "Birch-Murnaghan (static compression fit, K'0 adjusted)",
+    "V0": null,
+    "K0": 259,
+    "Kp": 3.7,
+    "origin": "cited"
+  },
+  {
+    "phase": "bridgmanite (aluminous MgSiO3 perovskite)",
+    "composition": "MgSiO3 + 5 mol% Al2O3 (Al.05-pv)",
+    "eos_model": "none (ambient unit-cell volume, not an EOS fit)",
+    "V0": "163.26(1)",
+    "K0": null,
+    "Kp": null
+  }
+]

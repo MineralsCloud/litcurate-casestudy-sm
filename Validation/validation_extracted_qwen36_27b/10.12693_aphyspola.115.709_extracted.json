@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Anderson-Grüneisen parameter-based isothermal EOS",
+    "V0": null,
+    "K0": 173,
+    "Kp": null
+  }
+]

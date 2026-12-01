@@ -1,0 +1,27 @@
+[
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "Vinet-Rydberg",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15,
+    "origin": "unknown"
+  },
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "modified Lennard-Jones (mL-Jones)",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15
+  },
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "Brennan-Stacey",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15
+  }
+]

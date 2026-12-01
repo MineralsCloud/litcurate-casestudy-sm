@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Vinet-Rydberg EOS; modified Lenard-Jones (mL-Jones) EOS; Brennan-Stacey EOS",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15
+  }
+]

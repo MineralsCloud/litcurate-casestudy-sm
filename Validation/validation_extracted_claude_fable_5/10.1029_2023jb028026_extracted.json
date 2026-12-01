@@ -1,0 +1,90 @@
+[
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3 (natural, <0.5 mol.% Mn+Fe total)",
+    "eos_model": "Mie-Gruneisen (with third-order Birch-Murnaghan reference isotherm)",
+    "V0": "280.71",
+    "K0": "105 (2)",
+    "Kp": "4.49 (5)"
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3 (natural, <0.5 mol.% Mn+Fe total)",
+    "eos_model": "third-order (high-temperature) Birch-Murnaghan",
+    "V0": "280.71",
+    "K0": "107 (2)",
+    "Kp": "4.36 (10)"
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "279.27 (13)",
+    "K0": "108 (3)",
+    "Kp": "2.33 (94)"
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "279.27 (13)",
+    "K0": "103 (1)",
+    "Kp": "4 (fixed)"
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "unknown (Table 1 thermal EoS fit of high P-T data)",
+    "V0": "279.55 (2)",
+    "K0": "97.1 (5)",
+    "Kp": "5.44 (7)"
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "unknown (Table 1 thermal EoS fit of high P-T data)",
+    "V0": "279.55 (2)",
+    "K0": "108.4 (4)",
+    "Kp": "4 (fixed)"
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "unknown (300 K compression fit, Table 1)",
+    "V0": "279.1 (1)",
+    "K0": "108 (2)",
+    "Kp": "4.6 (2)"
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "unknown (300 K compression fit, Table 1)",
+    "V0": "279.28 (3)",
+    "K0": "117 (3)",
+    "Kp": "2.3 (7)"
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "unknown (300 K compression fit, Table 1)",
+    "V0": "279.28 (3)",
+    "K0": "111 (1)",
+    "Kp": "4 (fixed)"
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "unknown (300 K compression fit, Table 1)",
+    "V0": "279.4 (2)",
+    "K0": "151 (7)",
+    "Kp": "2.5 (fixed)"
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "unknown (300 K compression fit, Table 1)",
+    "V0": "279.4 (2)",
+    "K0": "142 (9)",
+    "Kp": "4 (fixed)"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 161.6,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "periclase (MgO)",
+    "composition": "MgO",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": null,
+    "Kp": 4.13,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "lime (CaO)",
+    "composition": "CaO",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 110.6,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "lime (CaO)",
+    "composition": "CaO",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": null,
+    "Kp": 4.05,
+    "used_in_validation": true,
+    "origin": "cited"
+  }
+]

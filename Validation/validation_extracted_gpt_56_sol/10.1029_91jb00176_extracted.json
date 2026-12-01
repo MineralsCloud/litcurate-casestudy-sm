@@ -1,0 +1,66 @@
+[
+  {
+    "phase": "(Fe,Mg)SiO3 perovskite",
+    "composition": "(Fe0.1Mg0.9)SiO3",
+    "eos_model": "Birch-Murnaghan equation of state",
+    "V0": "162.79(8)",
+    "K0": "261(±4)",
+    "Kp": "4"
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Birch or Murnaghan equation of state",
+    "V0": "162.49(7)",
+    "K0": "261",
+    "Kp": "4"
+  },
+  {
+    "phase": "Fe-bearing MgSiO3 perovskite",
+    "composition": "(Fe0.2Mg0.8)SiO3",
+    "eos_model": "Birch or Murnaghan equation of state",
+    "V0": "163.53(10)",
+    "K0": "261",
+    "Kp": "4"
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "acoustic elasticity determination",
+    "V0": null,
+    "K0": "246",
+    "Kp": null
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Birch or Murnaghan equation of state",
+    "V0": null,
+    "K0": "247",
+    "Kp": "4"
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Birch or Murnaghan equation of state",
+    "V0": null,
+    "K0": "254",
+    "Kp": "4"
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Birch or Murnaghan equation of state",
+    "V0": null,
+    "K0": "258",
+    "Kp": "4"
+  },
+  {
+    "phase": "Fe-bearing MgSiO3 perovskite",
+    "composition": "(Fe0.12Mg0.88)SiO3",
+    "eos_model": "Birch or Murnaghan equation of state",
+    "V0": null,
+    "K0": "266",
+    "Kp": "3.9"
+  }
+]

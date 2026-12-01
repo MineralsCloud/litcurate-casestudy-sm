@@ -1,0 +1,66 @@
+[
+  {
+    "phase": "(Mg,Fe)SiO3 perovskite",
+    "composition": "MgSiO3 (x=0)",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 162.49,
+    "K0": 261,
+    "Kp": 4
+  },
+  {
+    "phase": "(Mg,Fe)SiO3 perovskite",
+    "composition": "(Fe0.1Mg0.9)SiO3 (x=0.1)",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 162.79,
+    "K0": 261,
+    "Kp": 4
+  },
+  {
+    "phase": "(Mg,Fe)SiO3 perovskite",
+    "composition": "(Fe0.2Mg0.8)SiO3 (x=0.2)",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 163.53,
+    "K0": 261,
+    "Kp": 4
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Unknown",
+    "V0": null,
+    "K0": 246,
+    "Kp": null
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Birch or Murnaghan",
+    "V0": null,
+    "K0": 247,
+    "Kp": 4
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Birch or Murnaghan",
+    "V0": null,
+    "K0": 254,
+    "Kp": 4
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Birch or Murnaghan",
+    "V0": null,
+    "K0": 258,
+    "Kp": 4
+  },
+  {
+    "phase": "(Mg,Fe)SiO3 perovskite",
+    "composition": "(Fe0.12Mg0.88)SiO3 (x=0.12)",
+    "eos_model": "Birch or Murnaghan",
+    "V0": null,
+    "K0": 266,
+    "Kp": 3.9
+  }
+]

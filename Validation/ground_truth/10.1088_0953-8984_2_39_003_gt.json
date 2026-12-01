@@ -1,0 +1,22 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Kumari-Dass EOS (equation 2)",
+    "V0": null,
+    "K0": 1487.08,
+    "Kp": 5.519,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 1691.8,
+    "Kp": 3.95,
+    "used_in_validation": true,
+    "origin": "cited"
+  }
+]

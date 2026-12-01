@@ -1,0 +1,66 @@
+[
+  {
+    "phase": "MgSiO3 ilmenite",
+    "composition": "MgSiO3",
+    "eos_model": "fourth-order finite strain equation",
+    "V0": 43.61,
+    "K0": 210,
+    "Kp": 4.57
+  },
+  {
+    "phase": "MgSiO3 ilmenite",
+    "composition": "MgSiO3",
+    "eos_model": "fourth-order finite strain equation",
+    "V0": 44.2,
+    "K0": 201,
+    "Kp": 4.64
+  },
+  {
+    "phase": "MgSiO3 ilmenite",
+    "composition": "MgSiO3",
+    "eos_model": "fourth-order finite strain equation",
+    "V0": 45.03,
+    "K0": 182,
+    "Kp": 4.86
+  },
+  {
+    "phase": "MgSiO3 ilmenite",
+    "composition": "MgSiO3",
+    "eos_model": "fourth-order finite strain equation",
+    "V0": 48.59,
+    "K0": 153,
+    "Kp": 5.2
+  },
+  {
+    "phase": "MgSiO3 ilmenite",
+    "composition": "MgSiO3",
+    "eos_model": "not reported in this paper",
+    "V0": 43.76,
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "MgSiO3 ilmenite",
+    "composition": "MgSiO3",
+    "eos_model": "not reported in this paper",
+    "V0": null,
+    "K0": 212,
+    "Kp": null
+  },
+  {
+    "phase": "MgSiO3 ilmenite",
+    "composition": "MgSiO3",
+    "eos_model": "not reported in this paper",
+    "V0": null,
+    "K0": null,
+    "Kp": 5.7
+  },
+  {
+    "phase": "MgSiO3 ilmenite",
+    "composition": "MgSiO3",
+    "eos_model": "not reported in this paper",
+    "V0": null,
+    "K0": null,
+    "Kp": 7.6
+  }
+]

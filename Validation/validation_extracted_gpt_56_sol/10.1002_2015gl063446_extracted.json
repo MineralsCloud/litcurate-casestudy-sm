@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "P-V-T EoS of Kawai and Tsuchiya [2014]",
+    "V0": "27.8",
+    "K0": "206.6",
+    "Kp": "4.41"
+  }
+]

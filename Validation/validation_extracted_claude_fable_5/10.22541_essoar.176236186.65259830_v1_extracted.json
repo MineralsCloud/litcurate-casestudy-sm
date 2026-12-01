@@ -1,0 +1,20 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Vinet (P-V at 300 K) combined with Mie-Grüneisen-Debye thermal pressure plus excess (anharmonic) contribution",
+    "V0": 74.71,
+    "K0": 160.3,
+    "Kp": "5.230(33) is Pt; MgO value: 4.182(19)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Vinet",
+    "V0": null,
+    "K0": null,
+    "Kp": "4.367(13)",
+    "origin": "cited"
+  }
+]

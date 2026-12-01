@@ -1,0 +1,26 @@
+[
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.94Fe0.06)O",
+    "eos_model": "third-order finite-strain equation of state",
+    "V0": null,
+    "K0": 163,
+    "Kp": 3.9
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.94Fe0.06)O",
+    "eos_model": "third-order finite-strain equation of state",
+    "V0": null,
+    "K0": null,
+    "Kp": 3.8
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.725Fe0.268\\square0.007)O, (Mg0.423Fe0.541\\square0.036)O, and (Mg0.211Fe0.762\\square0.027)O",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": null,
+    "Kp": 5.5
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan equation of state",
+    "V0": "45.58(4)",
+    "K0": "232(8)",
+    "Kp": "4.8(3)"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan equation of state, equation (1)",
+    "V0": "45.58(4) to 45.60(4)",
+    "K0": "238(7) to 227(7)",
+    "Kp": "3 to 5"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan equation of state",
+    "V0": "45.37",
+    "K0": "281(4)",
+    "Kp": "4.0"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "static EOS; model not specified in the supplied text",
+    "V0": null,
+    "K0": "275(15)",
+    "Kp": null
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "static EOS; model not specified in the supplied text",
+    "V0": null,
+    "K0": "325(20)",
+    "Kp": null
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan equation of state",
+    "V0": "45.3(5)",
+    "K0": "282(8)",
+    "Kp": "4.0(2)"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan equation of state, equation (1)",
+    "V0": "45.47(6)",
+    "K0": "268(8)",
+    "Kp": "4.3(2)"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan equation of state, equation (1)",
+    "V0": "45.71(12)",
+    "K0": "244(12)",
+    "Kp": "4.8(3)"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan equation of state, equation (1)",
+    "V0": "45.58(4)",
+    "K0": "232(8)",
+    "Kp": "4.8"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "isobaric thermoelastic interpolation using a fixed static pressure derivative",
+    "V0": null,
+    "K0": null,
+    "Kp": "4.8"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "isochoric thermoelastic interpolation using a fixed static pressure derivative",
+    "V0": null,
+    "K0": null,
+    "Kp": "4.8"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "thermal-pressure equation of state, equation (3a), terms X1-X3",
+    "V0": "45.61(4)",
+    "K0": "231(7)",
+    "Kp": "4.8"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "thermal-pressure equation of state, equation (3a), terms X1-X4",
+    "V0": "45.61(4)",
+    "K0": "230(7)",
+    "Kp": "4.8"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "thermal-pressure equation of state, equation (3a)",
+    "V0": "45.60(5)",
+    "K0": "233(7)",
+    "Kp": "4.8"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "thermal-pressure equation of state, equation (3a)",
+    "V0": "45.61(2)",
+    "K0": "229(4)",
+    "Kp": "4.8"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "thermal-pressure equation of state, equation (3a)",
+    "V0": "45.58(4)",
+    "K0": "233(9)",
+    "Kp": "4.8"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "thermal-pressure equation of state, equation (3a), terms X1-X4",
+    "V0": "45.61(2)",
+    "K0": "227(4)",
+    "Kp": "4.8"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "high-temperature Birch-Murnaghan equation of state",
+    "V0": "45.58",
+    "K0": "232",
+    "Kp": "4.8"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "high-temperature Birch-Murnaghan equation of state",
+    "V0": "45.58",
+    "K0": "232",
+    "Kp": "4.8"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "high-temperature Birch-Murnaghan equation of state",
+    "V0": "45.58",
+    "K0": "232",
+    "Kp": "4.8"
+  },
+  {
+    "phase": "bridgmanite / MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "thermal EOS parameter set; model not specified in Table 4",
+    "V0": "24.46",
+    "K0": "261",
+    "Kp": "4"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "thermal EOS extrapolation using the ambient static EOS and Anderson-Gruneisen formulation",
+    "V0": "27.45",
+    "K0": "232",
+    "Kp": "4.8"
+  }
+]

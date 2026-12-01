@@ -1,0 +1,83 @@
+[
+  {
+    "phase": "NAL phase",
+    "composition": "NaMg2Al5SiO12",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 35.8,
+    "K0": 217.7,
+    "Kp": 4.08,
+    "used_in_validation": false
+  },
+  {
+    "phase": "NAL phase",
+    "composition": "NaMg2Al5SiO12 (experimental, Sanehira et al. 2006)",
+    "eos_model": "unknown",
+    "V0": 36.932,
+    "K0": 189.0,
+    "Kp": 4.0,
+    "used_in_validation": false
+  },
+  {
+    "phase": "NAL phase",
+    "composition": "NaMg2Al5SiO12 (experimental, Shinmei et al. 2005)",
+    "eos_model": "unknown",
+    "V0": 36.69,
+    "K0": 176.0,
+    "Kp": 4.9,
+    "used_in_validation": false
+  },
+  {
+    "phase": "NAL phase",
+    "composition": "NaMg2Al5SiO12 (experimental, Vanpeteghem et al. 2003)",
+    "eos_model": "unknown",
+    "V0": 37.05,
+    "K0": 214.0,
+    "Kp": 3.0,
+    "used_in_validation": false
+  },
+  {
+    "phase": "NAL phase",
+    "composition": "NaMg2Al5SiO12 (experimental, Guignot and Andrault 2004)",
+    "eos_model": "unknown",
+    "V0": 37.7,
+    "K0": 184.0,
+    "Kp": 4.0,
+    "used_in_validation": false
+  },
+  {
+    "phase": "CF phase",
+    "composition": "NaMg2Al5SiO12",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 35.2,
+    "K0": 213.2,
+    "Kp": 4.12,
+    "used_in_validation": false
+  },
+  {
+    "phase": "CF phase",
+    "composition": "Na3Al3Si3O12",
+    "eos_model": "unknown",
+    "V0": 35.3,
+    "K0": 196.5,
+    "Kp": 4.5,
+    "used_in_validation": false
+  },
+  {
+    "phase": "CF phase",
+    "composition": "NaMg2Al5SiO12 (experimental, Guignot and Andrault 2004)",
+    "eos_model": "unknown",
+    "V0": 36.3,
+    "K0": 200.0,
+    "Kp": 4.0,
+    "used_in_validation": false
+  },
+  {
+    "phase": "CF phase",
+    "composition": "NaMg2Al5SiO12 (experimental, Yutani et al. 1997)",
+    "eos_model": "unknown",
+    "V0": 36.1,
+    "K0": 241.0,
+    "Kp": 4.0,
+    "used_in_validation": false
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "phase": "FeAl-bearing phase D",
+    "composition": "Mg0.89Fe0.11Al0.37Si1.55H2.65O6",
+    "eos_model": "Birch-Murnaghan equation of state",
+    "V0": "85.711(7)",
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "FeAl-bearing phase D",
+    "composition": "Mg0.89Fe0.11Al0.37Si1.55H2.65O6",
+    "eos_model": "Birch-Murnaghan equation of state",
+    "V0": null,
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "FeAl-bearing phase D",
+    "composition": "Mg0.89Fe0.11Al0.37Si1.55H2.65O6",
+    "eos_model": "Birch-Murnaghan equation of state",
+    "V0": null,
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "FeAl-free phase D",
+    "composition": "Mg1.14Si1.73H2.81O6",
+    "eos_model": "Birch-Murnaghan equation of state",
+    "V0": "85.201(8)",
+    "K0": null,
+    "Kp": null
+  },
+  {
+    "phase": "FeAl-bearing phase D",
+    "composition": "MgSi1.5Fe3+0.15Al0.3H2.6O6",
+    "eos_model": "unknown static EOS",
+    "V0": null,
+    "K0": "253(30)",
+    "Kp": null
+  }
+]

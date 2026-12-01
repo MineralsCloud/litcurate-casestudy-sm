@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.83,Fe0.17)O",
+    "eos_model": "third-order Birch-Murnaghan + Mie-Grüneisen-Debye",
+    "V0": "75.849(11)",
+    "K0": "160",
+    "Kp": "4.08(2)"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.75,Fe0.25)O",
+    "eos_model": "third-order Birch-Murnaghan + Mie-Grüneisen-Debye",
+    "V0": "76.372(16)",
+    "K0": "160",
+    "Kp": "4.22(3)"
+  }
+]

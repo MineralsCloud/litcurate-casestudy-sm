@@ -1,0 +1,74 @@
+[
+  {
+    "phase": "NAL phase",
+    "composition": "NaMg2Al5SiO12",
+    "eos_model": "third-order Birch-Murnaghan equation of state",
+    "V0": 35.8,
+    "K0": 217.7,
+    "Kp": 4.08
+  },
+  {
+    "phase": "NAL phase",
+    "composition": null,
+    "eos_model": "unknown",
+    "V0": 36.932,
+    "K0": 189,
+    "Kp": 4
+  },
+  {
+    "phase": "NAL phase",
+    "composition": null,
+    "eos_model": "unknown",
+    "V0": 36.69,
+    "K0": "176(2)",
+    "Kp": "4.9(3)"
+  },
+  {
+    "phase": "NAL phase",
+    "composition": null,
+    "eos_model": "unknown",
+    "V0": 37.05,
+    "K0": "214(2)",
+    "Kp": "3.0(1)"
+  },
+  {
+    "phase": "NAL phase",
+    "composition": null,
+    "eos_model": "unknown",
+    "V0": 37.7,
+    "K0": "184(16)",
+    "Kp": 4
+  },
+  {
+    "phase": "CF phase",
+    "composition": "NaMg2Al5SiO12",
+    "eos_model": "third-order Birch-Murnaghan equation of state",
+    "V0": 35.2,
+    "K0": 213.2,
+    "Kp": 4.12
+  },
+  {
+    "phase": "CF phase",
+    "composition": "Na3Al3Si3O12",
+    "eos_model": "unknown",
+    "V0": 35.3,
+    "K0": 196.5,
+    "Kp": 4.5
+  },
+  {
+    "phase": "CF phase",
+    "composition": null,
+    "eos_model": "unknown",
+    "V0": 36.3,
+    "K0": "200(3)",
+    "Kp": 4
+  },
+  {
+    "phase": "CF phase",
+    "composition": null,
+    "eos_model": "unknown",
+    "V0": 36.1,
+    "K0": "241(3)",
+    "Kp": 4
+  }
+]

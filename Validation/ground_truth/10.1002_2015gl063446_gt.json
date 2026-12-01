@@ -1,0 +1,12 @@
+[
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 27.8,
+    "K0": 206.6,
+    "Kp": 4.41,
+    "used_in_validation": true,
+    "origin": "cited"
+  }
+]

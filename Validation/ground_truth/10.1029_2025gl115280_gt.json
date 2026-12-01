@@ -1,0 +1,52 @@
+[
+  {
+    "phase": "davemaoite (CaSiO3 perovskite)",
+    "composition": "CaSiO3, nearly pure - cation numbers per formula unit Ca 0.98(3), Al 0.03(0), Si 0.99(2), Mg 0.005(4) on O = 3",
+    "eos_model": "unknown",
+    "V0": 45.16,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "davemaoite (CaSiO3 perovskite)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.58,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "davemaoite (CaSiO3 perovskite)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": 45.28,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "davemaoite (CaSiO3 perovskite)",
+    "composition": "(Ca0.43(1)K0.20(1)Na0.06Fe0.11(1)Al0.08Mg0.06Cr0.04(2))(Si1.0(2)Al0.00(1))O3 - a natural, highly impure Dvm",
+    "eos_model": "unknown",
+    "V0": 45.88,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "cited"
+  },
+  {
+    "phase": "bridgmanite (Al,Fe-bearing)",
+    "composition": "Mg0.62(2)Fe0.37(3)Al0.34(2)Si0.66(2)Ca0.004(2)O3 (cation numbers per formula unit on O = 3)",
+    "eos_model": "unknown",
+    "V0": 25.49,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": true,
+    "origin": "this_study"
+  }
+]

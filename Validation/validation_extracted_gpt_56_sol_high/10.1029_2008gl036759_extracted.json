@@ -1,0 +1,34 @@
+[
+  {
+    "phase": "Mg-perovskite",
+    "composition": "KLB-1 Mg-perovskite (Fe- and Al-bearing)",
+    "eos_model": "high-temperature Birch-Murnaghan EoS",
+    "V0": "164.00",
+    "K0": "245 (1)",
+    "Kp": "4"
+  },
+  {
+    "phase": "Ca-perovskite",
+    "composition": "KLB-1 Ca-perovskite",
+    "eos_model": "high-temperature Birch-Murnaghan EoS",
+    "V0": "45.60",
+    "K0": "244 (1)",
+    "Kp": "4"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "KLB-1 ferropericlase containing about 15 atom% iron; data reproducible by (Mg0.80, Fe0.20)O",
+    "eos_model": "high-temperature Birch-Murnaghan EoS using room-temperature high-spin parameters",
+    "V0": "76.44 (2)",
+    "K0": "158",
+    "Kp": "4"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "KLB-1 ferropericlase containing about 15 atom% iron; data reproducible by (Mg0.80, Fe0.20)O",
+    "eos_model": "Birch-Murnaghan EoS, room-temperature low-spin branch",
+    "V0": "74.04 (2)",
+    "K0": "170",
+    "Kp": "4"
+  }
+]

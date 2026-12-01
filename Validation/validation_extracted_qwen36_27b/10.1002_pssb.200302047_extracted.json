@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "isobaric thermal pressure model (Eq. 15)",
+    "V0": null,
+    "K0": 141,
+    "Kp": 4.15
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Roy-Roy EOS (extended/modified Murnaghan)",
+    "V0": null,
+    "K0": null,
+    "Kp": 4.37,
+    "origin": "cited"
+  }
+]

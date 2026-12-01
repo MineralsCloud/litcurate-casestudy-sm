@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "(Mg,Fe)SiO3 perovskite",
+    "composition": "MgSiO3 / (Mg,Fe)SiO3",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "24.46",
+    "K0": "261",
+    "Kp": "3.75"
+  },
+  {
+    "phase": "(Mg,Fe)O magnesiowüstite",
+    "composition": "(Mg0.6Fe0.4)O",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "11.25",
+    "K0": "157",
+    "Kp": "4"
+  }
+]

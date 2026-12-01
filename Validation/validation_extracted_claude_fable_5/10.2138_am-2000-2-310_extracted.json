@@ -1,0 +1,29 @@
+[
+  {
+    "phase": "bridgmanite (MgPv)",
+    "composition": "(Mg1-x,Fex)SiO3",
+    "eos_model": "Rydberg-Vinet (static lattice) + Debye thermal model",
+    "V0": 40.185,
+    "K0": 266.0,
+    "Kp": 4.2,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "Rydberg-Vinet (static lattice) + Debye thermal model",
+    "V0": 45.064,
+    "K0": 255.6,
+    "Kp": 4.724,
+    "origin": "this_study"
+  },
+  {
+    "phase": "magnesiowüstite (Mw)",
+    "composition": "(Mg1-y,Fey)O",
+    "eos_model": "Rydberg-Vinet (static lattice) + Debye thermal model",
+    "V0": 18.682,
+    "K0": 160.2,
+    "Kp": 4.521,
+    "origin": "this_study"
+  }
+]

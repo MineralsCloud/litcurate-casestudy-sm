@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "MgO liquid (periclase melt, reference for (Mg,Fe)O ferropericlase liquid EOS)",
+    "composition": "MgO (pure, X_Fe = 0)",
+    "eos_model": "third-order Birch-Murnaghan (reference isotherm term of Equation 2)",
+    "V0": 30.0,
+    "K0": 16.6,
+    "Kp": 6.14,
+    "origin": "this_study"
+  }
+]

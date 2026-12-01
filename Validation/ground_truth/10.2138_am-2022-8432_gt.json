@@ -1,0 +1,92 @@
+[
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "Fe-free CF-NaAlSiO4 (Na0.93Al1.02Si1.00O4)",
+    "eos_model": "third-order Birch-Murnaghan EOS",
+    "V0": 241.6,
+    "K0": 220,
+    "Kp": 2.6,
+    "used_in_validation": false
+  },
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "Fe-free CF-NaAlSiO4 (Na0.93Al1.02Si1.00O4)",
+    "eos_model": "unknown",
+    "V0": 241.5,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": false
+  },
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "Fe-bearing CF-NaAlSiO4 (Na0.88Al0.99Fe0.13Si0.94O4)",
+    "eos_model": "third-order Birch-Murnaghan EOS",
+    "V0": 244.2,
+    "K0": 211,
+    "Kp": 2.6,
+    "used_in_validation": false
+  },
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "Fe-bearing CF-NaAlSiO4 (Na0.88Al0.99Fe0.13Si0.94O4)",
+    "eos_model": "unknown",
+    "V0": 244.0,
+    "K0": null,
+    "Kp": null,
+    "used_in_validation": false
+  },
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "Fe-free CF-NaAlSiO4",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 201,
+    "Kp": 4,
+    "used_in_validation": false
+  },
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "Fe-bearing CF-NaAlSiO4 (high-spin)",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 208,
+    "Kp": 4,
+    "used_in_validation": false
+  },
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "Fe-bearing CF-NaAlSiO4 (low-spin)",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 202,
+    "Kp": 4,
+    "used_in_validation": false
+  },
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "CF-NaAlSiO4",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 185,
+    "Kp": null,
+    "used_in_validation": false
+  },
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "CF-NaAlSiO4",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 214,
+    "Kp": 3.6,
+    "used_in_validation": false
+  },
+  {
+    "phase": "calcium-ferrite type NaAlSiO4",
+    "composition": "CF-NaAlSiO4",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": 220,
+    "Kp": 4.1,
+    "used_in_validation": false
+  }
+]

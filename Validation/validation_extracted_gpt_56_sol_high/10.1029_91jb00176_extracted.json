@@ -1,0 +1,66 @@
+[
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "MgSiO3 (x = 0.0)",
+    "eos_model": "Birch-Murnaghan equation of state",
+    "V0": "162.49(7)",
+    "K0": "261(±4)",
+    "Kp": 4
+  },
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "(Fe0.1Mg0.9)SiO3 (x = 0.1)",
+    "eos_model": "Birch-Murnaghan equation of state",
+    "V0": "162.79(8)",
+    "K0": "261(±4)",
+    "Kp": 4
+  },
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "(Fe0.2Mg0.8)SiO3 (x = 0.2)",
+    "eos_model": "Birch-Murnaghan equation of state",
+    "V0": "163.53(10)",
+    "K0": "261(±4)",
+    "Kp": 4
+  },
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "MgSiO3 (x = 0)",
+    "eos_model": "Zero-pressure elastic measurement; no P-V EOS fit",
+    "V0": null,
+    "K0": 246,
+    "Kp": null
+  },
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "MgSiO3 (x = 0)",
+    "eos_model": "Birch or Murnaghan equation of state (specific model not identified in this paper)",
+    "V0": null,
+    "K0": 247,
+    "Kp": 4
+  },
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "MgSiO3 (x = 0)",
+    "eos_model": "Birch or Murnaghan equation of state (specific model not identified in this paper)",
+    "V0": null,
+    "K0": 254,
+    "Kp": 4
+  },
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "MgSiO3 (x = 0)",
+    "eos_model": "Birch or Murnaghan equation of state (specific model not identified in this paper)",
+    "V0": null,
+    "K0": 258,
+    "Kp": 4
+  },
+  {
+    "phase": "bridgmanite / silicate perovskite",
+    "composition": "(Fe_xMg_1-x)SiO3, x = 0.12",
+    "eos_model": "Birch or Murnaghan equation of state (specific model not identified in this paper)",
+    "V0": null,
+    "K0": 266,
+    "Kp": 3.9
+  }
+]

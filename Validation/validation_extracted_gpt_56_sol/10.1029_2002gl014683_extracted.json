@@ -1,0 +1,26 @@
+[
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "(Mg1-x,Fex)SiO3, x = 0",
+    "eos_model": "static equation of state (model not specified)",
+    "V0": "159.6",
+    "K0": "264.3",
+    "Kp": "3.94"
+  },
+  {
+    "phase": "Fe-bearing MgSiO3 perovskite",
+    "composition": "(Mg0.75,Fe0.25)SiO3, x = 0.25",
+    "eos_model": "static equation of state (model not specified)",
+    "V0": "160.5",
+    "K0": "270.0",
+    "Kp": "3.96"
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3, x = 0",
+    "eos_model": "zero-pressure volume (EOS model not specified)",
+    "V0": "24.46",
+    "K0": null,
+    "Kp": null
+  }
+]

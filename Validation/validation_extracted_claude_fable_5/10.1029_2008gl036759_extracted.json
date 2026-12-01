@@ -1,0 +1,38 @@
+[
+  {
+    "phase": "Mg-perovskite (bridgmanite)",
+    "composition": "Al- and Fe-bearing Mg-perovskite in natural KLB-1 peridotite",
+    "eos_model": "high-temperature Birch-Murnaghan",
+    "V0": "164.00",
+    "K0": "245 (1)",
+    "Kp": "4",
+    "origin": "this_study"
+  },
+  {
+    "phase": "Ca-perovskite (CaSiO3 perovskite)",
+    "composition": "CaSiO3 perovskite in natural KLB-1 peridotite",
+    "eos_model": "high-temperature Birch-Murnaghan",
+    "V0": "45.60",
+    "K0": "244 (1)",
+    "Kp": "4",
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase (high-spin)",
+    "composition": "(Mg,Fe)O in KLB-1 peridotite, ~15 atom% iron; data reproduced by EoS of (Mg0.80,Fe0.20)O",
+    "eos_model": "high-temperature Birch-Murnaghan",
+    "V0": "76.44 (2)",
+    "K0": 158,
+    "Kp": "4",
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase (low-spin)",
+    "composition": "(Mg,Fe)O in KLB-1 peridotite, ~15 atom% iron; data reproduced by EoS of (Mg0.80,Fe0.20)O",
+    "eos_model": "Birch-Murnaghan (room-temperature P-V fit)",
+    "V0": "74.04 (2)",
+    "K0": 170,
+    "Kp": "4",
+    "origin": "this_study"
+  }
+]

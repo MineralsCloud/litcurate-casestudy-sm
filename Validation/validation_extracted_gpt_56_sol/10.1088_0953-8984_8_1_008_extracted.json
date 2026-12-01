@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "QSM (quantum-statistical model)",
+    "V0": "123.747",
+    "K0": "157",
+    "Kp": "4.37"
+  },
+  {
+    "phase": "bridgmanite / MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Vinet equation with Debye-model thermal correction",
+    "V0": "40.25",
+    "K0": "272",
+    "Kp": "3.80"
+  }
+]

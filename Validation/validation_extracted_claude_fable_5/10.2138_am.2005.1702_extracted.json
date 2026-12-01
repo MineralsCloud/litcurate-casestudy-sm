@@ -1,0 +1,20 @@
+[
+  {
+    "phase": "post-perovskite",
+    "composition": "MgGeO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "182.2(±1.1)",
+    "K0": "210(±20)",
+    "Kp": "3.5(±0.5)",
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgGeO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "183.1(±0.8)",
+    "K0": "192(±5)",
+    "Kp": 4,
+    "origin": "this_study"
+  }
+]

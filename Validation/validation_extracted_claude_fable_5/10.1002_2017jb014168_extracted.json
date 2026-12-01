@@ -1,0 +1,34 @@
+[
+  {
+    "phase": "ε-FeOOH",
+    "composition": "FeOOH",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "57.43(7)",
+    "K0": "188(4)",
+    "Kp": "5.19(12)"
+  },
+  {
+    "phase": "ε-FeOOH",
+    "composition": "FeOOH",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "58.62(5)",
+    "K0": "223(2)",
+    "Kp": "4.07(3)"
+  },
+  {
+    "phase": "ε-FeOOH",
+    "composition": "FeOOH",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "10.18(1)",
+    "K0": "205(10)",
+    "Kp": "1.09(83)"
+  },
+  {
+    "phase": "ε-FeOOH",
+    "composition": "FeOOH",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": "10.06(1)",
+    "K0": "196(1)",
+    "Kp": "4.79(1)"
+  }
+]

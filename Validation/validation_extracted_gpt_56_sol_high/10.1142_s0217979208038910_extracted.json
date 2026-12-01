@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Roy-Roy inverted equation of state",
+    "V0": null,
+    "K0": null,
+    "Kp": "4.370"
+  }
+]

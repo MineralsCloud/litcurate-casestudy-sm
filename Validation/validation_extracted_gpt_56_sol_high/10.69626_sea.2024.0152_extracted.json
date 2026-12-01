@@ -1,0 +1,26 @@
+[
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "Vinet-Rydberg EOS",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "modified Lenard-Jones EOS (mL-Jones EOS)",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "Brennan-Stacey EOS",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15
+  }
+]

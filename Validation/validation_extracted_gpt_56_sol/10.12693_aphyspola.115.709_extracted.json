@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "new phenomenological isothermal EOS (Eq. 14b/14c)",
+    "V0": null,
+    "K0": 173,
+    "Kp": null
+  }
+]

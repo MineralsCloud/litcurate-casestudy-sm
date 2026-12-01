@@ -1,0 +1,35 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Generalized Rydberg-Vinet EOS",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15,
+    "origin": "cited"
+  },
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Stacey reciprocal K-primed (RKP) EOS",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15
+  },
+  {
+    "phase": "Earth lower mantle (bulk aggregate)",
+    "composition": "lower mantle aggregate (not specified)",
+    "eos_model": "Generalized Rydberg-Vinet EOS",
+    "V0": null,
+    "K0": 206.09,
+    "Kp": 4.2
+  },
+  {
+    "phase": "Earth lower mantle (bulk aggregate)",
+    "composition": "lower mantle aggregate (not specified)",
+    "eos_model": "Stacey reciprocal K-primed (RKP) EOS",
+    "V0": null,
+    "K0": 206.09,
+    "Kp": 4.2
+  }
+]

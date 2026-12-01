@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "finite strain theory (Stixrude and Lithgow-Bertelloni [2005] formulation)",
+    "V0": 27.8,
+    "K0": 206.6,
+    "Kp": 4.41
+  }
+]

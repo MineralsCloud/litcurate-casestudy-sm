@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "Vinet",
+    "V0": 74.71,
+    "K0": 160.3,
+    "Kp": 4.182
+  }
+]

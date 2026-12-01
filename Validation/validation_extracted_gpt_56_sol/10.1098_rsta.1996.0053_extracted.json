@@ -1,0 +1,26 @@
+[
+  {
+    "phase": "perovskite",
+    "composition": "(Mg1−x,Fex)SiO3",
+    "eos_model": "room-temperature third-order Birch-Murnaghan equation of state with Mie-Grüneisen relation",
+    "V0": "24.46 + 1.03x",
+    "K0": 261,
+    "Kp": 3.75
+  },
+  {
+    "phase": "perovskite",
+    "composition": "(Mg1−x,Fex)SiO3",
+    "eos_model": "room-temperature third-order Birch-Murnaghan equation of state with Mie-Grüneisen relation",
+    "V0": "24.46 + 1.03x",
+    "K0": 261,
+    "Kp": 4
+  },
+  {
+    "phase": "magnesiowüstite",
+    "composition": "(Mg1−y,Fey)O",
+    "eos_model": "room-temperature third-order Birch-Murnaghan equation of state with Mie-Grüneisen relation",
+    "V0": "11.25 + 1.00y",
+    "K0": 157,
+    "Kp": 4
+  }
+]

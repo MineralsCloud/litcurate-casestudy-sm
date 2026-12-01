@@ -1,0 +1,20 @@
+[
+  {
+    "phase": "perovskite (bridgmanite)",
+    "composition": "MgSiO3",
+    "eos_model": "Higher Order Shanker (HOS) EOS (also used with B-M, Vinet-Rydberg, Shanker, and Stacey EOS)",
+    "V0": null,
+    "K0": 252.0,
+    "Kp": 4.38,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Higher Order Shanker (HOS) EOS (also used with B-M, Vinet-Rydberg, Shanker, and Stacey EOS)",
+    "V0": null,
+    "K0": 253.7,
+    "Kp": 4.03,
+    "origin": "cited"
+  }
+]

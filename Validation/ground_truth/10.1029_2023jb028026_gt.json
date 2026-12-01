@@ -1,0 +1,101 @@
+[
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "third-order Birch-Murnaghan + Mie-Grüneisen",
+    "V0": 280.71,
+    "K0": 105,
+    "Kp": 4.49,
+    "used_in_validation": false
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "third-order Birch-Murnaghan (with thermal expansion and dK/dT)",
+    "V0": 280.71,
+    "K0": 107,
+    "Kp": 4.36,
+    "used_in_validation": false
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 279.27,
+    "K0": 108,
+    "Kp": 2.33,
+    "used_in_validation": false
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "third-order Birch-Murnaghan (K' fixed)",
+    "V0": 279.27,
+    "K0": 103,
+    "Kp": 4,
+    "used_in_validation": false
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "third-order Birch-Murnaghan (high P-T fit)",
+    "V0": 279.55,
+    "K0": 97.1,
+    "Kp": 5.44,
+    "used_in_validation": false
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "third-order Birch-Murnaghan (K' fixed)",
+    "V0": 279.55,
+    "K0": 108.4,
+    "Kp": 4,
+    "used_in_validation": false
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 279.1,
+    "K0": 108,
+    "Kp": 4.6,
+    "used_in_validation": false
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 279.28,
+    "K0": 117,
+    "Kp": 2.3,
+    "used_in_validation": false
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "third-order Birch-Murnaghan (K' fixed)",
+    "V0": 279.28,
+    "K0": 111,
+    "Kp": 4,
+    "used_in_validation": false
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "third-order Birch-Murnaghan (K' fixed)",
+    "V0": 279.4,
+    "K0": 151,
+    "Kp": 2.5,
+    "used_in_validation": false
+  },
+  {
+    "phase": "magnesite",
+    "composition": "MgCO3",
+    "eos_model": "third-order Birch-Murnaghan (K' fixed)",
+    "V0": 279.4,
+    "K0": 142,
+    "Kp": 4,
+    "used_in_validation": false
+  }
+]

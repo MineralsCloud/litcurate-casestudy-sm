@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "MgO (ferropericlase)",
+    "composition": "MgO",
+    "eos_model": "n-th power Eulerian EOS / Birch-Murnaghan EOS",
+    "V0": null,
+    "K0": "161.6",
+    "Kp": "4.13"
+  }
+]

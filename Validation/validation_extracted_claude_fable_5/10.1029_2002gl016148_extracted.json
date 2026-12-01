@@ -1,0 +1,29 @@
+[
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": 45.58,
+    "K0": "255 ± 5",
+    "Kp": 4,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "281–325",
+    "Kp": null,
+    "origin": "cited"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "CaSiO3",
+    "eos_model": "unknown",
+    "V0": null,
+    "K0": "232–236",
+    "Kp": null,
+    "origin": "cited"
+  }
+]

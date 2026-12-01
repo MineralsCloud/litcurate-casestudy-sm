@@ -1,0 +1,32 @@
+[
+  {
+    "phase": "wustite / ferropericlase endmember",
+    "composition": "Fe0.94O (wustite)",
+    "eos_model": "linear fit, K_S = A + B*P",
+    "V0": null,
+    "K0": 153,
+    "Kp": 6.1,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "wustite / ferropericlase endmember",
+    "composition": "Fe0.94O (wustite)",
+    "eos_model": "linear fit, K_S = A + B*P",
+    "V0": null,
+    "K0": 165,
+    "Kp": 3.7,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase / wüstite",
+    "composition": "FeO (composition not specified in the citation)",
+    "eos_model": "Birch-Murnaghan",
+    "V0": null,
+    "K0": 154.8,
+    "Kp": 5.06,
+    "used_in_validation": true,
+    "origin": "cited"
+  }
+]

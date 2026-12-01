@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "Perovskite",
+    "composition": "MgSiO3–MgO system",
+    "eos_model": "Higher Order Shanker (HOS) EOS",
+    "V0": null,
+    "K0": "252.0",
+    "Kp": "4.38"
+  },
+  {
+    "phase": "Postperovskite",
+    "composition": "MgSiO3–MgO system",
+    "eos_model": "Higher Order Shanker (HOS) EOS",
+    "V0": null,
+    "K0": "253.7",
+    "Kp": "4.03"
+  }
+]

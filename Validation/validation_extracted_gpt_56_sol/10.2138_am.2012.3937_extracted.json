@@ -1,0 +1,34 @@
+[
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.83,Fe0.17)O",
+    "eos_model": "300 K third-order Birch-Murnaghan equation combined with the Mie-Grüneisen relation and Debye thermal model",
+    "V0": "75.849(11)",
+    "K0": "160",
+    "Kp": "4.08(2)"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.75,Fe0.25)O",
+    "eos_model": "300 K third-order Birch-Murnaghan equation combined with the Mie-Grüneisen relation and Debye thermal model",
+    "V0": "76.372(16)",
+    "K0": "160",
+    "Kp": "4.22(3)"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.64Fe0.36)O",
+    "eos_model": "High-temperature Birch-Murnaghan and Mie-Grüneisen equations with the Debye thermal model",
+    "V0": "77.369(8)",
+    "K0": "159(1)",
+    "Kp": "3.8(1)"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.64Fe0.36)O",
+    "eos_model": "300 K Birch-Murnaghan EOS re-fit using the Au pressure scale of Matsui (2010)",
+    "V0": "77.369(8)",
+    "K0": "160",
+    "Kp": "4.35(7)"
+  }
+]

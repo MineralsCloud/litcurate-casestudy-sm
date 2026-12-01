@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "Literature reference parameters",
+    "V0": null,
+    "K0": 161.6,
+    "Kp": 4.13
+  },
+  {
+    "phase": "CaO",
+    "composition": "CaO",
+    "eos_model": "Literature reference parameters",
+    "V0": null,
+    "K0": 110.6,
+    "Kp": 4.05
+  }
+]

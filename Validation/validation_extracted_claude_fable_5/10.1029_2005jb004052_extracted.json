@@ -1,0 +1,29 @@
+[
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.94Fe0.06)O (chemical formula (Mg0.941Fe0.058[]0.001)O)",
+    "eos_model": "third-order finite-strain equation of state [Davies and Dziewonski, 1975]",
+    "V0": null,
+    "K0": "163 ± 3",
+    "Kp": "3.9 ± 0.2",
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase",
+    "composition": "(Mg0.94Fe0.06)O",
+    "eos_model": "third-order finite-strain equation of state [Davies and Dziewonski, 1975]",
+    "V0": null,
+    "K0": "163 ± 3",
+    "Kp": "3.80 ± 0.25",
+    "origin": "this_study"
+  },
+  {
+    "phase": "magnesiowüstite / (Mg,Fe)O",
+    "composition": "(Mg0.725Fe0.268[]0.007)O, (Mg0.423Fe0.541[]0.036)O, and (Mg0.211Fe0.762[]0.027)O",
+    "eos_model": "static compression equation of state (model not specified)",
+    "V0": null,
+    "K0": null,
+    "Kp": "5.5 ± 0.2",
+    "origin": "cited"
+  }
+]

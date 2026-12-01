@@ -1,0 +1,38 @@
+[
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 44.96,
+    "K0": 301,
+    "Kp": 4.0,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "fourth-order (generalized Eulerian strain, n=2) equation of state",
+    "V0": 44.87,
+    "K0": 290,
+    "Kp": 5.6,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 43.96,
+    "K0": 412,
+    "Kp": null,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (CaPv)",
+    "composition": "CaSiO3",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": null,
+    "K0": "281 (+ 4)",
+    "Kp": 4,
+    "origin": "cited"
+  }
+]

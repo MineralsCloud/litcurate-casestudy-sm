@@ -1,0 +1,74 @@
+[
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "45.6(4)",
+    "K0": "227(21)",
+    "Kp": "4.0(3)"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "45.6(2)",
+    "K0": "229(4)",
+    "Kp": "4"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "45.58f",
+    "K0": "259(5)",
+    "Kp": "4"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "45.9(4)",
+    "K0": "235(9)",
+    "Kp": "4"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "46.2(1)",
+    "K0": "228(6)",
+    "Kp": "4"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "46.10(6)",
+    "K0": "224(4)",
+    "Kp": "4"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "46.89",
+    "K0": "219.04",
+    "Kp": "4.08"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "44.00",
+    "K0": "252",
+    "Kp": "4.1"
+  },
+  {
+    "phase": "CaSiO3 perovskite",
+    "composition": "CaSiO3",
+    "eos_model": "Birch-Murnaghan",
+    "V0": "44.537",
+    "K0": "249",
+    "Kp": "4.09"
+  }
+]

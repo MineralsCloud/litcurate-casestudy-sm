@@ -1,0 +1,155 @@
+[
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Vinet",
+    "V0": 162.86,
+    "K0": 231.93,
+    "Kp": 4.43,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Vinet",
+    "V0": 167.64,
+    "K0": 199.96,
+    "Kp": 4.541,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3BM/Vinet",
+    "V0": "163.81± 0.05",
+    "K0": "222± 1",
+    "Kp": "4.2± 0.1",
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "unknown",
+    "V0": 167.67,
+    "K0": null,
+    "Kp": null,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3BM",
+    "V0": 162.86,
+    "K0": "237± 1",
+    "Kp": "4.0 fix",
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3BM",
+    "V0": 162.86,
+    "K0": "248± 1",
+    "Kp": "4.0 fix",
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3BM",
+    "V0": 162.2,
+    "K0": "231.2± 0.1",
+    "Kp": 4.0,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3BM",
+    "V0": 163.4,
+    "K0": 200,
+    "Kp": 4.23,
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3BM",
+    "V0": 162.2,
+    "K0": "225± 2",
+    "Kp": "4.21± 0.07",
+    "origin": "cited"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "3BM (with MGD thermal model)",
+    "V0": "158.0± 1.5",
+    "K0": "292± 22",
+    "Kp": "3.74± 0.13",
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Vinet (with MGD thermal model)",
+    "V0": "156.5± 1.6",
+    "K0": "324± 27",
+    "Kp": "3.30± 0.23",
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "AP2 (with MGD thermal model)",
+    "V0": "155.9± 1.6",
+    "K0": "336± 28",
+    "Kp": "3.13± 0.23",
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "AP2 (with MGD thermal model)",
+    "V0": "163.45 fix",
+    "K0": "228± 1",
+    "Kp": "4.18± 0.04",
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Keane (with MGD thermal model)",
+    "V0": "157.16± 4.54",
+    "K0": "310± 111",
+    "Kp": "3.47± 2.35",
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Keane (with MGD thermal model)",
+    "V0": "157.16 fix",
+    "K0": "310± 2",
+    "Kp": "3.47± 0.05",
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Keane (with MGD thermal model)",
+    "V0": "164.26 fix",
+    "K0": "203±2",
+    "Kp": "5.35±0.09",
+    "origin": "this_study"
+  },
+  {
+    "phase": "post-perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Keane (with MGD thermal model)",
+    "V0": "164.22±0.06",
+    "K0": "205.4±0.7",
+    "Kp": "5.069±0.019",
+    "origin": "this_study"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "phase": "periclase",
+    "composition": "MgO",
+    "eos_model": "new isothermal EOS based on volume dependence of the Anderson-Grüneisen parameter delta_T (Eqs. 11, 14b, 14c)",
+    "V0": null,
+    "K0": 173,
+    "Kp": null,
+    "origin": "cited"
+  }
+]

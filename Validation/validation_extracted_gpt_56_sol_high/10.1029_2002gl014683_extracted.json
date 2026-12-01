@@ -1,0 +1,74 @@
+[
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "equation-of-state fit; form not specified",
+    "V0": 159.6,
+    "K0": 264.3,
+    "Kp": 3.94
+  },
+  {
+    "phase": "(Mg,Fe)SiO3 perovskite",
+    "composition": "(Mg0.75, Fe0.25)SiO3",
+    "eos_model": "equation-of-state fit; form not specified",
+    "V0": 160.5,
+    "K0": 270.0,
+    "Kp": 3.96
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "third order eulerian strain fit to calculated elastic constants",
+    "V0": null,
+    "K0": 263,
+    "Kp": 4.06
+  },
+  {
+    "phase": "(Mg,Fe)SiO3 perovskite",
+    "composition": "(Mg0.75, Fe0.25)SiO3",
+    "eos_model": "third order eulerian strain fit to calculated elastic constants",
+    "V0": null,
+    "K0": 268,
+    "Kp": 4.1
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "not specified; zero-pressure elastic modulus",
+    "V0": null,
+    "K0": 259,
+    "Kp": null
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "not specified; zero-pressure elastic modulus",
+    "V0": null,
+    "K0": 258,
+    "Kp": null
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "not specified; zero-pressure elastic modulus",
+    "V0": null,
+    "K0": 231,
+    "Kp": null
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "not specified; zero-pressure elastic modulus",
+    "V0": null,
+    "K0": 264,
+    "Kp": null
+  },
+  {
+    "phase": "MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "not specified; zero-pressure reference volume",
+    "V0": 24.46,
+    "K0": null,
+    "Kp": null
+  }
+]

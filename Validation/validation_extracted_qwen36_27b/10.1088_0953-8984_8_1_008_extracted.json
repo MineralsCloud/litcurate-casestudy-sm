@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "bridgmanite / MgSiO3 perovskite",
+    "composition": "MgSiO3",
+    "eos_model": "Vinet",
+    "V0": 40.25,
+    "K0": 272,
+    "Kp": 3.8
+  },
+  {
+    "phase": "ferropericlase / MgO",
+    "composition": "MgO",
+    "eos_model": "theoretical reference",
+    "V0": 123.747,
+    "K0": 157,
+    "Kp": 4.37
+  }
+]

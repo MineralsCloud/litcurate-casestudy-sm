@@ -1,0 +1,42 @@
+[
+  {
+    "phase": "Mg-perovskite (bridgmanite)",
+    "composition": "Mg-perovskite from KLB-1 peridotite (Fe- and Al-bearing; no numeric formula given in the main text)",
+    "eos_model": "high-temperature Birch-Murnaghan",
+    "V0": 164.0,
+    "K0": 245,
+    "Kp": 4,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "CaSiO3 perovskite (Ca-pv)",
+    "composition": "Ca-perovskite from KLB-1 peridotite",
+    "eos_model": "high-temperature Birch-Murnaghan",
+    "V0": 45.6,
+    "K0": 244,
+    "Kp": 4,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase (high-spin)",
+    "composition": "(Mg,Fe)O with about 15 atom% Fe in KLB-1; the data are reproduced by the EOS of (Mg0.80,Fe0.20)O [Fei et al., 2007b]",
+    "eos_model": "Birch-Murnaghan (room-temperature fit)",
+    "V0": 76.44,
+    "K0": 158,
+    "Kp": 4,
+    "used_in_validation": true,
+    "origin": "this_study"
+  },
+  {
+    "phase": "ferropericlase (low-spin)",
+    "composition": "(Mg,Fe)O with about 15 atom% Fe in KLB-1",
+    "eos_model": "Birch-Murnaghan (room-temperature fit)",
+    "V0": 74.04,
+    "K0": 170,
+    "Kp": 4,
+    "used_in_validation": true,
+    "origin": "this_study"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "phase": "perovskite",
+    "composition": "(Mg0.92, Fe0.08)SiO3",
+    "eos_model": "third-order Birch-Murnaghan",
+    "V0": 4.19,
+    "K0": 260.1,
+    "Kp": 4.18
+  }
+]

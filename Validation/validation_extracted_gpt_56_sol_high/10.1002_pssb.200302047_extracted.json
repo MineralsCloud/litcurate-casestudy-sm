@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "static bulk-modulus input used with the isobaric EOS equations",
+    "V0": null,
+    "K0": 141,
+    "Kp": 4.15
+  },
+  {
+    "phase": "MgO",
+    "composition": "MgO",
+    "eos_model": "static bulk-modulus input used with Eq. (17) isobaric EOS",
+    "V0": null,
+    "K0": 162,
+    "Kp": 4.15
+  }
+]
